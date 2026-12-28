@@ -1,5 +1,11 @@
 # Python Desktop Pet Platform
 
+[![One-Click Download ZIP](https://img.shields.io/badge/Download-One--Click%20ZIP-2ea44f?style=for-the-badge&logo=github)](https://github.com/jackiu123456/desktop-pet-platform/archive/refs/heads/main.zip)
+
+👉 **[One-Click Download ZIP (一鍵下載完整壓縮包)](https://github.com/jackiu123456/desktop-pet-platform/archive/refs/heads/main.zip)**
+
+> Extract the downloaded ZIP, run `pip install -r requirements.txt`, then double-click `start_pet.bat` (or run `python main.py`).
+
 A lightweight Python (`tkinter` + `Pillow`) desktop pet platform where each pet is defined declaratively in `pets/<pet-id>/pet.json` with pixel-art PNG sprites or vector fallback.
 
 ## Features
