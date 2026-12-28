@@ -1,0 +1,176 @@
+{
+  "id": "kuro-neko-spirit",
+  "name": "Kuro",
+  "category": "anime",
+  "species": "Shadow Familiar Cat",
+  "origin": "Original Anime Familiar (Magical Girl / Urban Fantasy trope)",
+  "created_date": "2026-12-25",
+  "description": "A sleek obsidian anime familiar cat with golden eyes, a glowing crescent crest, and floating spirit wisps.",
+  "i18n": {
+    "zh-TW": {
+      "name": "小黑 Kuro",
+      "species": "暗影使魔貓",
+      "origin": "原創動漫使魔（魔法少女／奇幻風）",
+      "description": "擁有金色雙眸、額頭新月印記與漂浮靈火的黑色動漫系使魔貓咪。",
+      "quotes": {
+        "idle": [
+          "哼，契約者，記得補充水分啊……這可是使魔的忠告 ☽",
+          "今天螢幕上的魔力波動有點躁動呢……✦",
+          "唔、只是無聊貼在玻璃上看你工作而已！",
+          "本使魔可沒有在等你摸我喔……大概吧。"
+        ],
+        "click": [
+          "喵！？吾正在冥想結界裡，別突然戳過來！",
+          "區區人類，竟然敢直接觸碰暗影使魔……下次先說一聲啦！"
+        ],
+        "feed": [
+          "唔……勉強收下這份魔力供品了。還算美味 ✦",
+          "*發出古老星界符文般的呼嚕聲* 魔力稍微恢復了呢～"
+        ],
+        "pet": [
+          "什、什麼……下巴那邊才沒有很舒服呢！（呼嚕嚕）",
+          "好啦，看在契約份上，准你再多摸兩下……☽"
+        ],
+        "sleep": [
+          "暫時退回星界領域休息了……有事再喚吾名 Zzz",
+          "*捲成一顆散發微光的黑影毛球*"
+        ]
+      }
+    }
+  },
+  "canvas_size": [140, 140],
+  "palette": {
+    "coat": "#232136",
+    "inner_ear": "#7E57C2",
+    "gold": "#FFD166",
+    "wisp": "#80FFDB"
+  },
+  "chat_style": {
+    "bg": "#1D192E",
+    "fg": "#FFEBA3",
+    "border": "#8B68E8",
+    "accent": "#80FFDB",
+    "badge": "☽"
+  },
+  "behavior": {
+    "walk_speed": 2.4,
+    "hop_height": 12,
+    "idle_bob": 2,
+    "frame_interval_ms": 115,
+    "idle_interval_ms": 2800,
+    "move_chance": 0.6,
+    "sleep_after_seconds": 100
+  },
+  "quotes": {
+    "idle": [
+      "Hmph. Don't forget to hydrate, contractor... familiar's orders ☽",
+      "The mana ripples on your screen feel restless today... ✦",
+      "I-I'm merely inspecting the glass, not waiting for headpats!",
+      "*watches your cursor with glowing golden eyes*"
+    ],
+    "click": [
+      "Nya?! Do not poke a familiar mid-meditation!",
+      "Hmph... bold of you to tap the shadow guardian unannounced."
+    ],
+    "feed": [
+      "An acceptable offering, mortal. My mana surges! ✦",
+      "*purrs softly in ancient astral runes*"
+    ],
+    "pet": [
+      "T-that chin scratch is... passable. Keep going, human.",
+      "Do not misread this purr... I merely tolerate your warmth ☽"
+    ],
+    "sleep": [
+      "Returning to the astral veil to rest... Zzz",
+      "*curls into a quiet obsidian orb*"
+    ]
+  },
+  "frames": {
+    "idle": [
+      [
+        {"type": "oval", "coords": [14, 46, 26, 58], "fill": "#80FFDB", "outline": "#232136", "width": 1},
+        {"type": "oval", "coords": [112, 34, 122, 44], "fill": "#80FFDB", "outline": "#232136", "width": 1},
+        {"type": "line", "coords": [34, 102, 16, 84, 22, 62], "fill": "#232136", "width": 6},
+        {"type": "oval", "coords": [40, 72, 92, 118], "fill": "#232136", "outline": "#11101C", "width": 2},
+        {"type": "polygon", "coords": [46, 46, 48, 16, 68, 36], "fill": "#232136", "outline": "#11101C", "width": 2},
+        {"type": "polygon", "coords": [76, 36, 96, 16, 98, 46], "fill": "#232136", "outline": "#11101C", "width": 2},
+        {"type": "polygon", "coords": [50, 42, 52, 24, 64, 38], "fill": "#7E57C2"},
+        {"type": "polygon", "coords": [80, 38, 92, 24, 94, 42], "fill": "#7E57C2"},
+        {"type": "oval", "coords": [44, 32, 100, 82], "fill": "#232136", "outline": "#11101C", "width": 2},
+        {"type": "arc", "coords": [66, 38, 78, 50], "start": 200, "extent": 170, "style": "arc", "outline": "#FFD166", "width": 2.5},
+        {"type": "oval", "coords": [54, 50, 64, 62], "fill": "#FFD166"},
+        {"type": "oval", "coords": [80, 50, 90, 62], "fill": "#FFD166"},
+        {"type": "oval", "coords": [58, 53, 61, 60], "fill": "#11101C"},
+        {"type": "oval", "coords": [84, 53, 87, 60], "fill": "#11101C"},
+        {"type": "rect", "coords": [52, 76, 90, 83], "fill": "#7E57C2", "outline": "#11101C", "width": 1.5},
+        {"type": "oval", "coords": [68, 78, 76, 86], "fill": "#FFD166", "outline": "#11101C", "width": 1.5}
+      ],
+      [
+        {"type": "oval", "coords": [16, 40, 26, 50], "fill": "#80FFDB", "outline": "#232136", "width": 1},
+        {"type": "oval", "coords": [110, 40, 122, 52], "fill": "#80FFDB", "outline": "#232136", "width": 1},
+        {"type": "line", "coords": [34, 102, 18, 78, 28, 58], "fill": "#232136", "width": 6},
+        {"type": "oval", "coords": [40, 74, 92, 118], "fill": "#232136", "outline": "#11101C", "width": 2},
+        {"type": "polygon", "coords": [46, 48, 48, 18, 68, 38], "fill": "#232136", "outline": "#11101C", "width": 2},
+        {"type": "polygon", "coords": [76, 38, 96, 18, 98, 48], "fill": "#232136", "outline": "#11101C", "width": 2},
+        {"type": "oval", "coords": [44, 34, 100, 84], "fill": "#232136", "outline": "#11101C", "width": 2},
+        {"type": "arc", "coords": [66, 40, 78, 52], "start": 200, "extent": 170, "style": "arc", "outline": "#FFD166", "width": 2.5},
+        {"type": "oval", "coords": [54, 52, 64, 64], "fill": "#FFD166"},
+        {"type": "oval", "coords": [80, 52, 90, 64], "fill": "#FFD166"},
+        {"type": "oval", "coords": [58, 55, 61, 62], "fill": "#11101C"},
+        {"type": "oval", "coords": [84, 55, 87, 62], "fill": "#11101C"},
+        {"type": "rect", "coords": [52, 78, 90, 85], "fill": "#7E57C2", "outline": "#11101C", "width": 1.5},
+        {"type": "oval", "coords": [68, 80, 76, 88], "fill": "#FFD166", "outline": "#11101C", "width": 1.5}
+      ]
+    ],
+    "walk": [
+      [
+        {"type": "line", "coords": [34, 98, 14, 78, 22, 58], "fill": "#232136", "width": 6},
+        {"type": "oval", "coords": [40, 70, 92, 114], "fill": "#232136", "outline": "#11101C", "width": 2},
+        {"type": "rect", "coords": [44, 106, 52, 124], "fill": "#232136"},
+        {"type": "rect", "coords": [78, 106, 86, 124], "fill": "#232136"},
+        {"type": "polygon", "coords": [46, 44, 48, 14, 68, 34], "fill": "#232136", "outline": "#11101C", "width": 2},
+        {"type": "polygon", "coords": [76, 34, 96, 14, 98, 44], "fill": "#232136", "outline": "#11101C", "width": 2},
+        {"type": "oval", "coords": [44, 30, 100, 80], "fill": "#232136", "outline": "#11101C", "width": 2},
+        {"type": "arc", "coords": [66, 36, 78, 48], "start": 200, "extent": 170, "style": "arc", "outline": "#FFD166", "width": 2.5},
+        {"type": "oval", "coords": [54, 48, 64, 60], "fill": "#FFD166"},
+        {"type": "oval", "coords": [80, 48, 90, 60], "fill": "#FFD166"}
+      ],
+      [
+        {"type": "line", "coords": [34, 98, 16, 84, 24, 64], "fill": "#232136", "width": 6},
+        {"type": "oval", "coords": [40, 68, 92, 112], "fill": "#232136", "outline": "#11101C", "width": 2},
+        {"type": "rect", "coords": [52, 104, 60, 124], "fill": "#232136"},
+        {"type": "rect", "coords": [70, 104, 78, 124], "fill": "#232136"},
+        {"type": "polygon", "coords": [46, 42, 48, 12, 68, 32], "fill": "#232136", "outline": "#11101C", "width": 2},
+        {"type": "polygon", "coords": [76, 32, 96, 12, 98, 42], "fill": "#232136", "outline": "#11101C", "width": 2},
+        {"type": "oval", "coords": [44, 28, 100, 78], "fill": "#232136", "outline": "#11101C", "width": 2},
+        {"type": "arc", "coords": [66, 34, 78, 46], "start": 200, "extent": 170, "style": "arc", "outline": "#FFD166", "width": 2.5},
+        {"type": "oval", "coords": [54, 46, 64, 58], "fill": "#FFD166"},
+        {"type": "oval", "coords": [80, 46, 90, 58], "fill": "#FFD166"}
+      ]
+    ],
+    "happy": [
+      [
+        {"type": "oval", "coords": [12, 34, 26, 48], "fill": "#80FFDB"},
+        {"type": "oval", "coords": [112, 34, 126, 48], "fill": "#80FFDB"},
+        {"type": "oval", "coords": [40, 66, 92, 112], "fill": "#232136", "outline": "#11101C", "width": 2},
+        {"type": "polygon", "coords": [46, 40, 48, 10, 68, 30], "fill": "#232136", "outline": "#11101C", "width": 2},
+        {"type": "polygon", "coords": [76, 30, 96, 10, 98, 40], "fill": "#232136", "outline": "#11101C", "width": 2},
+        {"type": "oval", "coords": [44, 26, 100, 76], "fill": "#232136", "outline": "#11101C", "width": 2},
+        {"type": "arc", "coords": [66, 32, 78, 44], "start": 200, "extent": 170, "style": "arc", "outline": "#FFD166", "width": 2.5},
+        {"type": "arc", "coords": [52, 46, 64, 58], "start": 20, "extent": 140, "style": "arc", "outline": "#FFD166", "width": 2.5},
+        {"type": "arc", "coords": [80, 46, 92, 58], "start": 20, "extent": 140, "style": "arc", "outline": "#FFD166", "width": 2.5},
+        {"type": "rect", "coords": [52, 72, 90, 79], "fill": "#7E57C2"},
+        {"type": "oval", "coords": [68, 74, 76, 82], "fill": "#FFD166"}
+      ]
+    ],
+    "sleep": [
+      [
+        {"type": "oval", "coords": [34, 82, 106, 120], "fill": "#232136", "outline": "#11101C", "width": 2},
+        {"type": "arc", "coords": [62, 86, 74, 96], "start": 200, "extent": 140, "style": "arc", "outline": "#FFD166", "width": 2},
+        {"type": "arc", "coords": [80, 86, 92, 96], "start": 200, "extent": 140, "style": "arc", "outline": "#FFD166", "width": 2},
+        {"type": "text", "coords": [108, 56], "text": "Z", "fill": "#80FFDB", "font_size": 12},
+        {"type": "text", "coords": [118, 42], "text": "z", "fill": "#80FFDB", "font_size": 10}
+      ]
+    ]
+  }
+}

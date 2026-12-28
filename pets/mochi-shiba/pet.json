@@ -1,0 +1,189 @@
+{
+  "id": "mochi-shiba",
+  "name": "Mochi",
+  "category": "normal",
+  "species": "Shiba Inu",
+  "origin": "Original Normal Pet",
+  "created_date": "2026-12-25",
+  "description": "A cheerful cinnamon Shiba Inu wearing a cozy red scarf who loves headpats and snacks.",
+  "i18n": {
+    "zh-TW": {
+      "name": "麻糬 Mochi",
+      "species": "柴犬",
+      "origin": "原創日常寵物",
+      "description": "圍著紅色溫暖小圍巾、最喜歡被摸頭和吃點心的開朗赤柴。",
+      "quotes": {
+        "idle": [
+          "汪嗚～！主人在忙嗎？分你一半柴犬元氣♪",
+          "*開心地聞聞你的滑鼠游標*",
+          "今天散步時間到了嗎？尾巴已經準備好囉！"
+        ],
+        "click": [
+          "汪！是要跟我玩還是要休息一下呀？🐾",
+          "嗚汪～被點名了好開心！*用力搖尾巴*"
+        ],
+        "feed": [
+          "*啊嗚啊嗚* 超級香的肉乾！你是世界第一好主人！",
+          "太好吃了吧！！再來一口好不好♪"
+        ],
+        "pet": [
+          "*幸福地瞇起眼睛搖尾巴* 嘿嘿～最喜歡你了！",
+          "就是那裡！耳朵後面抓抓超級舒服～🐾"
+        ],
+        "sleep": [
+          "Zzz……夢到跟主人一起在草地奔跑……",
+          "*抱著紅圍巾軟綿綿地打呼*"
+        ]
+      }
+    }
+  },
+  "canvas_size": [140, 140],
+  "palette": {
+    "fur": "#E69F52",
+    "cream": "#FFF1D6",
+    "scarf": "#D94848",
+    "dark": "#2D232E"
+  },
+  "chat_style": {
+    "bg": "#FFF6E8",
+    "fg": "#5A331C",
+    "border": "#D94848",
+    "accent": "#F4A261",
+    "badge": "🐾"
+  },
+  "behavior": {
+    "walk_speed": 2.2,
+    "hop_height": 10,
+    "idle_bob": 2,
+    "frame_interval_ms": 115,
+    "idle_interval_ms": 2600,
+    "move_chance": 0.65,
+    "sleep_after_seconds": 90
+  },
+  "quotes": {
+    "idle": [
+      "Woof~! Want half of my Shiba energy boost? ♪",
+      "*sniffs your cursor with a wagging tail*",
+      "Is it walkies time yet? My paws are ready! 🐾"
+    ],
+    "click": [
+      "Arf! Time for a quick stretch together?",
+      "Bork~! *happy tail wags nonstop*"
+    ],
+    "feed": [
+      "*nom nom* Best treat ever! You're the best human!",
+      "So yummy!! Can I have one more? ♪"
+    ],
+    "pet": [
+      "*happy wiggle* Hehe, I love headpats!",
+      "Right behind the ears—that's the best spot! 🐾"
+    ],
+    "sleep": [
+      "Zzz... chasing butterflies in the park...",
+      "*cozy puppy snores in warm red scarf*"
+    ]
+  },
+  "frames": {
+    "idle": [
+      [
+        {"type": "polygon", "coords": [24, 92, 12, 72, 22, 66, 36, 84], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [32, 70, 96, 118], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [46, 84, 88, 116], "fill": "#FFF1D6"},
+        {"type": "rect", "coords": [38, 108, 48, 126], "fill": "#FFF1D6", "outline": "#2D232E", "width": 2},
+        {"type": "rect", "coords": [76, 108, 86, 126], "fill": "#FFF1D6", "outline": "#2D232E", "width": 2},
+        {"type": "polygon", "coords": [54, 42, 62, 20, 74, 38], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "polygon", "coords": [86, 38, 98, 20, 106, 42], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [50, 34, 110, 88], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [56, 56, 106, 86], "fill": "#FFF1D6"},
+        {"type": "rect", "coords": [54, 78, 98, 88], "fill": "#D94848", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [66, 50, 74, 58], "fill": "#2D232E"},
+        {"type": "oval", "coords": [88, 50, 96, 58], "fill": "#2D232E"},
+        {"type": "oval", "coords": [78, 60, 86, 66], "fill": "#2D232E"},
+        {"type": "arc", "coords": [74, 62, 90, 74], "start": 200, "extent": 140, "style": "arc", "outline": "#2D232E", "width": 2}
+      ],
+      [
+        {"type": "polygon", "coords": [22, 88, 14, 68, 26, 64, 36, 84], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [32, 72, 96, 118], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [46, 86, 88, 116], "fill": "#FFF1D6"},
+        {"type": "rect", "coords": [38, 108, 48, 126], "fill": "#FFF1D6", "outline": "#2D232E", "width": 2},
+        {"type": "rect", "coords": [76, 108, 86, 126], "fill": "#FFF1D6", "outline": "#2D232E", "width": 2},
+        {"type": "polygon", "coords": [54, 44, 62, 22, 74, 40], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "polygon", "coords": [86, 40, 98, 22, 106, 44], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [50, 36, 110, 90], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [56, 58, 106, 88], "fill": "#FFF1D6"},
+        {"type": "rect", "coords": [54, 80, 98, 90], "fill": "#D94848", "outline": "#2D232E", "width": 2},
+        {"type": "line", "coords": [66, 55, 74, 55], "fill": "#2D232E", "width": 2},
+        {"type": "line", "coords": [88, 55, 96, 55], "fill": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [78, 62, 86, 68], "fill": "#2D232E"},
+        {"type": "arc", "coords": [74, 64, 90, 76], "start": 200, "extent": 140, "style": "arc", "outline": "#2D232E", "width": 2}
+      ]
+    ],
+    "walk": [
+      [
+        {"type": "polygon", "coords": [24, 90, 10, 70, 22, 64, 36, 82], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [32, 70, 96, 116], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "rect", "coords": [34, 106, 44, 124], "fill": "#FFF1D6", "outline": "#2D232E", "width": 2},
+        {"type": "rect", "coords": [80, 106, 90, 124], "fill": "#FFF1D6", "outline": "#2D232E", "width": 2},
+        {"type": "polygon", "coords": [54, 42, 62, 20, 74, 38], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "polygon", "coords": [86, 38, 98, 20, 106, 42], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [50, 34, 110, 88], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [56, 56, 106, 86], "fill": "#FFF1D6"},
+        {"type": "rect", "coords": [54, 78, 98, 88], "fill": "#D94848", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [66, 50, 74, 58], "fill": "#2D232E"},
+        {"type": "oval", "coords": [88, 50, 96, 58], "fill": "#2D232E"},
+        {"type": "oval", "coords": [78, 60, 86, 66], "fill": "#2D232E"}
+      ],
+      [
+        {"type": "polygon", "coords": [24, 90, 14, 68, 26, 64, 36, 82], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [32, 68, 96, 114], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "rect", "coords": [44, 106, 54, 126], "fill": "#FFF1D6", "outline": "#2D232E", "width": 2},
+        {"type": "rect", "coords": [70, 106, 80, 126], "fill": "#FFF1D6", "outline": "#2D232E", "width": 2},
+        {"type": "polygon", "coords": [54, 40, 62, 18, 74, 36], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "polygon", "coords": [86, 36, 98, 18, 106, 40], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [50, 32, 110, 86], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [56, 54, 106, 84], "fill": "#FFF1D6"},
+        {"type": "rect", "coords": [54, 76, 98, 86], "fill": "#D94848", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [66, 48, 74, 56], "fill": "#2D232E"},
+        {"type": "oval", "coords": [88, 48, 96, 56], "fill": "#2D232E"},
+        {"type": "oval", "coords": [78, 58, 86, 64], "fill": "#2D232E"}
+      ]
+    ],
+    "happy": [
+      [
+        {"type": "polygon", "coords": [22, 86, 10, 64, 22, 60, 36, 80], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [32, 66, 96, 112], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "rect", "coords": [40, 104, 50, 122], "fill": "#FFF1D6", "outline": "#2D232E", "width": 2},
+        {"type": "rect", "coords": [76, 104, 86, 122], "fill": "#FFF1D6", "outline": "#2D232E", "width": 2},
+        {"type": "polygon", "coords": [54, 38, 62, 16, 74, 34], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "polygon", "coords": [86, 34, 98, 16, 106, 38], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [50, 30, 110, 84], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [56, 52, 106, 82], "fill": "#FFF1D6"},
+        {"type": "rect", "coords": [54, 74, 98, 84], "fill": "#D94848", "outline": "#2D232E", "width": 2},
+        {"type": "arc", "coords": [64, 46, 76, 58], "start": 20, "extent": 140, "style": "arc", "outline": "#2D232E", "width": 2.5},
+        {"type": "arc", "coords": [86, 46, 98, 58], "start": 20, "extent": 140, "style": "arc", "outline": "#2D232E", "width": 2.5},
+        {"type": "oval", "coords": [78, 56, 86, 62], "fill": "#2D232E"},
+        {"type": "oval", "coords": [77, 65, 87, 74], "fill": "#FF758F"}
+      ]
+    ],
+    "sleep": [
+      [
+        {"type": "oval", "coords": [26, 84, 108, 122], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [54, 72, 104, 114], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [62, 88, 100, 112], "fill": "#FFF1D6"},
+        {"type": "line", "coords": [68, 86, 76, 86], "fill": "#2D232E", "width": 2},
+        {"type": "line", "coords": [86, 86, 94, 86], "fill": "#2D232E", "width": 2},
+        {"type": "text", "coords": [108, 58], "text": "Z", "fill": "#5C677D", "font_size": 12},
+        {"type": "text", "coords": [118, 44], "text": "z", "fill": "#5C677D", "font_size": 10}
+      ],
+      [
+        {"type": "oval", "coords": [26, 85, 108, 122], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [54, 73, 104, 115], "fill": "#E69F52", "outline": "#2D232E", "width": 2},
+        {"type": "oval", "coords": [62, 89, 100, 113], "fill": "#FFF1D6"},
+        {"type": "line", "coords": [68, 87, 76, 87], "fill": "#2D232E", "width": 2},
+        {"type": "line", "coords": [86, 87, 94, 87], "fill": "#2D232E", "width": 2},
+        {"type": "text", "coords": [110, 52], "text": "z", "fill": "#5C677D", "font_size": 10},
+        {"type": "text", "coords": [122, 38], "text": "Z", "fill": "#5C677D", "font_size": 13}
+      ]
+    ]
+  }
+}

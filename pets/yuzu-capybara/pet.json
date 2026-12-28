@@ -1,0 +1,160 @@
+{
+  "id": "yuzu-capybara",
+  "name": "Yuzu",
+  "category": "normal",
+  "species": "Capybara",
+  "origin": "Original Normal Pet",
+  "created_date": "2026-12-25",
+  "description": "A ultra-chill hot-spring capybara balancing a fresh yuzu citrus fruit on its head.",
+  "i18n": {
+    "zh-TW": {
+      "name": "柚子 Yuzu",
+      "species": "水豚",
+      "origin": "原創日常寵物",
+      "description": "頭頂穩穩頂著一顆新鮮柚子、整天處於溫泉放空狀態的佛系水豚。",
+      "quotes": {
+        "idle": [
+          "呼啊……頭上的柚子今天也維持著完美平衡呢♨",
+          "不用急、慢慢來就好～像泡在溫泉裡一樣……",
+          "*安詳地放空中，什麼煩惱都沒有*"
+        ],
+        "click": [
+          "嗯？……喔，你好呀朋友。要一起發呆嗎？♨",
+          "*慢了半拍才注意到你，溫柔地眨了眨眼*"
+        ],
+        "feed": [
+          "*喀滋、喀滋* 嗯……好清香的柑橘點心，謝謝你。",
+          "吃飽了就更想泡溫泉了呢……🍊"
+        ],
+        "pet": [
+          "*眼睛瞇成一條幸福的線* 暖呼呼的，就像溫泉水一樣……",
+          "摸起來好平靜……頭上的柚子也沒掉下來喔♨"
+        ],
+        "sleep": [
+          "Zzz……在 41 度的柚子溫泉裡漂浮……",
+          "*呼嚕……超放鬆的水豚夢鄉*"
+        ]
+      }
+    }
+  },
+  "canvas_size": [140, 140],
+  "palette": {
+    "fur": "#A97142",
+    "snout": "#7F4F24",
+    "yuzu": "#FFD166",
+    "leaf": "#52B788",
+    "dark": "#2B2118"
+  },
+  "chat_style": {
+    "bg": "#F2F9EC",
+    "fg": "#2F4838",
+    "border": "#E3A72F",
+    "accent": "#6BCB77",
+    "badge": "♨"
+  },
+  "behavior": {
+    "walk_speed": 1.4,
+    "hop_height": 6,
+    "idle_bob": 1,
+    "frame_interval_ms": 115,
+    "idle_interval_ms": 3200,
+    "move_chance": 0.48,
+    "sleep_after_seconds": 75
+  },
+  "quotes": {
+    "idle": [
+      "Ah... the yuzu on my head is perfectly balanced today~ ♨",
+      "No rush at all... just vibing like it's hot-spring o'clock.",
+      "*zoned out in absolute serenity*"
+    ],
+    "click": [
+      "Hmm?... Oh, hello friend. Care to chill together? ♨",
+      "*blinks very, very peacefully*"
+    ],
+    "feed": [
+      "*munch... munch* Refreshing citrus snack. Much appreciated.",
+      "Now I'm cozy and full... 🍊"
+    ],
+    "pet": [
+      "*melts into pure hot-spring bliss*",
+      "So warm... and the yuzu didn't even wobble ♨"
+    ],
+    "sleep": [
+      "Zzz... floating in a warm yuzu bath...",
+      "*peaceful, unbothered capybara snooze*"
+    ]
+  },
+  "frames": {
+    "idle": [
+      [
+        {"type": "oval", "coords": [30, 62, 102, 114], "fill": "#A97142", "outline": "#2B2118", "width": 2},
+        {"type": "rect", "coords": [38, 104, 48, 122], "fill": "#7F4F24", "outline": "#2B2118", "width": 2},
+        {"type": "rect", "coords": [84, 104, 94, 122], "fill": "#7F4F24", "outline": "#2B2118", "width": 2},
+        {"type": "oval", "coords": [62, 34, 72, 46], "fill": "#7F4F24", "outline": "#2B2118", "width": 2},
+        {"type": "oval", "coords": [90, 34, 100, 46], "fill": "#7F4F24", "outline": "#2B2118", "width": 2},
+        {"type": "oval", "coords": [56, 38, 112, 82], "fill": "#A97142", "outline": "#2B2118", "width": 2},
+        {"type": "oval", "coords": [90, 48, 116, 74], "fill": "#7F4F24", "outline": "#2B2118", "width": 2},
+        {"type": "line", "coords": [78, 52, 86, 52], "fill": "#2B2118", "width": 2},
+        {"type": "oval", "coords": [104, 54, 110, 59], "fill": "#2B2118"},
+        {"type": "oval", "coords": [72, 20, 92, 39], "fill": "#FFD166", "outline": "#2B2118", "width": 1.8},
+        {"type": "polygon", "coords": [82, 20, 90, 13, 94, 21], "fill": "#52B788", "outline": "#2B2118", "width": 1.5}
+      ],
+      [
+        {"type": "oval", "coords": [30, 63, 102, 115], "fill": "#A97142", "outline": "#2B2118", "width": 2},
+        {"type": "rect", "coords": [38, 104, 48, 122], "fill": "#7F4F24", "outline": "#2B2118", "width": 2},
+        {"type": "rect", "coords": [84, 104, 94, 122], "fill": "#7F4F24", "outline": "#2B2118", "width": 2},
+        {"type": "oval", "coords": [62, 35, 72, 47], "fill": "#7F4F24", "outline": "#2B2118", "width": 2},
+        {"type": "oval", "coords": [90, 35, 100, 47], "fill": "#7F4F24", "outline": "#2B2118", "width": 2},
+        {"type": "oval", "coords": [56, 39, 112, 83], "fill": "#A97142", "outline": "#2B2118", "width": 2},
+        {"type": "oval", "coords": [90, 49, 116, 75], "fill": "#7F4F24", "outline": "#2B2118", "width": 2},
+        {"type": "oval", "coords": [79, 50, 85, 55], "fill": "#2B2118"},
+        {"type": "oval", "coords": [104, 55, 110, 60], "fill": "#2B2118"},
+        {"type": "oval", "coords": [72, 21, 92, 40], "fill": "#FFD166", "outline": "#2B2118", "width": 1.8},
+        {"type": "polygon", "coords": [82, 21, 90, 14, 94, 22], "fill": "#52B788", "outline": "#2B2118", "width": 1.5}
+      ]
+    ],
+    "walk": [
+      [
+        {"type": "oval", "coords": [30, 62, 102, 112], "fill": "#A97142", "outline": "#2B2118", "width": 2},
+        {"type": "rect", "coords": [34, 104, 44, 122], "fill": "#7F4F24", "outline": "#2B2118", "width": 2},
+        {"type": "rect", "coords": [88, 104, 98, 122], "fill": "#7F4F24", "outline": "#2B2118", "width": 2},
+        {"type": "oval", "coords": [56, 38, 112, 82], "fill": "#A97142", "outline": "#2B2118", "width": 2},
+        {"type": "oval", "coords": [90, 48, 116, 74], "fill": "#7F4F24", "outline": "#2B2118", "width": 2},
+        {"type": "line", "coords": [78, 52, 86, 52], "fill": "#2B2118", "width": 2},
+        {"type": "oval", "coords": [72, 20, 92, 39], "fill": "#FFD166", "outline": "#2B2118", "width": 1.8}
+      ],
+      [
+        {"type": "oval", "coords": [30, 60, 102, 110], "fill": "#A97142", "outline": "#2B2118", "width": 2},
+        {"type": "rect", "coords": [46, 102, 56, 122], "fill": "#7F4F24", "outline": "#2B2118", "width": 2},
+        {"type": "rect", "coords": [76, 102, 86, 122], "fill": "#7F4F24", "outline": "#2B2118", "width": 2},
+        {"type": "oval", "coords": [56, 36, 112, 80], "fill": "#A97142", "outline": "#2B2118", "width": 2},
+        {"type": "oval", "coords": [90, 46, 116, 72], "fill": "#7F4F24", "outline": "#2B2118", "width": 2},
+        {"type": "line", "coords": [78, 50, 86, 50], "fill": "#2B2118", "width": 2},
+        {"type": "oval", "coords": [72, 18, 92, 37], "fill": "#FFD166", "outline": "#2B2118", "width": 1.8}
+      ]
+    ],
+    "happy": [
+      [
+        {"type": "oval", "coords": [30, 58, 102, 110], "fill": "#A97142", "outline": "#2B2118", "width": 2},
+        {"type": "rect", "coords": [38, 100, 48, 118], "fill": "#7F4F24", "outline": "#2B2118", "width": 2},
+        {"type": "rect", "coords": [84, 100, 94, 118], "fill": "#7F4F24", "outline": "#2B2118", "width": 2},
+        {"type": "oval", "coords": [56, 34, 112, 78], "fill": "#A97142", "outline": "#2B2118", "width": 2},
+        {"type": "oval", "coords": [90, 44, 116, 70], "fill": "#7F4F24", "outline": "#2B2118", "width": 2},
+        {"type": "arc", "coords": [76, 44, 88, 54], "start": 20, "extent": 140, "style": "arc", "outline": "#2B2118", "width": 2.2},
+        {"type": "oval", "coords": [72, 15, 92, 34], "fill": "#FFD166", "outline": "#2B2118", "width": 1.8},
+        {"type": "polygon", "coords": [82, 15, 90, 8, 94, 16], "fill": "#52B788", "outline": "#2B2118", "width": 1.5}
+      ]
+    ],
+    "sleep": [
+      [
+        {"type": "oval", "coords": [26, 78, 108, 120], "fill": "#A97142", "outline": "#2B2118", "width": 2},
+        {"type": "oval", "coords": [64, 68, 112, 108], "fill": "#A97142", "outline": "#2B2118", "width": 2},
+        {"type": "oval", "coords": [94, 78, 116, 100], "fill": "#7F4F24", "outline": "#2B2118", "width": 2},
+        {"type": "line", "coords": [78, 84, 88, 84], "fill": "#2B2118", "width": 2},
+        {"type": "oval", "coords": [76, 52, 94, 69], "fill": "#FFD166", "outline": "#2B2118", "width": 1.8},
+        {"type": "text", "coords": [116, 52], "text": "Z", "fill": "#5C677D", "font_size": 12},
+        {"type": "text", "coords": [125, 40], "text": "z", "fill": "#5C677D", "font_size": 10}
+      ]
+    ]
+  }
+}
