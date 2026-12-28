@@ -411,8 +411,9 @@ class DesktopPetApp:
         self.last_interaction = time.monotonic()
         self._sleep_until = None
         self.happiness = min(100, self.happiness + 12)
-        self._stop_motion("happy")
-        self._behavior_until = time.monotonic() + 2.4
+        next_state = "pet" if "pet" in self.current_pet.sprites else "happy"
+        self._stop_motion(next_state)
+        self._behavior_until = time.monotonic() + 2.6
         self.show_bubble(random.choice(self._pet_quotes("pet")))
         self._spawn_fx("♥", "#FF5C8A")
         self._redraw()
@@ -423,8 +424,9 @@ class DesktopPetApp:
         self._sleep_until = None
         self.fullness = min(100, self.fullness + 18)
         self.happiness = min(100, self.happiness + 6)
-        self._stop_motion("happy")
-        self._behavior_until = time.monotonic() + 2.4
+        next_state = "feed" if "feed" in self.current_pet.sprites else "happy"
+        self._stop_motion(next_state)
+        self._behavior_until = time.monotonic() + 2.8
         self.show_bubble(random.choice(self._pet_quotes("feed")))
         self._spawn_fx("★", "#FFB703")
         self._redraw()
@@ -635,6 +637,8 @@ class DesktopPetApp:
             return 160
         if self.state == "land":
             return 150 if self.frame_index == 0 else 170
+        if self.state in ("pet", "feed"):
+            return 260
         return max(80, behavior.frame_interval_ms)
 
     def _advance_idle_frame(self) -> None:
@@ -781,7 +785,7 @@ class DesktopPetApp:
             if not self._first_stroll_done:
                 self._first_stroll_done = True
                 self._start_walk()
-            elif self.state in ("happy", "walk"):
+            elif self.state in ("happy", "pet", "feed", "walk"):
                 self._stop_motion("idle")
                 self._behavior_until = now + random.uniform(4.5, 9.0)
                 self._redraw()

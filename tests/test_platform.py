@@ -153,6 +153,8 @@ class PetPlatformTests(unittest.TestCase):
             self.assertEqual(len(p.sprites["walk"]), 8)
             self.assertEqual(len(p.sprites["fall"]), 2)
             self.assertEqual(len(p.sprites["land"]), 2)
+            self.assertEqual(len(p.sprites["pet"]), 2)
+            self.assertEqual(len(p.sprites["feed"]), 2)
             self.assertEqual([f.name for f in p.sprites["walk"]], [f"walk_{i}.png" for i in range(8)])
 
         app = DesktopPetApp(pets_dir, initial_pet_id="kuro-neko-spirit")
@@ -339,6 +341,23 @@ class PetPlatformTests(unittest.TestCase):
             self.assertEqual((app.state, app.frame_index), ("land", 1))
             app._tick_animation()
             self.assertEqual((app.state, app.frame_index), ("idle", 0))
+        finally:
+            app.quit()
+
+    def test_pet_and_feed_use_distinct_states(self) -> None:
+        from pet_platform.window import DesktopPetApp
+
+        pets_dir = Path(__file__).resolve().parent.parent / "pets"
+        app = DesktopPetApp(pets_dir, initial_pet_id="kuro-neko-spirit")
+        try:
+            app.root.update()
+            app.interact_pet()
+            self.assertEqual(app.state, "pet")
+            self.assertEqual(app._current_anim_delay(), 260)
+
+            app.interact_feed()
+            self.assertEqual(app.state, "feed")
+            self.assertEqual(app._current_anim_delay(), 260)
         finally:
             app.quit()
 

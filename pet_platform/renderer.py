@@ -153,7 +153,11 @@ def render_frame(
     target_w = int(base_w * scale)
     target_h = int(base_h * scale)
 
-    sprite_list = pet.sprites.get(state) or pet.sprites.get("idle")
+    sprite_list = (
+        pet.sprites.get(state)
+        or (pet.sprites.get("happy") if state in ("pet", "feed") else None)
+        or pet.sprites.get("idle")
+    )
     if sprite_list and HAS_PIL:
         sprite_path = sprite_list[frame_index % len(sprite_list)]
         photo = _load_tk_sprite(canvas, sprite_path, target_w, target_h, facing_left)
@@ -172,7 +176,12 @@ def render_frame(
             canvas._active_sprite_ref = photo  # type: ignore[attr-defined]
             return
 
-    state_frames = pet.frames.get(state) or pet.frames.get("idle") or []
+    state_frames = (
+        pet.frames.get(state)
+        or (pet.frames.get("happy") if state in ("pet", "feed") else None)
+        or pet.frames.get("idle")
+        or []
+    )
     if not state_frames:
         return
     shapes = state_frames[frame_index % len(state_frames)]

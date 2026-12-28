@@ -11,7 +11,7 @@ from typing import Any
 VALID_CATEGORIES = ("normal", "anime")
 VALID_SHAPE_TYPES = ("oval", "rect", "polygon", "arc", "line", "text")
 VALID_FRAME_STATES = ("idle", "walk", "happy", "sleep")
-OPTIONAL_SPRITE_STATES = ("fall", "land")
+OPTIONAL_SPRITE_STATES = ("fall", "land", "pet", "feed")
 ALL_SPRITE_STATES = VALID_FRAME_STATES + OPTIONAL_SPRITE_STATES
 HEX_COLOR_RE = re.compile(r"^#[0-9a-fA-F]{6}$")
 PET_ID_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")

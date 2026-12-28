@@ -49,5 +49,5 @@ Each pet directory under `pets/` must match its `"id"` field (lowercase `kebab-c
 - `behavior`: `walk_speed`, `hop_height`, `idle_bob`, `frame_interval_ms`, `move_chance`, `sleep_after_seconds`
 - `quotes`: non-empty lists for `idle`, `click`, `feed`, `pet`, `sleep`
 - **Artwork** (either or both):
-  - **PNG Sprites** (recommended for high-detail art, requires `pillow`): place transparent PNG files in `pets/<pet-id>/sprites/` named `idle_0.png`, `walk_0.png`, `happy_0.png`, `sleep_0.png` (plus optional `fall_0.png` / `land_0.png` for drag-drop floating & landing, auto-discovered), or specify `"sprites": {"idle": ["sprites/idle_0.png"], ...}` in `pet.json`.
+  - **PNG Sprites** (recommended for high-detail art, requires `pillow`): place transparent PNG files in `pets/<pet-id>/sprites/` named `idle_0.png`, `walk_0.png`, `happy_0.png`, `sleep_0.png` (plus optional `fall_0.png`, `land_0.png`, `pet_0.png`, and `feed_0.png`, auto-discovered), or specify `"sprites": {"idle": ["sprites/idle_0.png"], ...}` in `pet.json`.
   - **Vector Frames** (`frames`): non-empty frame lists for `idle`, `walk`, `happy`, `sleep`, each containing vector shapes (`oval`, `rect`, `polygon`, `arc`, `line`, `text`). Used automatically when no PNG sprite is present for a state.
