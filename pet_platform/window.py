@@ -81,7 +81,10 @@ class DesktopPetApp:
         lang: str | None = None,
     ) -> None:
         self.pets_dir = pets_dir
-        self.settings_path = pets_dir.parent / "settings.json"
+        if getattr(sys, "frozen", False):
+            self.settings_path = Path.home() / ".desktop_pet_platform" / "settings.json"
+        else:
+            self.settings_path = pets_dir.parent / "settings.json"
         settings = self._read_settings()
         self.lang = normalize_language(lang or settings.get("lang"))
         self.sleep_duration_min: float = self._parse_non_negative_float(
@@ -186,6 +189,7 @@ class DesktopPetApp:
 
     def _save_settings(self) -> None:
         try:
+            self.settings_path.parent.mkdir(parents=True, exist_ok=True)
             payload = {
                 "lang": self.lang,
                 "sleep_duration_min": self.sleep_duration_min,

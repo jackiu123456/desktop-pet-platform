@@ -10,6 +10,13 @@ from pet_platform.models import discover_pets
 
 
 def default_pets_dir() -> Path:
+    if getattr(sys, "frozen", False):
+        exe_pets = Path(sys.executable).resolve().parent / "pets"
+        if exe_pets.is_dir():
+            return exe_pets
+        meipass = getattr(sys, "_MEIPASS", None)
+        if meipass:
+            return Path(meipass) / "pets"
     return Path(__file__).resolve().parent / "pets"
 
 

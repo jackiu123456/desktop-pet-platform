@@ -1,10 +1,13 @@
 @echo off
 cd /d "%~dp0"
-set "PYW=C:\Users\ching\AppData\Local\Programs\Python\Python312\pythonw.exe"
-if not exist "%PYW%" set "PYW=pythonw"
+python -c "import PIL" 2>nul
+if errorlevel 1 (
+    echo Installing required Pillow package...
+    python -m pip install -r requirements.txt
+)
 
 if "%~1"=="" (
-    start "" "%PYW%" main.py --pet kuro-neko-spirit
+    start "" pythonw main.py --pet kuro-neko-spirit
 ) else (
-    start "" "%PYW%" main.py %*
+    start "" pythonw main.py %*
 )
