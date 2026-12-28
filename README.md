@@ -2,7 +2,7 @@
 
 [![Download DesktopPet.exe](https://img.shields.io/badge/Download-DesktopPet.exe%20(Windows)-2ea44f?style=for-the-badge&logo=windows)](https://github.com/jackiu123456/desktop-pet-platform/releases/latest/download/DesktopPet.exe)
 
-👉 **[One-Click Download DesktopPet.exe — 免安裝 Python，下載後雙擊即可使用](https://github.com/jackiu123456/desktop-pet-platform/releases/latest/download/DesktopPet.exe)**
+👉 **[One-Click Download DesktopPet.exe — 下載後雙擊即可使用(include three pets)](https://github.com/jackiu123456/desktop-pet-platform/releases/latest/download/DesktopPet.exe)**
 
 > **How to use (Windows)**: Click the link above to download `DesktopPet.exe`, then double-click it to launch Kuro on your taskbar right away (if Windows SmartScreen asks, click *More info → Run anyway*).  
 > Developers / Source code: **[Download Source ZIP](https://github.com/jackiu123456/desktop-pet-platform/archive/refs/heads/main.zip)** (`pip install -r requirements.txt` → `start_pet.bat` or `python main.py`).
