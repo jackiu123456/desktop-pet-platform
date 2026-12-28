@@ -72,6 +72,7 @@ class DesktopPetApp:
     """Interactive desktop pet window supporting 2D roaming, anchored idle, and themed chat."""
 
     MOTION_TICK_MS = 33  # ~30 FPS smooth position updates
+    SLEEP_PERIOD_CHOICES_MIN = (5, 10, 15)
 
     def __init__(
         self,
@@ -430,12 +431,13 @@ class DesktopPetApp:
         self._reschedule_animation(self._current_anim_delay())
 
     def start_sleep(self) -> None:
-        """Put the pet to sleep; stays asleep until clicked unless sleep_duration_min > 0."""
+        """Put the pet to sleep for a configured or random 5/10/15-min period (click to wake early)."""
         self._stop_motion("sleep")
         if self.sleep_duration_min > 0.0:
-            self._sleep_until = time.monotonic() + self.sleep_duration_min * 60.0
+            duration_min = self.sleep_duration_min
         else:
-            self._sleep_until = None
+            duration_min = float(random.choice(self.SLEEP_PERIOD_CHOICES_MIN))
+        self._sleep_until = time.monotonic() + duration_min * 60.0
         self.show_bubble(random.choice(self._pet_quotes("sleep")))
         self._redraw()
         self._reschedule_animation(self._current_anim_delay())

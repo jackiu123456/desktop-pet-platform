@@ -221,11 +221,14 @@ class PetPlatformTests(unittest.TestCase):
         app = DesktopPetApp(pets_dir, initial_pet_id="kuro-neko-spirit")
         try:
             app.root.update()
-            # 1) Default "until click" sleep: never auto-wakes and drag does not wake it
+            # 1) Default random sleep period (5, 10, or 15 mins); stays asleep until deadline or click
             app.sleep_duration_min = 0.0
+            t_before = time.monotonic()
             app.start_sleep()
             self.assertEqual(app.state, "sleep")
-            self.assertIsNone(app._sleep_until)
+            self.assertIsNotNone(app._sleep_until)
+            sleep_sec = app._sleep_until - t_before  # type: ignore[operator]
+            self.assertTrue(any(abs(sleep_sec - m * 60.0) < 2.0 for m in (5, 10, 15)))
             app._tick_behavior()
             self.assertEqual(app.state, "sleep")
 
