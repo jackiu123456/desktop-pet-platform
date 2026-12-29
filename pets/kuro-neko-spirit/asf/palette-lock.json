@@ -1,0 +1,542 @@
+{
+  "schema": "generate2dsprite.palette_lock.v1",
+  "palette": {
+    "path": "palette.json",
+    "sha256": "6543f68785fd3e8bafd628d12cdddf7bfbae67f6474e92931fa53c0c81cd59a8",
+    "bytes": 2523
+  },
+  "colors": [
+    "#000000",
+    "#0b0a18",
+    "#120d1b",
+    "#15111e",
+    "#1d121b",
+    "#1b1726",
+    "#1c1826",
+    "#1a182c",
+    "#201c29",
+    "#211c2a",
+    "#2b1e26",
+    "#25222e",
+    "#26242e",
+    "#272431",
+    "#282631",
+    "#292732",
+    "#292a32",
+    "#342936",
+    "#342b38",
+    "#322e43",
+    "#32333a",
+    "#34323d",
+    "#383644",
+    "#542b23",
+    "#4f333c",
+    "#4f3259",
+    "#5f3123",
+    "#53384b",
+    "#574a58",
+    "#663a84",
+    "#70462d",
+    "#863a1d",
+    "#734757",
+    "#764e2e",
+    "#74448e",
+    "#844c9b",
+    "#9e592a",
+    "#a35b68",
+    "#a75f29",
+    "#a5662c",
+    "#4882ba",
+    "#c7702d",
+    "#ac8444",
+    "#d06f7d",
+    "#cd7d30",
+    "#ba9345",
+    "#4cb8b6",
+    "#f77d8a",
+    "#dd9844",
+    "#b5a69a",
+    "#6eb1e7",
+    "#e29f37",
+    "#57c7bd",
+    "#e7af4d",
+    "#66d7c8",
+    "#66dbcc",
+    "#d6c4af",
+    "#6be1d1",
+    "#77e6d5",
+    "#f7cd59",
+    "#97eddd",
+    "#fee381",
+    "#cbf8ea",
+    "#d0fef0"
+  ],
+  "transparent_index": 255,
+  "sources": [
+    {
+      "path": "../../reduced/kuro-neko-spirit/drag_0.png",
+      "sha256": "126de8940be44c27487383167dd8d068298f6e16152314fa068d39f70499c616",
+      "fit": {
+        "measured_px": 741,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 29,
+        "palette_colors_used": 29,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/drag_1.png",
+      "sha256": "c0708850a72ecd5fa9d65bca652393d2a31edf48a8d119c16483ecb72710254d",
+      "fit": {
+        "measured_px": 726,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 27,
+        "palette_colors_used": 27,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/fall_0.png",
+      "sha256": "de8b6e03706a5cccccefbc03446b52f4bb28f71186bde9fd1b27cff6797d3e8f",
+      "fit": {
+        "measured_px": 869,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 29,
+        "palette_colors_used": 29,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/fall_1.png",
+      "sha256": "131359ce12cdb119dabc2d117f024ba2a7fcd0b364f6cb9c3c8d329d0d6bf342",
+      "fit": {
+        "measured_px": 839,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/feed_0.png",
+      "sha256": "d3035c276df0866f4db0713a9354e493f7463a71373af7ca2422c19283501429",
+      "fit": {
+        "measured_px": 1357,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 27,
+        "palette_colors_used": 27,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/feed_1.png",
+      "sha256": "c435548385fa0ca94e87a99b1e686781443cfc9b8c2168343d8aaa4c3b70b35a",
+      "fit": {
+        "measured_px": 1353,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 30,
+        "palette_colors_used": 30,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/feed_2.png",
+      "sha256": "1f5da91617ded057563211c78c48b23e593d5c1a76ab9421f251c541d99e37d8",
+      "fit": {
+        "measured_px": 1323,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 29,
+        "palette_colors_used": 29,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/feed_3.png",
+      "sha256": "0454ae5762891bfcaeb4d109b21ab128722a7571e89821ae5477b04cd47d2706",
+      "fit": {
+        "measured_px": 1316,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 29,
+        "palette_colors_used": 29,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/happy_0.png",
+      "sha256": "ad8f2804b709ece612c73d6f7c8a1f92909f8d9f07c18f0ce39f74c1d0f3495e",
+      "fit": {
+        "measured_px": 995,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 29,
+        "palette_colors_used": 29,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/idle_0.png",
+      "sha256": "e68d7eb728b24c3950268cdb97208ee84ce03e02360d5c58330ff3372d02af04",
+      "fit": {
+        "measured_px": 1182,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 29,
+        "palette_colors_used": 29,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/idle_1.png",
+      "sha256": "8644b77e71c74becb8bb52e673b11261eef2d7d8d2a04d91507003f53e73767c",
+      "fit": {
+        "measured_px": 1187,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 30,
+        "palette_colors_used": 30,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/idle_2.png",
+      "sha256": "d5d605d7ac31c5be2a47afca280f32414fb763e81677eb1743404b75e4202a7c",
+      "fit": {
+        "measured_px": 691,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/idle_3.png",
+      "sha256": "3733000dd3acd3c9366b42893377f526520f127aec6e02ab6793ef4f418d65df",
+      "fit": {
+        "measured_px": 769,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/idle_4.png",
+      "sha256": "de31265db223e5c8f92534d20756ff53269f050adb3f945296f1e9350776384d",
+      "fit": {
+        "measured_px": 817,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/idle_5.png",
+      "sha256": "83da21e2991f5ef51c1330d9e911cd084217c0abc78c03fc0b9bdd9babd2fabe",
+      "fit": {
+        "measured_px": 678,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 30,
+        "palette_colors_used": 30,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/land_0.png",
+      "sha256": "92d845dd5b65d0e5f2a681b319b81868c3ca9d7fd844284b427b4ebe2b5f8e21",
+      "fit": {
+        "measured_px": 716,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 26,
+        "palette_colors_used": 26,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/land_1.png",
+      "sha256": "7452780eced960fa5d3d87fc88e314b271fe9956e764160a192035a13df3c822",
+      "fit": {
+        "measured_px": 809,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 31,
+        "palette_colors_used": 31,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/pet_0.png",
+      "sha256": "e5d06a88119d70ccaf294c9851ae5d8ac84a085a1fc4bb01ed248d524a7488d2",
+      "fit": {
+        "measured_px": 1251,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 29,
+        "palette_colors_used": 29,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/pet_1.png",
+      "sha256": "d1a088204eb75aaa326a21716157877c2f91af4ee3b473ca14c05545af68bad5",
+      "fit": {
+        "measured_px": 1191,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 27,
+        "palette_colors_used": 27,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/sleep_0.png",
+      "sha256": "b3902f875de0ffa463d25b85a9ed509e262c8fb51201425f0e3ee6dd46a70f2c",
+      "fit": {
+        "measured_px": 880,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/sleep_1.png",
+      "sha256": "3f9b43a036d8baef0ccd22ae3782c912c1c1e498a2c972433193d9a65806c196",
+      "fit": {
+        "measured_px": 910,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 29,
+        "palette_colors_used": 29,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/sleep_2.png",
+      "sha256": "662f6d4835c7c31a487119b6f1106590e923bf12745ac196d3304aac98acc886",
+      "fit": {
+        "measured_px": 914,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 30,
+        "palette_colors_used": 30,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/sleep_3.png",
+      "sha256": "20f8e77d7c1fd62a4c8f829772403f357deef2445081cec51f04f86430a2747a",
+      "fit": {
+        "measured_px": 883,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/walk_0.png",
+      "sha256": "6c7d79f97036372a39fc632fc925487fdbd1bb2ff2643ec1ddf2544ce7748938",
+      "fit": {
+        "measured_px": 1010,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/walk_1.png",
+      "sha256": "ecae051c54a0d160ad7d17dd798756fc939a32544611e105fc357ce5737ea2fe",
+      "fit": {
+        "measured_px": 985,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/walk_2.png",
+      "sha256": "89ad1047084bb7cab742a38fe2d44a0ea96d06d2b321e30c25798ad8534fdda8",
+      "fit": {
+        "measured_px": 971,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 29,
+        "palette_colors_used": 29,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/walk_3.png",
+      "sha256": "fcf3a7ff0fa391da0158de912bf1816e15e0281b6adc5f2a06bc5b56b06e6324",
+      "fit": {
+        "measured_px": 1001,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 30,
+        "palette_colors_used": 30,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/walk_4.png",
+      "sha256": "1117a19b4b1d4d2146f81936edc92ce634f333e104d6208cac70a3530c671612",
+      "fit": {
+        "measured_px": 1023,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 30,
+        "palette_colors_used": 30,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/walk_5.png",
+      "sha256": "66c0ea893ddd66f21e2d7de6768d17358348e5f171302c16c37a786edfbc560b",
+      "fit": {
+        "measured_px": 993,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/walk_6.png",
+      "sha256": "3673ccd570b5bd1d94e448d8f4e4849e282cf8c82c5d4f80ff176a24572a3926",
+      "fit": {
+        "measured_px": 988,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 27,
+        "palette_colors_used": 27,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/kuro-neko-spirit/walk_7.png",
+      "sha256": "3677a4042547a8a2862ba5951af4a5d2b63da5c2da792d293a01229190bf744f",
+      "fit": {
+        "measured_px": 1023,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 27,
+        "palette_colors_used": 27,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    }
+  ]
+}

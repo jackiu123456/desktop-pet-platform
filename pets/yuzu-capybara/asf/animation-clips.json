@@ -1,0 +1,2730 @@
+{
+  "schema": "generate2dsprite.animation_clips.v2",
+  "source_manifest": {
+    "path": "../../yuzu-capybara-clips-manifest.json",
+    "file_sha256": "9805c21e10645b8a1b71048768410195ad767f4f7a4f9397b3f3615ff395c255",
+    "copy": "source-manifest.json"
+  },
+  "frame_size": [
+    56,
+    56
+  ],
+  "anchor_px": [
+    28,
+    51
+  ],
+  "anchor_semantics": "shared canvas/root origin, often a ground reference; not per-frame visible bottom",
+  "sampling": "nearest",
+  "pixel_art": true,
+  "art_source": "existing",
+  "body_height_px": 45,
+  "frames": [
+    {
+      "index": 0,
+      "name": "idle_0",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/idle_0.png",
+        "file_sha256": "f65d46b2567b7163cdf8455fdad2f31c3f3ace84086a3718a888748484a727bb",
+        "bytes": 1984,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "c2e17b67d9a29dd8017157865775da77da7f5c7fbe9959721480b43aeb28df71",
+      "transparent_pixel_count": 2017,
+      "visible_pixel_count": 1119,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-00.png"
+    },
+    {
+      "index": 1,
+      "name": "idle_1",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/idle_1.png",
+        "file_sha256": "2aaaa9a7ddfdebf46282cb7c2c933b57f722c0bd462129fbe84bc969485c9633",
+        "bytes": 1956,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "ca644d8d0720c632b2213cdd3daa5cd9c91b16758d8ce0b757238ee0ea1d5a50",
+      "transparent_pixel_count": 2016,
+      "visible_pixel_count": 1120,
+      "near_duplicates": [
+        18
+      ],
+      "holds": [],
+      "file": "frames/frame-01.png"
+    },
+    {
+      "index": 2,
+      "name": "idle_2",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/idle_2.png",
+        "file_sha256": "07c0be69fa77576a3861ddec901405d1fc8386db8225efa5250b3ca09516bf4a",
+        "bytes": 2058,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "04290a90065785d04c81d8e357a4aea3dcd953d96ba0568922adeb23620c820c",
+      "transparent_pixel_count": 1971,
+      "visible_pixel_count": 1165,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-02.png"
+    },
+    {
+      "index": 3,
+      "name": "idle_3",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/idle_3.png",
+        "file_sha256": "b847419947bb72c08d268966934aff0621681513f6d27da203daff4eae71672b",
+        "bytes": 1901,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "757f91b1e3259536055fb54ec06c7c9ac3e8e05feca3542bae4b83f25d74cfac",
+      "transparent_pixel_count": 2005,
+      "visible_pixel_count": 1131,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-03.png"
+    },
+    {
+      "index": 4,
+      "name": "idle_4",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/idle_4.png",
+        "file_sha256": "88e55d0ba2a0f3a6d3f8903f5ea053b979ad77a5a8c130a973cf9e3a750c1658",
+        "bytes": 2082,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "a8539af498e0488c5a7f7a147f8795e5293d53a923b31ec55976ab1d9c672d8a",
+      "transparent_pixel_count": 1984,
+      "visible_pixel_count": 1152,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-04.png"
+    },
+    {
+      "index": 5,
+      "name": "idle_5",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/idle_5.png",
+        "file_sha256": "0c7fd63112b7872cc1e2c8672af56b25d730312a7096811f5cf1e02ed69051a9",
+        "bytes": 1994,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "93ddd1b1527efd1711afd66b9306b23806f99493146f28c8e5edebf787754f47",
+      "transparent_pixel_count": 1972,
+      "visible_pixel_count": 1164,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-05.png"
+    },
+    {
+      "index": 6,
+      "name": "walk_0",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/walk_0.png",
+        "file_sha256": "2fc025c50b3b3d8e6085616849aa9e6bd671f39f10b13007f50c26eded131ed5",
+        "bytes": 1942,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "e41745988411c490d16bcdaa8af2380fd95e6c55a509ecb4f963545117fea5d6",
+      "transparent_pixel_count": 1911,
+      "visible_pixel_count": 1225,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-06.png"
+    },
+    {
+      "index": 7,
+      "name": "walk_1",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/walk_1.png",
+        "file_sha256": "68e2be2be77fa365fdad0bab7166e3205fc73a6703ee080aba68fc9741ed6f0a",
+        "bytes": 1957,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "81877a88b73ff859b3baa795007c15ad9f7f50982b9b34bbca852b0b2851cd93",
+      "transparent_pixel_count": 1924,
+      "visible_pixel_count": 1212,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-07.png"
+    },
+    {
+      "index": 8,
+      "name": "walk_2",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/walk_2.png",
+        "file_sha256": "5e5c61aca97b0774909d5569bec0e13d680d4913df772f7a7d43cb22cc36a5ec",
+        "bytes": 1909,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "5e431ca257017d0218d9d235a5e2a4535996e88f51a5993ade18c406a4641598",
+      "transparent_pixel_count": 1940,
+      "visible_pixel_count": 1196,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-08.png"
+    },
+    {
+      "index": 9,
+      "name": "walk_3",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/walk_3.png",
+        "file_sha256": "fc4c1d978aa9b0f096ff7fee991fea5e0bf4578764fe81f0ac6dcd69a3eca9c2",
+        "bytes": 1985,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "e07e6cfd42edc593d55be4d3e26052c0fdd8a39f04ee0a47e0c2c4934f2baadf",
+      "transparent_pixel_count": 1926,
+      "visible_pixel_count": 1210,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-09.png"
+    },
+    {
+      "index": 10,
+      "name": "walk_4",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/walk_4.png",
+        "file_sha256": "5df7cfe811007ff9a79e6323f177b773ebcc7980b4bbb2a4d3ae0ba81bbc2183",
+        "bytes": 2001,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "9cf698183790be3fa9c83958c27ac4a7c6a540d4c0582d108c46f78f6eadc56d",
+      "transparent_pixel_count": 1912,
+      "visible_pixel_count": 1224,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-10.png"
+    },
+    {
+      "index": 11,
+      "name": "walk_5",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/walk_5.png",
+        "file_sha256": "c12307c11e00093065938c75f4ab255b59e1df6bcb647def5ed77df169ae3e9e",
+        "bytes": 1908,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "f0cb765d23f47d6649ece026dfaeed1beaf0500b89bc787bf8678a7ea104a2c3",
+      "transparent_pixel_count": 1927,
+      "visible_pixel_count": 1209,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-11.png"
+    },
+    {
+      "index": 12,
+      "name": "walk_6",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/walk_6.png",
+        "file_sha256": "f6641b3746a7b9258e949f17a179cde7d57e59a233a6ecc162faff68280d77bb",
+        "bytes": 1899,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "f542fc82003302ee0d5fe63b9859e0beb781b977b386d2a82ad9a65396aa4e9e",
+      "transparent_pixel_count": 1933,
+      "visible_pixel_count": 1203,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-12.png"
+    },
+    {
+      "index": 13,
+      "name": "walk_7",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/walk_7.png",
+        "file_sha256": "d3948b51fd31bc0797e68aee1dcdfd352f404be816ee164d780f5a00862de2d8",
+        "bytes": 1892,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "7f5cd0a873ca4fc7313ec641aa3d6df49f2e34f48105592b84b44ba5f692a669",
+      "transparent_pixel_count": 1937,
+      "visible_pixel_count": 1199,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-13.png"
+    },
+    {
+      "index": 14,
+      "name": "sleep_0",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/sleep_0.png",
+        "file_sha256": "c139eccf9b29b87779d90bf3b1aa6e106b5831cac7d3065c6cc68539d26d7620",
+        "bytes": 1706,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "669df0cfb47f66c1668f04d8e65a95927d21f9f9fa64267e85b6f2c81aa8e78d",
+      "transparent_pixel_count": 2022,
+      "visible_pixel_count": 1114,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-14.png"
+    },
+    {
+      "index": 15,
+      "name": "sleep_1",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/sleep_1.png",
+        "file_sha256": "1df58f6782f5542ddd2321552b1b6ef2d282001d5b19fb267021fda3cd3e2e8e",
+        "bytes": 1758,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "26c985704309fbc79e5a58a3074728b3d4f5584d9689ed7e21e8a3996697612c",
+      "transparent_pixel_count": 1987,
+      "visible_pixel_count": 1149,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-15.png"
+    },
+    {
+      "index": 16,
+      "name": "sleep_2",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/sleep_2.png",
+        "file_sha256": "a43079b695125d51387fb93a64fc4cc362efb4c38861570f1df27363529c587c",
+        "bytes": 1765,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "d16feada64bc7a23a82ec3cade5629b0610f9706b436b625ce7a7016fd5072d3",
+      "transparent_pixel_count": 1979,
+      "visible_pixel_count": 1157,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-16.png"
+    },
+    {
+      "index": 17,
+      "name": "sleep_3",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/sleep_3.png",
+        "file_sha256": "b50722f8506125e41db0531ed24c40076a47bd660ac57a664c13dea6c7f0854c",
+        "bytes": 1711,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "98cbb5e3741e800f643bf5a098da45b28e1126f8a2cbb4b5b2a25ca422b5536b",
+      "transparent_pixel_count": 2015,
+      "visible_pixel_count": 1121,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-17.png"
+    },
+    {
+      "index": 18,
+      "name": "happy_0",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/happy_0.png",
+        "file_sha256": "9109f15a7382aec6b80fb444d92b030cc4a36640c0b56818d86c500d98296c56",
+        "bytes": 1695,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "e3550928bc3fa3f47f5e2dd2ccb80969739c1292db8200f005b93162198075e8",
+      "transparent_pixel_count": 2016,
+      "visible_pixel_count": 1120,
+      "near_duplicates": [
+        1
+      ],
+      "holds": [],
+      "file": "frames/frame-18.png"
+    },
+    {
+      "index": 19,
+      "name": "happy_1",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/happy_1.png",
+        "file_sha256": "88a18b280405933acd40c1c64d59e19b63fe88e60e81628db7800a1410aa150c",
+        "bytes": 1775,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "01fcd884a482c18bf63b04dc52850ec997f7389809c3250fab4b0dee38330cde",
+      "transparent_pixel_count": 2014,
+      "visible_pixel_count": 1122,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-19.png"
+    },
+    {
+      "index": 20,
+      "name": "happy_2",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/happy_2.png",
+        "file_sha256": "ad7b997fd867a59365ab32447f52a9350bfc06e7404c961f071ba2286c85d30a",
+        "bytes": 1786,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "4b4cc08f4f9cc20bd7239318e70332e63fda581496098109e725b069cedbe649",
+      "transparent_pixel_count": 2014,
+      "visible_pixel_count": 1122,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-20.png"
+    },
+    {
+      "index": 21,
+      "name": "happy_3",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/happy_3.png",
+        "file_sha256": "8c56530803ca9495800520948c7ec429243b52b4df19b5a53134528d45ab4220",
+        "bytes": 1773,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "14259f3338c03c61397394ca08b40f785dad9fdcf9da6af76c1ea6f8febe2b6e",
+      "transparent_pixel_count": 2014,
+      "visible_pixel_count": 1122,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-21.png"
+    },
+    {
+      "index": 22,
+      "name": "pet_0",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/pet_0.png",
+        "file_sha256": "284b1fe69d62d116e0015ddc6c3b68872d0b0866e861a01617ed2116cb101aa6",
+        "bytes": 1667,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "0bfef9b3702e87252390d97a715c6e2b0dd9ea08482db461723612e0b09ddfc1",
+      "transparent_pixel_count": 2078,
+      "visible_pixel_count": 1058,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-22.png"
+    },
+    {
+      "index": 23,
+      "name": "pet_1",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/pet_1.png",
+        "file_sha256": "87c08f076d6ede5e0b063b6ada2d5b002df9c36b6b3f93e511080fe6538e00e9",
+        "bytes": 1810,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "df1b22ad37160c75dd1adab00f5e25a60b493feaf53c37704e79c71a51224745",
+      "transparent_pixel_count": 2096,
+      "visible_pixel_count": 1040,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-23.png"
+    },
+    {
+      "index": 24,
+      "name": "feed_0",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/feed_0.png",
+        "file_sha256": "fdce5c629bc68a888a160c7164aa6aea7b721a48f261ccd8fdc6e324234cff05",
+        "bytes": 1805,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "32ba4bf377e3e11f554772b2920cb60516159802a654b6b1d5bbf252378c30e0",
+      "transparent_pixel_count": 1952,
+      "visible_pixel_count": 1184,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-24.png"
+    },
+    {
+      "index": 25,
+      "name": "feed_1",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/feed_1.png",
+        "file_sha256": "ad964a3327953207a3a41a52f58b95310a41cc1b232063146a36b562652fb3fc",
+        "bytes": 1928,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "125717ed5ab3aba6ce47005a817de7ec32552a80a5cf736d67c28c7a23e2bcab",
+      "transparent_pixel_count": 1969,
+      "visible_pixel_count": 1167,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-25.png"
+    },
+    {
+      "index": 26,
+      "name": "feed_2",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/feed_2.png",
+        "file_sha256": "bb1992483ff77ad8308f1ee36b70acb3eec2ff57ef838fa2fe6fa1e51aee2e7f",
+        "bytes": 1882,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "e30d7019a4438f9aa6cb0caed0f5165f89d463a34d4a22c3fab5fa0cfac1fb25",
+      "transparent_pixel_count": 1967,
+      "visible_pixel_count": 1169,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-26.png"
+    },
+    {
+      "index": 27,
+      "name": "feed_3",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/feed_3.png",
+        "file_sha256": "fcbc6b8d6344554399fc91997bd06edecca409971b7230d10c89d1a353609480",
+        "bytes": 1893,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "17af12a7c4bbc2e327720d878870c6ea81f04e31684b5226014a5b24bc99d585",
+      "transparent_pixel_count": 1978,
+      "visible_pixel_count": 1158,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-27.png"
+    },
+    {
+      "index": 28,
+      "name": "drag_0",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/drag_0.png",
+        "file_sha256": "4d2d45cf2bdfa999326d9a905b41d5639cd8b9a283e6669f89f4438bebdff85a",
+        "bytes": 1522,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "819cfe9dfc572995a9e27a43ee9ff7cbc991c741c4332d592344b30875994123",
+      "transparent_pixel_count": 2241,
+      "visible_pixel_count": 895,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-28.png"
+    },
+    {
+      "index": 29,
+      "name": "drag_1",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/drag_1.png",
+        "file_sha256": "382c52d39c1f4317c6775035560ea8deb272bdcfa096b2303f42abe7010cab61",
+        "bytes": 1491,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "536567a4a113865a181c4779ac52609c87d5b240aa785d2604c0d77009daa4d3",
+      "transparent_pixel_count": 2246,
+      "visible_pixel_count": 890,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-29.png"
+    },
+    {
+      "index": 30,
+      "name": "fall_0",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/fall_0.png",
+        "file_sha256": "0c450323c8b60eaaeb0ace18e60696b1c85d0e849d40a4066355a54e1b1bd1c2",
+        "bytes": 1512,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "616f9ec5abbbfa61b8fe090cff93e51116cd2b8f1691d8a493a534fc08a9de69",
+      "transparent_pixel_count": 2311,
+      "visible_pixel_count": 825,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-30.png"
+    },
+    {
+      "index": 31,
+      "name": "fall_1",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/fall_1.png",
+        "file_sha256": "c8703c8579b6c85c71c9821ed3ecec56064177ca514e7f63cbc496ad14a7c23b",
+        "bytes": 1442,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "ea357e60789c2f0a5d104b208c1c38464ef7c50e5626d77a986244d95c797d2a",
+      "transparent_pixel_count": 2359,
+      "visible_pixel_count": 777,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-31.png"
+    },
+    {
+      "index": 32,
+      "name": "land_0",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/land_0.png",
+        "file_sha256": "be56a71dd5cdf89c3c1f10f99c7b0f622d72081ef85e3897b45abe8037b0c53c",
+        "bytes": 1239,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "039564a120d6532fc559f3508b7cd74ea7519acb47a2a5631ee5b265143a02d0",
+      "transparent_pixel_count": 2465,
+      "visible_pixel_count": 671,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-32.png"
+    },
+    {
+      "index": 33,
+      "name": "land_1",
+      "source": {
+        "path": "../../final_1x/yuzu-capybara/land_1.png",
+        "file_sha256": "f5dc9eeefa8907852aa0959fd07de3a587e7d6e6f1634a5a9dde40c8b221305c",
+        "bytes": 1457,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "c1fdef52e8ad1f1a4f6112fe40d54e7b7be457ab3dbbb94f472a4f5a99144b9b",
+      "transparent_pixel_count": 2361,
+      "visible_pixel_count": 775,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-33.png"
+    }
+  ],
+  "clips": {
+    "idle": {
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "duration_ms": [
+        4000,
+        1100,
+        150,
+        150,
+        750,
+        150
+      ],
+      "loop": true,
+      "total_duration_ms": 6300,
+      "nominal_fps": null,
+      "average_fps": 0.9523809523809523,
+      "loop_policy": "cycle",
+      "timing_source": "ticks",
+      "ticks": [
+        240,
+        66,
+        9,
+        9,
+        45,
+        9
+      ],
+      "tick_hz": 60,
+      "events_ms": [],
+      "tick_grid": {
+        "hz": 60,
+        "max_drift_ms": 0.0,
+        "frame_ticks": [
+          240,
+          66,
+          9,
+          9,
+          45,
+          9
+        ],
+        "zero_tick_positions": [],
+        "even": false,
+        "cycle_ticks": 378.0,
+        "cycle_aligned": true,
+        "method": "cumulative integer-ms frame boundaries rounded half-up to the nearest tick"
+      },
+      "holds": [],
+      "seam": {
+        "frames": 6,
+        "seam": 3.205596,
+        "adjacent_median": 7.873964,
+        "adjacent_p95": 12.767283,
+        "adjacent_max": 13.477838,
+        "seam_over_median": 0.407113,
+        "seam_over_p95": 0.251079,
+        "method": "premultiplied RGBA mean absolute difference (0-255); seam = last -> first",
+        "adjacent_mean": 7.054703,
+        "wrap_ratio": 0.454391
+      },
+      "preview": {
+        "file": "clips/clip-00.webp",
+        "decoded_frames": [
+          {
+            "index": 0,
+            "start_ms": 0,
+            "duration_ms": 4000,
+            "clip_positions": [
+              0
+            ]
+          },
+          {
+            "index": 1,
+            "start_ms": 4000,
+            "duration_ms": 1100,
+            "clip_positions": [
+              1
+            ]
+          },
+          {
+            "index": 2,
+            "start_ms": 5100,
+            "duration_ms": 150,
+            "clip_positions": [
+              2
+            ]
+          },
+          {
+            "index": 3,
+            "start_ms": 5250,
+            "duration_ms": 150,
+            "clip_positions": [
+              3
+            ]
+          },
+          {
+            "index": 4,
+            "start_ms": 5400,
+            "duration_ms": 750,
+            "clip_positions": [
+              4
+            ]
+          },
+          {
+            "index": 5,
+            "start_ms": 6150,
+            "duration_ms": 150,
+            "clip_positions": [
+              5
+            ]
+          }
+        ],
+        "decoded_frame_count": 6,
+        "total_duration_ms": 6300,
+        "native_loop_count": 0,
+        "timeline_verified": true,
+        "alpha_and_visible_rgb_exact": true,
+        "hidden_rgb_guaranteed": false,
+        "lossless": true,
+        "file_sha256": "9b44792c8a32b863ff6754bfb1c27068fa12c8ced9e34c1f8e0f9ccd3a04816b",
+        "scale": 2
+      },
+      "transitions": [
+        {
+          "from_position": 0,
+          "to_position": 1,
+          "premultiplied_rgb_mae": 0.848639,
+          "alpha_mae": 0.081314,
+          "changed_visible_pixels": 188
+        },
+        {
+          "from_position": 1,
+          "to_position": 2,
+          "premultiplied_rgb_mae": 3.016582,
+          "alpha_mae": 4.30963,
+          "changed_visible_pixels": 384
+        },
+        {
+          "from_position": 2,
+          "to_position": 3,
+          "premultiplied_rgb_mae": 11.682185,
+          "alpha_mae": 18.864796,
+          "changed_visible_pixels": 781
+        },
+        {
+          "from_position": 3,
+          "to_position": 4,
+          "premultiplied_rgb_mae": 9.032207,
+          "alpha_mae": 12.603635,
+          "changed_visible_pixels": 689
+        },
+        {
+          "from_position": 4,
+          "to_position": 5,
+          "premultiplied_rgb_mae": 6.866603,
+          "alpha_mae": 10.896046,
+          "changed_visible_pixels": 579
+        }
+      ],
+      "last_to_first": {
+        "applies_to_playback": true,
+        "premultiplied_rgb_mae": 2.837585,
+        "alpha_mae": 4.30963,
+        "changed_visible_pixels": 379
+      }
+    },
+    "walk": {
+      "frames": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "duration_ms": [
+        117,
+        116,
+        117,
+        117,
+        116,
+        117,
+        117,
+        116
+      ],
+      "loop": true,
+      "total_duration_ms": 933,
+      "nominal_fps": 8.571428571428571,
+      "average_fps": 8.57449088960343,
+      "loop_policy": "cycle",
+      "timing_source": "ticks",
+      "ticks": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "tick_hz": 60,
+      "fps_rational": "60/7",
+      "events_ms": [],
+      "tick_grid": {
+        "hz": 60,
+        "max_drift_ms": 0.333,
+        "frame_ticks": [
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7
+        ],
+        "zero_tick_positions": [],
+        "even": true,
+        "cycle_ticks": 55.98,
+        "cycle_aligned": false,
+        "method": "cumulative integer-ms frame boundaries rounded half-up to the nearest tick"
+      },
+      "holds": [],
+      "seam": {
+        "frames": 8,
+        "seam": 9.788744,
+        "adjacent_median": 7.318001,
+        "adjacent_p95": 7.954719,
+        "adjacent_max": 7.967156,
+        "seam_over_median": 1.337625,
+        "seam_over_p95": 1.230558,
+        "method": "premultiplied RGBA mean absolute difference (0-255); seam = last -> first",
+        "adjacent_mean": 6.993873,
+        "wrap_ratio": 1.399617
+      },
+      "preview": {
+        "file": "clips/clip-01.webp",
+        "decoded_frames": [
+          {
+            "index": 0,
+            "start_ms": 0,
+            "duration_ms": 117,
+            "clip_positions": [
+              0
+            ]
+          },
+          {
+            "index": 1,
+            "start_ms": 117,
+            "duration_ms": 116,
+            "clip_positions": [
+              1
+            ]
+          },
+          {
+            "index": 2,
+            "start_ms": 233,
+            "duration_ms": 117,
+            "clip_positions": [
+              2
+            ]
+          },
+          {
+            "index": 3,
+            "start_ms": 350,
+            "duration_ms": 117,
+            "clip_positions": [
+              3
+            ]
+          },
+          {
+            "index": 4,
+            "start_ms": 467,
+            "duration_ms": 116,
+            "clip_positions": [
+              4
+            ]
+          },
+          {
+            "index": 5,
+            "start_ms": 583,
+            "duration_ms": 117,
+            "clip_positions": [
+              5
+            ]
+          },
+          {
+            "index": 6,
+            "start_ms": 700,
+            "duration_ms": 117,
+            "clip_positions": [
+              6
+            ]
+          },
+          {
+            "index": 7,
+            "start_ms": 817,
+            "duration_ms": 116,
+            "clip_positions": [
+              7
+            ]
+          }
+        ],
+        "decoded_frame_count": 8,
+        "total_duration_ms": 933,
+        "native_loop_count": 0,
+        "timeline_verified": true,
+        "alpha_and_visible_rgb_exact": true,
+        "hidden_rgb_guaranteed": false,
+        "lossless": true,
+        "file_sha256": "680b8bc9ce4e84aa33392a4009eb48d72303877166173c703b7ee5a5bdec7e35",
+        "scale": 2
+      },
+      "transitions": [
+        {
+          "from_position": 0,
+          "to_position": 1,
+          "premultiplied_rgb_mae": 6.042198,
+          "alpha_mae": 13.742028,
+          "changed_visible_pixels": 530
+        },
+        {
+          "from_position": 1,
+          "to_position": 2,
+          "premultiplied_rgb_mae": 5.444622,
+          "alpha_mae": 11.221301,
+          "changed_visible_pixels": 504
+        },
+        {
+          "from_position": 2,
+          "to_position": 3,
+          "premultiplied_rgb_mae": 3.843112,
+          "alpha_mae": 7.155612,
+          "changed_visible_pixels": 448
+        },
+        {
+          "from_position": 3,
+          "to_position": 4,
+          "premultiplied_rgb_mae": 5.854273,
+          "alpha_mae": 11.709184,
+          "changed_visible_pixels": 569
+        },
+        {
+          "from_position": 4,
+          "to_position": 5,
+          "premultiplied_rgb_mae": 6.149554,
+          "alpha_mae": 13.254145,
+          "changed_visible_pixels": 556
+        },
+        {
+          "from_position": 5,
+          "to_position": 6,
+          "premultiplied_rgb_mae": 5.381271,
+          "alpha_mae": 10.896046,
+          "changed_visible_pixels": 507
+        },
+        {
+          "from_position": 6,
+          "to_position": 7,
+          "premultiplied_rgb_mae": 5.673363,
+          "alpha_mae": 12.684949,
+          "changed_visible_pixels": 533
+        }
+      ],
+      "last_to_first": {
+        "applies_to_playback": true,
+        "premultiplied_rgb_mae": 7.359694,
+        "alpha_mae": 17.075893,
+        "changed_visible_pixels": 602
+      }
+    },
+    "sleep": {
+      "frames": [
+        14,
+        15,
+        16,
+        17
+      ],
+      "duration_ms": [
+        450,
+        450,
+        600,
+        450
+      ],
+      "loop": true,
+      "total_duration_ms": 1950,
+      "nominal_fps": null,
+      "average_fps": 2.051282051282051,
+      "loop_policy": "cycle",
+      "timing_source": "ticks",
+      "ticks": [
+        27,
+        27,
+        36,
+        27
+      ],
+      "tick_hz": 60,
+      "events_ms": [],
+      "tick_grid": {
+        "hz": 60,
+        "max_drift_ms": 0.0,
+        "frame_ticks": [
+          27,
+          27,
+          36,
+          27
+        ],
+        "zero_tick_positions": [],
+        "even": false,
+        "cycle_ticks": 117.0,
+        "cycle_aligned": true,
+        "method": "cumulative integer-ms frame boundaries rounded half-up to the nearest tick"
+      },
+      "holds": [],
+      "seam": {
+        "frames": 4,
+        "seam": 1.579879,
+        "adjacent_median": 2.299984,
+        "adjacent_p95": 3.371532,
+        "adjacent_max": 3.490593,
+        "seam_over_median": 0.686909,
+        "seam_over_p95": 0.468594,
+        "method": "premultiplied RGBA mean absolute difference (0-255); seam = last -> first",
+        "adjacent_mean": 2.634832,
+        "wrap_ratio": 0.599613
+      },
+      "preview": {
+        "file": "clips/clip-02.webp",
+        "decoded_frames": [
+          {
+            "index": 0,
+            "start_ms": 0,
+            "duration_ms": 450,
+            "clip_positions": [
+              0
+            ]
+          },
+          {
+            "index": 1,
+            "start_ms": 450,
+            "duration_ms": 450,
+            "clip_positions": [
+              1
+            ]
+          },
+          {
+            "index": 2,
+            "start_ms": 900,
+            "duration_ms": 600,
+            "clip_positions": [
+              2
+            ]
+          },
+          {
+            "index": 3,
+            "start_ms": 1500,
+            "duration_ms": 450,
+            "clip_positions": [
+              3
+            ]
+          }
+        ],
+        "decoded_frame_count": 4,
+        "total_duration_ms": 1950,
+        "native_loop_count": 0,
+        "timeline_verified": true,
+        "alpha_and_visible_rgb_exact": true,
+        "hidden_rgb_guaranteed": false,
+        "lossless": true,
+        "file_sha256": "58def675b49e9790721e824a31cbea58962d6ecf9e6f5d1c6429a96cf8af4453",
+        "scale": 2
+      },
+      "transitions": [
+        {
+          "from_position": 0,
+          "to_position": 1,
+          "premultiplied_rgb_mae": 1.869898,
+          "alpha_mae": 2.845982,
+          "changed_visible_pixels": 77
+        },
+        {
+          "from_position": 1,
+          "to_position": 2,
+          "premultiplied_rgb_mae": 2.036671,
+          "alpha_mae": 3.089923,
+          "changed_visible_pixels": 42
+        },
+        {
+          "from_position": 2,
+          "to_position": 3,
+          "premultiplied_rgb_mae": 3.082058,
+          "alpha_mae": 4.716199,
+          "changed_visible_pixels": 103
+        }
+      ],
+      "last_to_first": {
+        "applies_to_playback": true,
+        "premultiplied_rgb_mae": 1.374681,
+        "alpha_mae": 2.195472,
+        "changed_visible_pixels": 27
+      }
+    },
+    "happy": {
+      "frames": [
+        18,
+        19,
+        20,
+        21
+      ],
+      "duration_ms": [
+        117,
+        150,
+        233,
+        167
+      ],
+      "loop": false,
+      "total_duration_ms": 667,
+      "nominal_fps": null,
+      "average_fps": 5.997001499250374,
+      "loop_policy": "oneshot",
+      "timing_source": "ticks",
+      "ticks": [
+        7,
+        9,
+        14,
+        10
+      ],
+      "tick_hz": 60,
+      "events_ms": [],
+      "tick_grid": {
+        "hz": 60,
+        "max_drift_ms": 0.333,
+        "frame_ticks": [
+          7,
+          9,
+          14,
+          10
+        ],
+        "zero_tick_positions": [],
+        "even": false,
+        "cycle_ticks": 40.02,
+        "cycle_aligned": false,
+        "method": "cumulative integer-ms frame boundaries rounded half-up to the nearest tick"
+      },
+      "holds": [],
+      "preview": {
+        "file": "clips/clip-03.webp",
+        "decoded_frames": [
+          {
+            "index": 0,
+            "start_ms": 0,
+            "duration_ms": 117,
+            "clip_positions": [
+              0
+            ]
+          },
+          {
+            "index": 1,
+            "start_ms": 117,
+            "duration_ms": 150,
+            "clip_positions": [
+              1
+            ]
+          },
+          {
+            "index": 2,
+            "start_ms": 267,
+            "duration_ms": 233,
+            "clip_positions": [
+              2
+            ]
+          },
+          {
+            "index": 3,
+            "start_ms": 500,
+            "duration_ms": 167,
+            "clip_positions": [
+              3
+            ]
+          }
+        ],
+        "decoded_frame_count": 4,
+        "total_duration_ms": 667,
+        "native_loop_count": 1,
+        "timeline_verified": true,
+        "alpha_and_visible_rgb_exact": true,
+        "hidden_rgb_guaranteed": false,
+        "lossless": true,
+        "file_sha256": "01f82d5c0def6c4ff8d805711c5bec312d8ed59d30c3cbf6689b4d4b603e1adb",
+        "scale": 2
+      },
+      "transitions": [
+        {
+          "from_position": 0,
+          "to_position": 1,
+          "premultiplied_rgb_mae": 13.000851,
+          "alpha_mae": 22.767857,
+          "changed_visible_pixels": 797
+        },
+        {
+          "from_position": 1,
+          "to_position": 2,
+          "premultiplied_rgb_mae": 5.880208,
+          "alpha_mae": 9.107143,
+          "changed_visible_pixels": 511
+        },
+        {
+          "from_position": 2,
+          "to_position": 3,
+          "premultiplied_rgb_mae": 9.915178,
+          "alpha_mae": 16.425383,
+          "changed_visible_pixels": 692
+        }
+      ],
+      "last_to_first": {
+        "applies_to_playback": false,
+        "premultiplied_rgb_mae": 10.209715,
+        "alpha_mae": 17.726403,
+        "changed_visible_pixels": 744
+      }
+    },
+    "pet": {
+      "frames": [
+        22,
+        23
+      ],
+      "duration_ms": [
+        267,
+        266
+      ],
+      "loop": true,
+      "total_duration_ms": 533,
+      "nominal_fps": 3.75,
+      "average_fps": 3.75234521575985,
+      "loop_policy": "cycle",
+      "timing_source": "ticks",
+      "ticks": [
+        16,
+        16
+      ],
+      "tick_hz": 60,
+      "fps_rational": "15/4",
+      "events_ms": [],
+      "tick_grid": {
+        "hz": 60,
+        "max_drift_ms": 0.333,
+        "frame_ticks": [
+          16,
+          16
+        ],
+        "zero_tick_positions": [],
+        "even": true,
+        "cycle_ticks": 31.98,
+        "cycle_aligned": false,
+        "method": "cumulative integer-ms frame boundaries rounded half-up to the nearest tick"
+      },
+      "holds": [],
+      "seam": {
+        "frames": 2,
+        "seam": 13.771763,
+        "adjacent_median": 13.771763,
+        "adjacent_p95": 13.771763,
+        "adjacent_max": 13.771763,
+        "seam_over_median": 1.0,
+        "seam_over_p95": 1.0,
+        "method": "premultiplied RGBA mean absolute difference (0-255); seam = last -> first",
+        "adjacent_mean": 13.771763,
+        "wrap_ratio": 1.0
+      },
+      "preview": {
+        "file": "clips/clip-04.webp",
+        "decoded_frames": [
+          {
+            "index": 0,
+            "start_ms": 0,
+            "duration_ms": 267,
+            "clip_positions": [
+              0
+            ]
+          },
+          {
+            "index": 1,
+            "start_ms": 267,
+            "duration_ms": 266,
+            "clip_positions": [
+              1
+            ]
+          }
+        ],
+        "decoded_frame_count": 2,
+        "total_duration_ms": 533,
+        "native_loop_count": 0,
+        "timeline_verified": true,
+        "alpha_and_visible_rgb_exact": true,
+        "hidden_rgb_guaranteed": false,
+        "lossless": true,
+        "file_sha256": "6c59d6ef59bf12d13699a25a37c21b6115f04ebb2cb8020dc3f65c9d3bf7597a",
+        "scale": 2
+      },
+      "transitions": [
+        {
+          "from_position": 0,
+          "to_position": 1,
+          "premultiplied_rgb_mae": 12.019876,
+          "alpha_mae": 19.027423,
+          "changed_visible_pixels": 734
+        }
+      ],
+      "last_to_first": {
+        "applies_to_playback": true,
+        "premultiplied_rgb_mae": 12.019876,
+        "alpha_mae": 19.027423,
+        "changed_visible_pixels": 734
+      }
+    },
+    "feed": {
+      "frames": [
+        24,
+        25,
+        26,
+        27
+      ],
+      "duration_ms": [
+        450,
+        450,
+        450,
+        750
+      ],
+      "loop": false,
+      "total_duration_ms": 2100,
+      "nominal_fps": null,
+      "average_fps": 1.9047619047619047,
+      "loop_policy": "oneshot",
+      "timing_source": "ticks",
+      "ticks": [
+        27,
+        27,
+        27,
+        45
+      ],
+      "tick_hz": 60,
+      "events_ms": [],
+      "tick_grid": {
+        "hz": 60,
+        "max_drift_ms": 0.0,
+        "frame_ticks": [
+          27,
+          27,
+          27,
+          45
+        ],
+        "zero_tick_positions": [],
+        "even": false,
+        "cycle_ticks": 126.0,
+        "cycle_aligned": true,
+        "method": "cumulative integer-ms frame boundaries rounded half-up to the nearest tick"
+      },
+      "holds": [],
+      "preview": {
+        "file": "clips/clip-05.webp",
+        "decoded_frames": [
+          {
+            "index": 0,
+            "start_ms": 0,
+            "duration_ms": 450,
+            "clip_positions": [
+              0
+            ]
+          },
+          {
+            "index": 1,
+            "start_ms": 450,
+            "duration_ms": 450,
+            "clip_positions": [
+              1
+            ]
+          },
+          {
+            "index": 2,
+            "start_ms": 900,
+            "duration_ms": 450,
+            "clip_positions": [
+              2
+            ]
+          },
+          {
+            "index": 3,
+            "start_ms": 1350,
+            "duration_ms": 750,
+            "clip_positions": [
+              3
+            ]
+          }
+        ],
+        "decoded_frame_count": 4,
+        "total_duration_ms": 2100,
+        "native_loop_count": 1,
+        "timeline_verified": true,
+        "alpha_and_visible_rgb_exact": true,
+        "hidden_rgb_guaranteed": false,
+        "lossless": true,
+        "file_sha256": "2862eca9b5305e044d6507524f4d9d085dfe3e689caabcbda8432a74bd303cf2",
+        "scale": 2
+      },
+      "transitions": [
+        {
+          "from_position": 0,
+          "to_position": 1,
+          "premultiplied_rgb_mae": 4.377338,
+          "alpha_mae": 3.171237,
+          "changed_visible_pixels": 430
+        },
+        {
+          "from_position": 1,
+          "to_position": 2,
+          "premultiplied_rgb_mae": 5.259141,
+          "alpha_mae": 5.854592,
+          "changed_visible_pixels": 519
+        },
+        {
+          "from_position": 2,
+          "to_position": 3,
+          "premultiplied_rgb_mae": 7.426977,
+          "alpha_mae": 11.465242,
+          "changed_visible_pixels": 629
+        }
+      ],
+      "last_to_first": {
+        "applies_to_playback": false,
+        "premultiplied_rgb_mae": 6.557292,
+        "alpha_mae": 9.107143,
+        "changed_visible_pixels": 608
+      }
+    },
+    "drag": {
+      "frames": [
+        28,
+        29
+      ],
+      "duration_ms": [
+        183,
+        184
+      ],
+      "loop": true,
+      "total_duration_ms": 367,
+      "nominal_fps": 5.454545454545454,
+      "average_fps": 5.449591280653951,
+      "loop_policy": "cycle",
+      "timing_source": "ticks",
+      "ticks": [
+        11,
+        11
+      ],
+      "tick_hz": 60,
+      "fps_rational": "60/11",
+      "events_ms": [],
+      "tick_grid": {
+        "hz": 60,
+        "max_drift_ms": 0.333,
+        "frame_ticks": [
+          11,
+          11
+        ],
+        "zero_tick_positions": [],
+        "even": true,
+        "cycle_ticks": 22.02,
+        "cycle_aligned": false,
+        "method": "cumulative integer-ms frame boundaries rounded half-up to the nearest tick"
+      },
+      "holds": [],
+      "seam": {
+        "frames": 2,
+        "seam": 12.777583,
+        "adjacent_median": 12.777583,
+        "adjacent_p95": 12.777583,
+        "adjacent_max": 12.777583,
+        "seam_over_median": 1.0,
+        "seam_over_p95": 1.0,
+        "method": "premultiplied RGBA mean absolute difference (0-255); seam = last -> first",
+        "adjacent_mean": 12.777583,
+        "wrap_ratio": 1.0
+      },
+      "preview": {
+        "file": "clips/clip-06.webp",
+        "decoded_frames": [
+          {
+            "index": 0,
+            "start_ms": 0,
+            "duration_ms": 183,
+            "clip_positions": [
+              0
+            ]
+          },
+          {
+            "index": 1,
+            "start_ms": 183,
+            "duration_ms": 184,
+            "clip_positions": [
+              1
+            ]
+          }
+        ],
+        "decoded_frame_count": 2,
+        "total_duration_ms": 367,
+        "native_loop_count": 0,
+        "timeline_verified": true,
+        "alpha_and_visible_rgb_exact": true,
+        "hidden_rgb_guaranteed": false,
+        "lossless": true,
+        "file_sha256": "0616fa28d39a1c66d707b187529d40f687087458d2ee2f772d732954351da92e",
+        "scale": 2
+      },
+      "transitions": [
+        {
+          "from_position": 0,
+          "to_position": 1,
+          "premultiplied_rgb_mae": 9.962479,
+          "alpha_mae": 21.222895,
+          "changed_visible_pixels": 643
+        }
+      ],
+      "last_to_first": {
+        "applies_to_playback": true,
+        "premultiplied_rgb_mae": 9.962479,
+        "alpha_mae": 21.222895,
+        "changed_visible_pixels": 643
+      }
+    },
+    "fall": {
+      "frames": [
+        30,
+        31
+      ],
+      "duration_ms": [
+        200,
+        200
+      ],
+      "loop": true,
+      "total_duration_ms": 400,
+      "nominal_fps": 5.0,
+      "average_fps": 5.0,
+      "loop_policy": "cycle",
+      "timing_source": "ticks",
+      "ticks": [
+        12,
+        12
+      ],
+      "tick_hz": 60,
+      "fps_rational": "5/1",
+      "events_ms": [],
+      "tick_grid": {
+        "hz": 60,
+        "max_drift_ms": 0.0,
+        "frame_ticks": [
+          12,
+          12
+        ],
+        "zero_tick_positions": [],
+        "even": true,
+        "cycle_ticks": 24.0,
+        "cycle_aligned": true,
+        "method": "cumulative integer-ms frame boundaries rounded half-up to the nearest tick"
+      },
+      "holds": [],
+      "seam": {
+        "frames": 2,
+        "seam": 10.444914,
+        "adjacent_median": 10.444914,
+        "adjacent_p95": 10.444914,
+        "adjacent_max": 10.444914,
+        "seam_over_median": 1.0,
+        "seam_over_p95": 1.0,
+        "method": "premultiplied RGBA mean absolute difference (0-255); seam = last -> first",
+        "adjacent_mean": 10.444914,
+        "wrap_ratio": 1.0
+      },
+      "preview": {
+        "file": "clips/clip-07.webp",
+        "decoded_frames": [
+          {
+            "index": 0,
+            "start_ms": 0,
+            "duration_ms": 200,
+            "clip_positions": [
+              0
+            ]
+          },
+          {
+            "index": 1,
+            "start_ms": 200,
+            "duration_ms": 200,
+            "clip_positions": [
+              1
+            ]
+          }
+        ],
+        "decoded_frame_count": 2,
+        "total_duration_ms": 400,
+        "native_loop_count": 0,
+        "timeline_verified": true,
+        "alpha_and_visible_rgb_exact": true,
+        "hidden_rgb_guaranteed": false,
+        "lossless": true,
+        "file_sha256": "5004f61d5417a281d42971d8b83d14fedbbd27d34b98ae2e6e1eb688e7637b73",
+        "scale": 2
+      },
+      "transitions": [
+        {
+          "from_position": 0,
+          "to_position": 1,
+          "premultiplied_rgb_mae": 8.505633,
+          "alpha_mae": 16.262755,
+          "changed_visible_pixels": 546
+        }
+      ],
+      "last_to_first": {
+        "applies_to_playback": true,
+        "premultiplied_rgb_mae": 8.505633,
+        "alpha_mae": 16.262755,
+        "changed_visible_pixels": 546
+      }
+    },
+    "land": {
+      "frames": [
+        32,
+        33
+      ],
+      "duration_ms": [
+        117,
+        133
+      ],
+      "loop": false,
+      "total_duration_ms": 250,
+      "nominal_fps": null,
+      "average_fps": 8.0,
+      "loop_policy": "oneshot",
+      "timing_source": "ticks",
+      "ticks": [
+        7,
+        8
+      ],
+      "tick_hz": 60,
+      "events_ms": [],
+      "tick_grid": {
+        "hz": 60,
+        "max_drift_ms": 0.333,
+        "frame_ticks": [
+          7,
+          8
+        ],
+        "zero_tick_positions": [],
+        "even": false,
+        "cycle_ticks": 15.0,
+        "cycle_aligned": true,
+        "method": "cumulative integer-ms frame boundaries rounded half-up to the nearest tick"
+      },
+      "holds": [],
+      "preview": {
+        "file": "clips/clip-08.webp",
+        "decoded_frames": [
+          {
+            "index": 0,
+            "start_ms": 0,
+            "duration_ms": 117,
+            "clip_positions": [
+              0
+            ]
+          },
+          {
+            "index": 1,
+            "start_ms": 117,
+            "duration_ms": 133,
+            "clip_positions": [
+              1
+            ]
+          }
+        ],
+        "decoded_frame_count": 2,
+        "total_duration_ms": 250,
+        "native_loop_count": 1,
+        "timeline_verified": true,
+        "alpha_and_visible_rgb_exact": true,
+        "hidden_rgb_guaranteed": false,
+        "lossless": true,
+        "file_sha256": "1a7d3461b951d624bc3b2fd251519db938c0f1a8bd08410f21f763a5696dce31",
+        "scale": 2
+      },
+      "transitions": [
+        {
+          "from_position": 0,
+          "to_position": 1,
+          "premultiplied_rgb_mae": 14.998831,
+          "alpha_mae": 28.134566,
+          "changed_visible_pixels": 662
+        }
+      ],
+      "last_to_first": {
+        "applies_to_playback": false,
+        "premultiplied_rgb_mae": 14.998831,
+        "alpha_mae": 28.134566,
+        "changed_visible_pixels": 662
+      }
+    }
+  },
+  "states": {
+    "idle": "idle",
+    "moving": "walk"
+  },
+  "diagnostics": {
+    "visible_pixel_duplicate_groups": [],
+    "visual_approval": false,
+    "note": "Pixel differences and duplicates do not establish animation quality or physical root stability.",
+    "near_duplicate_mae": 1.5,
+    "near_duplicate_pairs": [
+      [
+        1,
+        18,
+        0.3685
+      ]
+    ],
+    "tick_hz": 60,
+    "lint": []
+  },
+  "contact_sheet": {
+    "file": "contact-sheet.png",
+    "native_scale": false,
+    "scale": 2,
+    "requested_scale": 2,
+    "annotated_with_shared_root": true,
+    "not_a_runtime_atlas": true,
+    "file_sha256": "bac46f523f0e72472ae7734dbb8905c93764ed65eaabce66ea3323462fc3b632"
+  },
+  "review": {
+    "scale": 2,
+    "requested_scale": 2,
+    "backgrounds": [
+      "light",
+      "dark",
+      "checker"
+    ],
+    "filmstrips": {
+      "idle": {
+        "file": "review/filmstrip-00.png",
+        "backgrounds": [
+          "light",
+          "dark",
+          "checker"
+        ],
+        "positions_shown": 6,
+        "truncated": false
+      },
+      "walk": {
+        "file": "review/filmstrip-01.png",
+        "backgrounds": [
+          "light",
+          "dark",
+          "checker"
+        ],
+        "positions_shown": 8,
+        "truncated": false
+      },
+      "sleep": {
+        "file": "review/filmstrip-02.png",
+        "backgrounds": [
+          "light",
+          "dark",
+          "checker"
+        ],
+        "positions_shown": 4,
+        "truncated": false
+      },
+      "happy": {
+        "file": "review/filmstrip-03.png",
+        "backgrounds": [
+          "light",
+          "dark",
+          "checker"
+        ],
+        "positions_shown": 4,
+        "truncated": false
+      },
+      "pet": {
+        "file": "review/filmstrip-04.png",
+        "backgrounds": [
+          "light",
+          "dark",
+          "checker"
+        ],
+        "positions_shown": 2,
+        "truncated": false
+      },
+      "feed": {
+        "file": "review/filmstrip-05.png",
+        "backgrounds": [
+          "light",
+          "dark",
+          "checker"
+        ],
+        "positions_shown": 4,
+        "truncated": false
+      },
+      "drag": {
+        "file": "review/filmstrip-06.png",
+        "backgrounds": [
+          "light",
+          "dark",
+          "checker"
+        ],
+        "positions_shown": 2,
+        "truncated": false
+      },
+      "fall": {
+        "file": "review/filmstrip-07.png",
+        "backgrounds": [
+          "light",
+          "dark",
+          "checker"
+        ],
+        "positions_shown": 2,
+        "truncated": false
+      },
+      "land": {
+        "file": "review/filmstrip-08.png",
+        "backgrounds": [
+          "light",
+          "dark",
+          "checker"
+        ],
+        "positions_shown": 2,
+        "truncated": false
+      }
+    },
+    "onion": {
+      "idle": {
+        "file": "review/onion-00.png",
+        "background": "checker",
+        "positions_shown": 6,
+        "truncated": false
+      },
+      "walk": {
+        "file": "review/onion-01.png",
+        "background": "checker",
+        "positions_shown": 8,
+        "truncated": false
+      },
+      "sleep": {
+        "file": "review/onion-02.png",
+        "background": "checker",
+        "positions_shown": 4,
+        "truncated": false
+      },
+      "happy": {
+        "file": "review/onion-03.png",
+        "background": "checker",
+        "positions_shown": 4,
+        "truncated": false
+      },
+      "pet": {
+        "file": "review/onion-04.png",
+        "background": "checker",
+        "positions_shown": 2,
+        "truncated": false
+      },
+      "feed": {
+        "file": "review/onion-05.png",
+        "background": "checker",
+        "positions_shown": 4,
+        "truncated": false
+      },
+      "drag": {
+        "file": "review/onion-06.png",
+        "background": "checker",
+        "positions_shown": 2,
+        "truncated": false
+      },
+      "fall": {
+        "file": "review/onion-07.png",
+        "background": "checker",
+        "positions_shown": 2,
+        "truncated": false
+      },
+      "land": {
+        "file": "review/onion-08.png",
+        "background": "checker",
+        "positions_shown": 2,
+        "truncated": false
+      }
+    },
+    "transitions": [],
+    "turn_test": {
+      "file": "review/turn-test.png",
+      "background": "dark",
+      "anchor_mark_rgb": [
+        255,
+        220,
+        80
+      ],
+      "cells": [
+        {
+          "clip": "idle",
+          "frame": 0,
+          "anchor_screen_x": 64,
+          "rows": [
+            [
+              32,
+              144
+            ],
+            [
+              160,
+              272
+            ]
+          ],
+          "mirrored_offset_px": 0,
+          "turn_slide_px": 3.0
+        },
+        {
+          "clip": "walk",
+          "frame": 6,
+          "anchor_screen_x": 192,
+          "rows": [
+            [
+              32,
+              144
+            ],
+            [
+              160,
+              272
+            ]
+          ],
+          "mirrored_offset_px": 0,
+          "turn_slide_px": 5.0
+        },
+        {
+          "clip": "sleep",
+          "frame": 14,
+          "anchor_screen_x": 320,
+          "rows": [
+            [
+              32,
+              144
+            ],
+            [
+              160,
+              272
+            ]
+          ],
+          "mirrored_offset_px": 0,
+          "turn_slide_px": 1.0
+        },
+        {
+          "clip": "happy",
+          "frame": 18,
+          "anchor_screen_x": 448,
+          "rows": [
+            [
+              32,
+              144
+            ],
+            [
+              160,
+              272
+            ]
+          ],
+          "mirrored_offset_px": 0,
+          "turn_slide_px": 3.0
+        },
+        {
+          "clip": "pet",
+          "frame": 22,
+          "anchor_screen_x": 576,
+          "rows": [
+            [
+              32,
+              144
+            ],
+            [
+              160,
+              272
+            ]
+          ],
+          "mirrored_offset_px": 0,
+          "turn_slide_px": 2.0
+        },
+        {
+          "clip": "feed",
+          "frame": 24,
+          "anchor_screen_x": 704,
+          "rows": [
+            [
+              32,
+              144
+            ],
+            [
+              160,
+              272
+            ]
+          ],
+          "mirrored_offset_px": 0,
+          "turn_slide_px": 5.0
+        },
+        {
+          "clip": "drag",
+          "frame": 28,
+          "anchor_screen_x": 64,
+          "rows": [
+            [
+              320,
+              432
+            ],
+            [
+              448,
+              560
+            ]
+          ],
+          "mirrored_offset_px": 0,
+          "turn_slide_px": 10.0
+        },
+        {
+          "clip": "fall",
+          "frame": 30,
+          "anchor_screen_x": 192,
+          "rows": [
+            [
+              320,
+              432
+            ],
+            [
+              448,
+              560
+            ]
+          ],
+          "mirrored_offset_px": 0,
+          "turn_slide_px": 12.0
+        },
+        {
+          "clip": "land",
+          "frame": 32,
+          "anchor_screen_x": 320,
+          "rows": [
+            [
+              320,
+              432
+            ],
+            [
+              448,
+              560
+            ]
+          ],
+          "mirrored_offset_px": 0,
+          "turn_slide_px": 0.0
+        }
+      ],
+      "clips_shown": 9,
+      "truncated": false
+    }
+  },
+  "processing": {
+    "source_pngs_byte_identical": true,
+    "resized": false,
+    "cropped": false,
+    "per_frame_alignment": false,
+    "chroma_keyed": false
+  },
+  "alpha_validation": "Every input has fully transparent and visible pixels; edge quality still requires visual review.",
+  "qa": {
+    "status": "needs-visual-review",
+    "method": "Frame PNGs are byte copies (sha256 checked); each WebP preview is decoded and its timing, alpha and visible RGB compared with the source frames; tick grid = cumulative integer-ms boundaries rounded to the nearest tick; holds = repeated indices or premultiplied union-visible MAE <= 1.5; seams = forge_core.seam_report with wrap_ratio = seam / mean adjacent step; telegraph = tell -> hit in 60 Hz ticks.",
+    "notProven": [
+      "animation quality, gait, anatomy or identity",
+      "physical root stability or foot contact (anchor_px is declared, not measured)",
+      "runtime playback on a device (previews are verified files, not a game loop)",
+      "that near-duplicate thresholds suit every art style (heuristic)"
+    ],
+    "checks": [
+      {
+        "id": "png_byte_copy",
+        "status": "pass",
+        "value": 34,
+        "threshold": null
+      },
+      {
+        "id": "webp_timeline",
+        "status": "pass",
+        "value": 9,
+        "threshold": null
+      },
+      {
+        "id": "tick_grid",
+        "status": "pass",
+        "value": 0.333,
+        "threshold": null
+      },
+      {
+        "id": "telegraph",
+        "threshold": 28,
+        "status": "skipped",
+        "value": null
+      },
+      {
+        "id": "near_duplicate_holds",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "loop_seam",
+        "status": "needs-visual-review",
+        "value": 1.399617,
+        "threshold": null
+      },
+      {
+        "id": "manifest_lint",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../yuzu-capybara-clips-manifest.json",
+        "sha256": "9805c21e10645b8a1b71048768410195ad767f4f7a4f9397b3f3615ff395c255",
+        "bytes": 5263
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/idle_0.png",
+        "sha256": "f65d46b2567b7163cdf8455fdad2f31c3f3ace84086a3718a888748484a727bb",
+        "bytes": 1984
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/idle_1.png",
+        "sha256": "2aaaa9a7ddfdebf46282cb7c2c933b57f722c0bd462129fbe84bc969485c9633",
+        "bytes": 1956
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/idle_2.png",
+        "sha256": "07c0be69fa77576a3861ddec901405d1fc8386db8225efa5250b3ca09516bf4a",
+        "bytes": 2058
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/idle_3.png",
+        "sha256": "b847419947bb72c08d268966934aff0621681513f6d27da203daff4eae71672b",
+        "bytes": 1901
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/idle_4.png",
+        "sha256": "88e55d0ba2a0f3a6d3f8903f5ea053b979ad77a5a8c130a973cf9e3a750c1658",
+        "bytes": 2082
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/idle_5.png",
+        "sha256": "0c7fd63112b7872cc1e2c8672af56b25d730312a7096811f5cf1e02ed69051a9",
+        "bytes": 1994
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/walk_0.png",
+        "sha256": "2fc025c50b3b3d8e6085616849aa9e6bd671f39f10b13007f50c26eded131ed5",
+        "bytes": 1942
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/walk_1.png",
+        "sha256": "68e2be2be77fa365fdad0bab7166e3205fc73a6703ee080aba68fc9741ed6f0a",
+        "bytes": 1957
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/walk_2.png",
+        "sha256": "5e5c61aca97b0774909d5569bec0e13d680d4913df772f7a7d43cb22cc36a5ec",
+        "bytes": 1909
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/walk_3.png",
+        "sha256": "fc4c1d978aa9b0f096ff7fee991fea5e0bf4578764fe81f0ac6dcd69a3eca9c2",
+        "bytes": 1985
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/walk_4.png",
+        "sha256": "5df7cfe811007ff9a79e6323f177b773ebcc7980b4bbb2a4d3ae0ba81bbc2183",
+        "bytes": 2001
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/walk_5.png",
+        "sha256": "c12307c11e00093065938c75f4ab255b59e1df6bcb647def5ed77df169ae3e9e",
+        "bytes": 1908
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/walk_6.png",
+        "sha256": "f6641b3746a7b9258e949f17a179cde7d57e59a233a6ecc162faff68280d77bb",
+        "bytes": 1899
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/walk_7.png",
+        "sha256": "d3948b51fd31bc0797e68aee1dcdfd352f404be816ee164d780f5a00862de2d8",
+        "bytes": 1892
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/sleep_0.png",
+        "sha256": "c139eccf9b29b87779d90bf3b1aa6e106b5831cac7d3065c6cc68539d26d7620",
+        "bytes": 1706
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/sleep_1.png",
+        "sha256": "1df58f6782f5542ddd2321552b1b6ef2d282001d5b19fb267021fda3cd3e2e8e",
+        "bytes": 1758
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/sleep_2.png",
+        "sha256": "a43079b695125d51387fb93a64fc4cc362efb4c38861570f1df27363529c587c",
+        "bytes": 1765
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/sleep_3.png",
+        "sha256": "b50722f8506125e41db0531ed24c40076a47bd660ac57a664c13dea6c7f0854c",
+        "bytes": 1711
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/happy_0.png",
+        "sha256": "9109f15a7382aec6b80fb444d92b030cc4a36640c0b56818d86c500d98296c56",
+        "bytes": 1695
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/happy_1.png",
+        "sha256": "88a18b280405933acd40c1c64d59e19b63fe88e60e81628db7800a1410aa150c",
+        "bytes": 1775
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/happy_2.png",
+        "sha256": "ad7b997fd867a59365ab32447f52a9350bfc06e7404c961f071ba2286c85d30a",
+        "bytes": 1786
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/happy_3.png",
+        "sha256": "8c56530803ca9495800520948c7ec429243b52b4df19b5a53134528d45ab4220",
+        "bytes": 1773
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/pet_0.png",
+        "sha256": "284b1fe69d62d116e0015ddc6c3b68872d0b0866e861a01617ed2116cb101aa6",
+        "bytes": 1667
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/pet_1.png",
+        "sha256": "87c08f076d6ede5e0b063b6ada2d5b002df9c36b6b3f93e511080fe6538e00e9",
+        "bytes": 1810
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/feed_0.png",
+        "sha256": "fdce5c629bc68a888a160c7164aa6aea7b721a48f261ccd8fdc6e324234cff05",
+        "bytes": 1805
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/feed_1.png",
+        "sha256": "ad964a3327953207a3a41a52f58b95310a41cc1b232063146a36b562652fb3fc",
+        "bytes": 1928
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/feed_2.png",
+        "sha256": "bb1992483ff77ad8308f1ee36b70acb3eec2ff57ef838fa2fe6fa1e51aee2e7f",
+        "bytes": 1882
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/feed_3.png",
+        "sha256": "fcbc6b8d6344554399fc91997bd06edecca409971b7230d10c89d1a353609480",
+        "bytes": 1893
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/drag_0.png",
+        "sha256": "4d2d45cf2bdfa999326d9a905b41d5639cd8b9a283e6669f89f4438bebdff85a",
+        "bytes": 1522
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/drag_1.png",
+        "sha256": "382c52d39c1f4317c6775035560ea8deb272bdcfa096b2303f42abe7010cab61",
+        "bytes": 1491
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/fall_0.png",
+        "sha256": "0c450323c8b60eaaeb0ace18e60696b1c85d0e849d40a4066355a54e1b1bd1c2",
+        "bytes": 1512
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/fall_1.png",
+        "sha256": "c8703c8579b6c85c71c9821ed3ecec56064177ca514e7f63cbc496ad14a7c23b",
+        "bytes": 1442
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/land_0.png",
+        "sha256": "be56a71dd5cdf89c3c1f10f99c7b0f622d72081ef85e3897b45abe8037b0c53c",
+        "bytes": 1239
+      },
+      {
+        "path": "../../final_1x/yuzu-capybara/land_1.png",
+        "sha256": "f5dc9eeefa8907852aa0959fd07de3a587e7d6e6f1634a5a9dde40c8b221305c",
+        "bytes": 1457
+      }
+    ],
+    "outputs": [
+      {
+        "path": "frames/frame-00.png",
+        "sha256": "f65d46b2567b7163cdf8455fdad2f31c3f3ace84086a3718a888748484a727bb",
+        "bytes": 1984
+      },
+      {
+        "path": "frames/frame-01.png",
+        "sha256": "2aaaa9a7ddfdebf46282cb7c2c933b57f722c0bd462129fbe84bc969485c9633",
+        "bytes": 1956
+      },
+      {
+        "path": "frames/frame-02.png",
+        "sha256": "07c0be69fa77576a3861ddec901405d1fc8386db8225efa5250b3ca09516bf4a",
+        "bytes": 2058
+      },
+      {
+        "path": "frames/frame-03.png",
+        "sha256": "b847419947bb72c08d268966934aff0621681513f6d27da203daff4eae71672b",
+        "bytes": 1901
+      },
+      {
+        "path": "frames/frame-04.png",
+        "sha256": "88e55d0ba2a0f3a6d3f8903f5ea053b979ad77a5a8c130a973cf9e3a750c1658",
+        "bytes": 2082
+      },
+      {
+        "path": "frames/frame-05.png",
+        "sha256": "0c7fd63112b7872cc1e2c8672af56b25d730312a7096811f5cf1e02ed69051a9",
+        "bytes": 1994
+      },
+      {
+        "path": "frames/frame-06.png",
+        "sha256": "2fc025c50b3b3d8e6085616849aa9e6bd671f39f10b13007f50c26eded131ed5",
+        "bytes": 1942
+      },
+      {
+        "path": "frames/frame-07.png",
+        "sha256": "68e2be2be77fa365fdad0bab7166e3205fc73a6703ee080aba68fc9741ed6f0a",
+        "bytes": 1957
+      },
+      {
+        "path": "frames/frame-08.png",
+        "sha256": "5e5c61aca97b0774909d5569bec0e13d680d4913df772f7a7d43cb22cc36a5ec",
+        "bytes": 1909
+      },
+      {
+        "path": "frames/frame-09.png",
+        "sha256": "fc4c1d978aa9b0f096ff7fee991fea5e0bf4578764fe81f0ac6dcd69a3eca9c2",
+        "bytes": 1985
+      },
+      {
+        "path": "frames/frame-10.png",
+        "sha256": "5df7cfe811007ff9a79e6323f177b773ebcc7980b4bbb2a4d3ae0ba81bbc2183",
+        "bytes": 2001
+      },
+      {
+        "path": "frames/frame-11.png",
+        "sha256": "c12307c11e00093065938c75f4ab255b59e1df6bcb647def5ed77df169ae3e9e",
+        "bytes": 1908
+      },
+      {
+        "path": "frames/frame-12.png",
+        "sha256": "f6641b3746a7b9258e949f17a179cde7d57e59a233a6ecc162faff68280d77bb",
+        "bytes": 1899
+      },
+      {
+        "path": "frames/frame-13.png",
+        "sha256": "d3948b51fd31bc0797e68aee1dcdfd352f404be816ee164d780f5a00862de2d8",
+        "bytes": 1892
+      },
+      {
+        "path": "frames/frame-14.png",
+        "sha256": "c139eccf9b29b87779d90bf3b1aa6e106b5831cac7d3065c6cc68539d26d7620",
+        "bytes": 1706
+      },
+      {
+        "path": "frames/frame-15.png",
+        "sha256": "1df58f6782f5542ddd2321552b1b6ef2d282001d5b19fb267021fda3cd3e2e8e",
+        "bytes": 1758
+      },
+      {
+        "path": "frames/frame-16.png",
+        "sha256": "a43079b695125d51387fb93a64fc4cc362efb4c38861570f1df27363529c587c",
+        "bytes": 1765
+      },
+      {
+        "path": "frames/frame-17.png",
+        "sha256": "b50722f8506125e41db0531ed24c40076a47bd660ac57a664c13dea6c7f0854c",
+        "bytes": 1711
+      },
+      {
+        "path": "frames/frame-18.png",
+        "sha256": "9109f15a7382aec6b80fb444d92b030cc4a36640c0b56818d86c500d98296c56",
+        "bytes": 1695
+      },
+      {
+        "path": "frames/frame-19.png",
+        "sha256": "88a18b280405933acd40c1c64d59e19b63fe88e60e81628db7800a1410aa150c",
+        "bytes": 1775
+      },
+      {
+        "path": "frames/frame-20.png",
+        "sha256": "ad7b997fd867a59365ab32447f52a9350bfc06e7404c961f071ba2286c85d30a",
+        "bytes": 1786
+      },
+      {
+        "path": "frames/frame-21.png",
+        "sha256": "8c56530803ca9495800520948c7ec429243b52b4df19b5a53134528d45ab4220",
+        "bytes": 1773
+      },
+      {
+        "path": "frames/frame-22.png",
+        "sha256": "284b1fe69d62d116e0015ddc6c3b68872d0b0866e861a01617ed2116cb101aa6",
+        "bytes": 1667
+      },
+      {
+        "path": "frames/frame-23.png",
+        "sha256": "87c08f076d6ede5e0b063b6ada2d5b002df9c36b6b3f93e511080fe6538e00e9",
+        "bytes": 1810
+      },
+      {
+        "path": "frames/frame-24.png",
+        "sha256": "fdce5c629bc68a888a160c7164aa6aea7b721a48f261ccd8fdc6e324234cff05",
+        "bytes": 1805
+      },
+      {
+        "path": "frames/frame-25.png",
+        "sha256": "ad964a3327953207a3a41a52f58b95310a41cc1b232063146a36b562652fb3fc",
+        "bytes": 1928
+      },
+      {
+        "path": "frames/frame-26.png",
+        "sha256": "bb1992483ff77ad8308f1ee36b70acb3eec2ff57ef838fa2fe6fa1e51aee2e7f",
+        "bytes": 1882
+      },
+      {
+        "path": "frames/frame-27.png",
+        "sha256": "fcbc6b8d6344554399fc91997bd06edecca409971b7230d10c89d1a353609480",
+        "bytes": 1893
+      },
+      {
+        "path": "frames/frame-28.png",
+        "sha256": "4d2d45cf2bdfa999326d9a905b41d5639cd8b9a283e6669f89f4438bebdff85a",
+        "bytes": 1522
+      },
+      {
+        "path": "frames/frame-29.png",
+        "sha256": "382c52d39c1f4317c6775035560ea8deb272bdcfa096b2303f42abe7010cab61",
+        "bytes": 1491
+      },
+      {
+        "path": "frames/frame-30.png",
+        "sha256": "0c450323c8b60eaaeb0ace18e60696b1c85d0e849d40a4066355a54e1b1bd1c2",
+        "bytes": 1512
+      },
+      {
+        "path": "frames/frame-31.png",
+        "sha256": "c8703c8579b6c85c71c9821ed3ecec56064177ca514e7f63cbc496ad14a7c23b",
+        "bytes": 1442
+      },
+      {
+        "path": "frames/frame-32.png",
+        "sha256": "be56a71dd5cdf89c3c1f10f99c7b0f622d72081ef85e3897b45abe8037b0c53c",
+        "bytes": 1239
+      },
+      {
+        "path": "frames/frame-33.png",
+        "sha256": "f5dc9eeefa8907852aa0959fd07de3a587e7d6e6f1634a5a9dde40c8b221305c",
+        "bytes": 1457
+      },
+      {
+        "path": "clips/clip-00.webp",
+        "sha256": "9b44792c8a32b863ff6754bfb1c27068fa12c8ced9e34c1f8e0f9ccd3a04816b",
+        "bytes": 5342
+      },
+      {
+        "path": "clips/clip-01.webp",
+        "sha256": "680b8bc9ce4e84aa33392a4009eb48d72303877166173c703b7ee5a5bdec7e35",
+        "bytes": 7250
+      },
+      {
+        "path": "clips/clip-02.webp",
+        "sha256": "58def675b49e9790721e824a31cbea58962d6ecf9e6f5d1c6429a96cf8af4453",
+        "bytes": 1932
+      },
+      {
+        "path": "clips/clip-03.webp",
+        "sha256": "01f82d5c0def6c4ff8d805711c5bec312d8ed59d30c3cbf6689b4d4b603e1adb",
+        "bytes": 3412
+      },
+      {
+        "path": "clips/clip-04.webp",
+        "sha256": "6c59d6ef59bf12d13699a25a37c21b6115f04ebb2cb8020dc3f65c9d3bf7597a",
+        "bytes": 1642
+      },
+      {
+        "path": "clips/clip-05.webp",
+        "sha256": "2862eca9b5305e044d6507524f4d9d085dfe3e689caabcbda8432a74bd303cf2",
+        "bytes": 3468
+      },
+      {
+        "path": "clips/clip-06.webp",
+        "sha256": "0616fa28d39a1c66d707b187529d40f687087458d2ee2f772d732954351da92e",
+        "bytes": 1444
+      },
+      {
+        "path": "clips/clip-07.webp",
+        "sha256": "5004f61d5417a281d42971d8b83d14fedbbd27d34b98ae2e6e1eb688e7637b73",
+        "bytes": 1438
+      },
+      {
+        "path": "clips/clip-08.webp",
+        "sha256": "1a7d3461b951d624bc3b2fd251519db938c0f1a8bd08410f21f763a5696dce31",
+        "bytes": 1318
+      },
+      {
+        "path": "contact-sheet.png",
+        "sha256": "bac46f523f0e72472ae7734dbb8905c93764ed65eaabce66ea3323462fc3b632",
+        "bytes": 91641
+      },
+      {
+        "path": "review/filmstrip-00.png",
+        "sha256": "e814d43d274722c442a577d5b03fba9124efcf3dc3fd33eaebe5a1705431ac19",
+        "bytes": 51528
+      },
+      {
+        "path": "review/onion-00.png",
+        "sha256": "502ed4cec22c226c8b14e7f8d4106019a14bcd9b358413c904311a92343296e7",
+        "bytes": 18174
+      },
+      {
+        "path": "review/filmstrip-01.png",
+        "sha256": "43aec3871a167298d97f389d64aa8c2fffdb7013a744fb2fb499f2c292b8b39e",
+        "bytes": 62617
+      },
+      {
+        "path": "review/onion-01.png",
+        "sha256": "dc098bbcfbc1fd7aed44b729137d1ef684a4257cdc60b47bf81b1a53101b834a",
+        "bytes": 23449
+      },
+      {
+        "path": "review/filmstrip-02.png",
+        "sha256": "7002c40756d581342954b20a013a13e3055e7a0d4fcbe609accb8a290627e33d",
+        "bytes": 24639
+      },
+      {
+        "path": "review/onion-02.png",
+        "sha256": "41b8cd46d98ce321baabc2650ef76a1aecb91a4110e00358e74c301c7d49c132",
+        "bytes": 8503
+      },
+      {
+        "path": "review/filmstrip-03.png",
+        "sha256": "d7aec5bf296c01f1f5ad6bbbc8d1c9bcaa025c091397684a7c39dd8fb8af3308",
+        "bytes": 33752
+      },
+      {
+        "path": "review/onion-03.png",
+        "sha256": "e834297585c2b3f3443cdd741096a63d207060c89407efb55bdc9035d936f451",
+        "bytes": 12656
+      },
+      {
+        "path": "review/filmstrip-04.png",
+        "sha256": "3003f1fbd346122d107cd9bb008607fd5079fa2a5866356877372ff27bf02ab7",
+        "bytes": 24656
+      },
+      {
+        "path": "review/onion-04.png",
+        "sha256": "f3f3ce5223239a38e57221ddeaf8abe3125358d0d5337f985c0f57fff8088ae6",
+        "bytes": 8393
+      },
+      {
+        "path": "review/filmstrip-05.png",
+        "sha256": "3b396dc3485d57814e6c0f2ce6a0e4a02a9bb6a4a652b53645585304b4b3236f",
+        "bytes": 38590
+      },
+      {
+        "path": "review/onion-05.png",
+        "sha256": "b0048a682d626ccf2fe2106f1e611ad4c1403491d4ba29e51332f3925a70dbb4",
+        "bytes": 13738
+      },
+      {
+        "path": "review/filmstrip-06.png",
+        "sha256": "3742835d30d5a33817afb637b23f7e7a5fd02e7b8f4bc61452162114662661f1",
+        "bytes": 23014
+      },
+      {
+        "path": "review/onion-06.png",
+        "sha256": "26cb8cb85acf4087374e3271c4deaa69050885e8f66f7fd49680745dd7f1d628",
+        "bytes": 8188
+      },
+      {
+        "path": "review/filmstrip-07.png",
+        "sha256": "c1394a07b61acc5a7959f2a38ac3cf1ab24d057437b8ae166b6f72bc958f3146",
+        "bytes": 21728
+      },
+      {
+        "path": "review/onion-07.png",
+        "sha256": "22d54677348519a5769e1efb61fd1a424e81134ff6880760a0ad18f0d5e7aa67",
+        "bytes": 7810
+      },
+      {
+        "path": "review/filmstrip-08.png",
+        "sha256": "29631c4f37615bc1df7323c9304ec9155dcd2ea531ca7c38e712fb6d58d3d388",
+        "bytes": 22328
+      },
+      {
+        "path": "review/onion-08.png",
+        "sha256": "289289b872230a4ae784141bbb6d0f380ab1bf48ee44ea13127ee8fc30666a48",
+        "bytes": 7808
+      },
+      {
+        "path": "review/turn-test.png",
+        "sha256": "d123c9e60bb4da08663222d941d188b96a9e4fd4cb6b667a34d56e75728baab8",
+        "bytes": 49612
+      }
+    ],
+    "tool": {
+      "name": "build_animation_clips",
+      "version": "1.1.3"
+    }
+  }
+}

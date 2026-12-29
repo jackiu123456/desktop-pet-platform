@@ -127,16 +127,43 @@ class PetPlatformTests(unittest.TestCase):
                 app._advance_idle_frame()
                 self.assertNotEqual(app.frame_index, 2)
 
-            # Once triggered, idle_2 must step smoothly through 2 -> 3 -> 4 -> 5 -> 0
+            # Once triggered, idle_2 must step smoothly through 2 -> ... -> 9 -> 0
+            # and land backward at the new spot without snapping back like a magnet.
+            app.facing_left = False
+            app._pet_cx = 500.0
+            cx_before = app._pet_cx
             app.frame_index = 2
             seq = [app.frame_index]
             delays = [app._current_anim_delay()]
-            for _ in range(4):
+            for _ in range(8):
                 app._advance_idle_frame()
                 seq.append(app.frame_index)
                 delays.append(app._current_anim_delay())
-            self.assertEqual(seq, [2, 3, 4, 5, 0])
-            self.assertEqual(delays[:4], [140, 140, 750, 140])
+                if app.frame_index == 5:
+                    app._backflip_start_ts = time.monotonic() - 0.2325
+                    app._tick_motion()
+                    self.assertLess(app._pet_bottom_y, app._backflip_ground_y - 40.0)
+                    self.assertLess(app._pet_cx, cx_before)
+                elif app.frame_index == 8:
+                    # Grounded touchdown squash already locks cleanly at backward landing spot
+                    self.assertEqual(app._pet_bottom_y, app._backflip_ground_y)
+                    self.assertIsNone(app._backflip_start_ts)
+            self.assertEqual(seq, [2, 3, 4, 5, 6, 7, 8, 9, 0])
+            self.assertEqual(delays[:8], [125, 95, 90, 115, 90, 85, 135, 210])
+            self.assertLess(app._pet_cx, cx_before - 30.0)
+            self.assertEqual(app._pet_bottom_y, app._backflip_ground_y)
+
+            # After the first backflip, cooldown rises to 65s so it isn't too frequent
+            app.frame_index = 0
+            app._rare_idle_count = 1
+            app._last_rare_idle = time.monotonic() - 25.0
+            for _ in range(15):
+                app._advance_idle_frame()
+                self.assertNotEqual(app.frame_index, 2)
+
+            app.switch_pet("mochi-shiba")
+            app.frame_index = 4
+            self.assertEqual(app._current_anim_delay(), 750)
         finally:
             app.quit()
 
@@ -149,12 +176,14 @@ class PetPlatformTests(unittest.TestCase):
         pets, errors = discover_pets(pets_dir)
         self.assertEqual(errors, [])
         for p in pets:
-            self.assertEqual(len(p.sprites["idle"]), 6)
+            expected_idle = 10 if p.id == "kuro-neko-spirit" else 6
+            self.assertEqual(len(p.sprites["idle"]), expected_idle)
             self.assertEqual(len(p.sprites["walk"]), 8)
+            self.assertEqual(len(p.sprites["sleep"]), 4)
             self.assertEqual(len(p.sprites["fall"]), 2)
             self.assertEqual(len(p.sprites["land"]), 2)
             self.assertEqual(len(p.sprites["pet"]), 2)
-            self.assertEqual(len(p.sprites["feed"]), 2)
+            self.assertEqual(len(p.sprites["feed"]), 4)
             self.assertEqual([f.name for f in p.sprites["walk"]], [f"walk_{i}.png" for i in range(8)])
 
         app = DesktopPetApp(pets_dir, initial_pet_id="kuro-neko-spirit")
@@ -172,9 +201,12 @@ class PetPlatformTests(unittest.TestCase):
         try:
             app.root.update()
             cx0, by0 = app._pet_cx, app._pet_bottom_y
-            # Showing and hiding a bubble while stopped must NOT shift the pet anchor.
+            # Showing and hiding a bubble while stopped must NOT shift the pet anchor,
+            # and must render Style B's cloud pill + two floating dots.
             app.show_bubble("Testing stationary spot")
             app.root.update()
+            for tag in ("chat_pill", "chat_badge", "chat_text", "chat_dot_1", "chat_dot_2"):
+                self.assertTrue(app.bubble_canvas.find_withtag(tag), f"Missing Style B item: {tag}")
             app._hide_bubble()
             app.root.update()
             self.assertEqual((app._pet_cx, app._pet_bottom_y), (cx0, by0))
@@ -234,11 +266,14 @@ class PetPlatformTests(unittest.TestCase):
             app._tick_behavior()
             self.assertEqual(app.state, "sleep")
 
+            # 2) Grabbing/dragging or clicking the pet wakes it up
             app._dragging = True
             app._on_release(None)  # type: ignore[arg-type]
-            self.assertEqual(app.state, "sleep")
+            self.assertNotEqual(app.state, "sleep")
+            self.assertIsNone(app._sleep_until)
 
-            # 2) Clicking the pet wakes it up
+            app.start_sleep()
+            self.assertEqual(app.state, "sleep")
             app._dragging = False
             app._on_release(None)  # type: ignore[arg-type]
             self.assertEqual(app.state, "idle")
@@ -302,12 +337,15 @@ class PetPlatformTests(unittest.TestCase):
                 app._tick_motion()
             self.assertGreater(abs(app._pet_cx - cx_drop), 3.0)
 
-            # Dragging while asleep keeps pet asleep and resets _dragging
+            # Dragging while asleep wakes pet up, clears _sleep_until, and resets _dragging
             app.start_sleep()
+            self.assertEqual(app.state, "sleep")
             app._on_drag(SimpleNamespace(x_root=600, y_root=450))  # type: ignore[arg-type]
+            self.assertNotEqual(app.state, "sleep")
+            self.assertIsNone(app._sleep_until)
             app._on_release(None)  # type: ignore[arg-type]
             self.assertFalse(app._dragging)
-            self.assertEqual(app.state, "sleep")
+            self.assertNotEqual(app.state, "sleep")
         finally:
             app.quit()
 
@@ -322,13 +360,14 @@ class PetPlatformTests(unittest.TestCase):
             wa = get_work_area(app.root)
             app._drag_offset = (20, 20)
             app._on_drag(SimpleNamespace(x_root=500, y_root=300))  # type: ignore[arg-type]
-            self.assertEqual(app.state, "fall")
+            self.assertEqual(app.state, "drag")
+            self.assertEqual(app._current_anim_delay(), 180)
 
             app._on_release(None)  # type: ignore[arg-type]
             self.assertEqual(app.state, "fall")
 
-            # Fall until touchdown on the black taskbar
-            for _ in range(80):
+            # Fall smoothly until touchdown on the black taskbar
+            for _ in range(220):
                 app._tick_motion()
                 if app._pet_bottom_y >= float(wa[3]):
                     break
@@ -357,9 +396,148 @@ class PetPlatformTests(unittest.TestCase):
 
             app.interact_feed()
             self.assertEqual(app.state, "feed")
-            self.assertEqual(app._current_anim_delay(), 260)
+            self.assertEqual(app._current_anim_delay(), 450)
+            app._tick_animation()
+            self.assertEqual((app.state, app.frame_index), ("feed", 1))
+            app._tick_animation()
+            self.assertEqual((app.state, app.frame_index), ("feed", 2))
+            app._tick_animation()
+            self.assertEqual((app.state, app.frame_index), ("feed", 3))
+            self.assertEqual(app._current_anim_delay(), 750)
+            app._tick_animation()
+            self.assertEqual((app.state, app.frame_index), ("idle", 0))
+
+            app.start_sleep()
+            self.assertEqual(app.state, "sleep")
+            self.assertEqual(app._current_anim_delay(), 450)
+            app.frame_index = 2
+            self.assertEqual(app._current_anim_delay(), 600)
+
+            for pet in app.pets:
+                self.assertEqual(len(pet.sprites.get("drag", [])), 2)
+                self.assertEqual(len(pet.sprites.get("feed", [])), 4)
+                self.assertEqual(len(pet.sprites.get("happy", [])), 4)
+
+            app._stop_motion("happy")
+            self.assertEqual(app._current_anim_delay(), 120)
+            app._tick_animation()
+            self.assertEqual((app.state, app.frame_index), ("happy", 1))
+            app._tick_animation()
+            self.assertEqual((app.state, app.frame_index), ("happy", 2))
+            self.assertEqual(app._current_anim_delay(), 240)
+            app._tick_animation()
+            self.assertEqual((app.state, app.frame_index), ("happy", 3))
+            app._tick_animation()
+            self.assertEqual((app.state, app.frame_index), ("idle", 0))
+
+            # Kuro special idle_5 inverted apex backflip timing
+            app.frame_index = 5
+            self.assertEqual(app._current_anim_delay(), 115)
         finally:
             app.quit()
+
+    def test_pixel_fx_and_multi_pet_interactions(self) -> None:
+        import time
+        from PIL import Image
+        from pet_platform.window import DesktopPetApp
+
+        pets_dir = Path(__file__).resolve().parent.parent / "pets"
+        fx_dir = pets_dir / "shared_fx"
+        for name in ("taiyaki", "bone", "yuzu", "heart", "sparkle", "wisp"):
+            p = fx_dir / f"{name}.png"
+            self.assertTrue(p.is_file(), f"Missing pixel FX sprite: {p}")
+            with Image.open(p) as im:
+                self.assertEqual(im.size, (16, 16))
+
+        app = DesktopPetApp(pets_dir, initial_pet_id="kuro-neko-spirit")
+        try:
+            app.root.update()
+            app.interact_feed()
+            self.assertTrue(app._fx_items)
+            fx_item = app._fx_items[0]
+            self.assertEqual(app.canvas.type(fx_item), "image")
+            for step in range(1, 14):
+                app._animate_fx(fx_item, step)
+            bbox = app.canvas.bbox(fx_item)
+            self.assertIsNotNone(bbox)
+            self.assertGreaterEqual(bbox[0], 0)
+            self.assertGreaterEqual(bbox[1], 0)
+
+            created = app.summon_all_pets(announce=False, save=False)
+            self.assertEqual(len(created), 2)
+            windows = app.all_pet_windows()
+            self.assertEqual(len(windows), 3)
+            self.assertEqual(
+                {w.current_pet.id for w in windows},
+                {"kuro-neko-spirit", "mochi-shiba", "yuzu-capybara"},
+            )
+
+            # Place two pets close together on the taskbar and verify pair interaction triggers
+            a, b = windows[0], windows[1]
+            a._stop_motion("idle")
+            b._stop_motion("idle")
+            a._pet_cx = 400.0
+            b._pet_cx = 460.0
+            b._pet_bottom_y = a._pet_bottom_y
+            a._last_social_ts = 0.0
+            b._last_social_ts = 0.0
+            app._check_pet_interactions(time.monotonic())
+            self.assertFalse(a.facing_left)
+            self.assertTrue(b.facing_left)
+            self.assertTrue(a._bubble_visible)
+
+            # Language toggle syncs across all active pet windows
+            prev_lang = app.lang
+            app.toggle_language()
+            for w in app.all_pet_windows():
+                self.assertNotEqual(w.lang, prev_lang)
+            app.toggle_language()  # restore original settings.json language
+
+            app.dismiss_companions(save=False)
+            self.assertEqual(len(app.all_pet_windows()), 1)
+        finally:
+            app.quit()
+
+    def test_startup_single_pet_and_remembers_last_picked_pet(self) -> None:
+        import json
+        import tempfile
+        from pet_platform.window import DesktopPetApp
+
+        pets_dir = Path(__file__).resolve().parent.parent / "pets"
+        with tempfile.TemporaryDirectory() as tmp:
+            settings_file = Path(tmp) / "settings.json"
+            app = DesktopPetApp(pets_dir, remember_pet=True, settings_path=settings_file)
+            try:
+                app.summon_all_pets(announce=False)
+                self.assertEqual(len(app.all_pet_windows()), 3)
+                app.switch_pet("yuzu-capybara")
+                saved = json.loads(settings_file.read_text(encoding="utf-8"))
+                self.assertEqual(saved["last_pet"], "yuzu-capybara")
+            finally:
+                app.quit()
+
+            # Simulate next launch: launches ONLY 1 pet and restores last picked ('yuzu-capybara')
+            app2 = DesktopPetApp(pets_dir, remember_pet=True, settings_path=settings_file)
+            try:
+                self.assertEqual(app2.current_pet.id, "yuzu-capybara")
+                self.assertEqual(len(app2.all_pet_windows()), 1)
+            finally:
+                app2.quit()
+
+    def test_create_desktop_shortcut_in_temp_desktop(self) -> None:
+        import sys
+        import tempfile
+        from pet_platform.shortcut import create_desktop_shortcut
+
+        if sys.platform != "win32":
+            self.skipTest("Windows shortcut creation only runs on Windows")
+
+        pets_dir = Path(__file__).resolve().parent.parent / "pets"
+        with tempfile.TemporaryDirectory() as tmp:
+            lnk_path = create_desktop_shortcut(pets_dir, desktop_dir=Path(tmp))
+            self.assertTrue(lnk_path.is_file())
+            self.assertEqual(lnk_path.name, "Desktop Pet.lnk")
+            self.assertGreater(lnk_path.stat().st_size, 100)
 
 
 if __name__ == "__main__":

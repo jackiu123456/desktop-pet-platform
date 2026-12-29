@@ -1,0 +1,542 @@
+{
+  "schema": "generate2dsprite.palette_lock.v1",
+  "palette": {
+    "path": "palette.json",
+    "sha256": "12f50381e13fb8aa817064eed3d61a6b7c6725e1dfd043e891392cf2a0b48b0b",
+    "bytes": 2523
+  },
+  "colors": [
+    "#37160a",
+    "#431b0c",
+    "#4c210f",
+    "#502512",
+    "#572814",
+    "#592914",
+    "#5e2c17",
+    "#642d16",
+    "#6a331b",
+    "#75371c",
+    "#76381d",
+    "#773b21",
+    "#3a591a",
+    "#35601d",
+    "#7a4322",
+    "#843d1e",
+    "#6a5020",
+    "#5d5c21",
+    "#894322",
+    "#3d681f",
+    "#894625",
+    "#884725",
+    "#3a7220",
+    "#944b26",
+    "#9a522a",
+    "#9e511b",
+    "#a15721",
+    "#a7562a",
+    "#a7572b",
+    "#a75a1b",
+    "#a9582b",
+    "#a75d32",
+    "#b05c2d",
+    "#aa6134",
+    "#4882ba",
+    "#b76835",
+    "#5b9426",
+    "#579a2b",
+    "#be703a",
+    "#c2733b",
+    "#c3743c",
+    "#c87312",
+    "#5ca42c",
+    "#c87843",
+    "#d87059",
+    "#dc6d5e",
+    "#d07e01",
+    "#e26d66",
+    "#e8710f",
+    "#d2854d",
+    "#d98c53",
+    "#f47580",
+    "#6eb1e7",
+    "#ef9901",
+    "#f2a102",
+    "#f8a512",
+    "#f7ac02",
+    "#d4c4b1",
+    "#ffc70d",
+    "#fbcc73",
+    "#fede6b",
+    "#e7e2d3",
+    "#cdefff",
+    "#ffffff"
+  ],
+  "transparent_index": 255,
+  "sources": [
+    {
+      "path": "../../reduced/yuzu-capybara/drag_0.png",
+      "sha256": "4d2d45cf2bdfa999326d9a905b41d5639cd8b9a283e6669f89f4438bebdff85a",
+      "fit": {
+        "measured_px": 895,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 29,
+        "palette_colors_used": 29,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/drag_1.png",
+      "sha256": "af594001a08fc0e590846076b62d3ce0d776323d05e697113a060df79674a88d",
+      "fit": {
+        "measured_px": 890,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 29,
+        "palette_colors_used": 29,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/fall_0.png",
+      "sha256": "0c450323c8b60eaaeb0ace18e60696b1c85d0e849d40a4066355a54e1b1bd1c2",
+      "fit": {
+        "measured_px": 825,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 29,
+        "palette_colors_used": 29,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/fall_1.png",
+      "sha256": "e948c739ff569090f256b7b80a2fb26c774f68255d0051ff9ca69c7fc8d6205a",
+      "fit": {
+        "measured_px": 777,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/feed_0.png",
+      "sha256": "fdce5c629bc68a888a160c7164aa6aea7b721a48f261ccd8fdc6e324234cff05",
+      "fit": {
+        "measured_px": 1184,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/feed_1.png",
+      "sha256": "52eb03e941c883ba557ef4fe5a1d0a596745725d20b682423acac0f0374ba94e",
+      "fit": {
+        "measured_px": 1167,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 29,
+        "palette_colors_used": 29,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/feed_2.png",
+      "sha256": "5fc5c7017b5d38bcaab1df1041bd8b9315ba4bfc6a9c063e2477c5041b88723d",
+      "fit": {
+        "measured_px": 1169,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 30,
+        "palette_colors_used": 30,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/feed_3.png",
+      "sha256": "c56579a7f038befec2dc229f74bad5797fa8a4c88da4c9f8c9b516b963ca5c88",
+      "fit": {
+        "measured_px": 1158,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 27,
+        "palette_colors_used": 27,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/happy_0.png",
+      "sha256": "70f70181dff6736f3c88341a80f750602875c93f3653d0d9ee15a4cba33cd602",
+      "fit": {
+        "measured_px": 1122,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 29,
+        "palette_colors_used": 29,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/idle_0.png",
+      "sha256": "63757cc5015f5773421ed107daefd29304098824e60cbf13e7dcc2368e717b3c",
+      "fit": {
+        "measured_px": 1119,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 27,
+        "palette_colors_used": 27,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/idle_1.png",
+      "sha256": "9109f15a7382aec6b80fb444d92b030cc4a36640c0b56818d86c500d98296c56",
+      "fit": {
+        "measured_px": 1120,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 27,
+        "palette_colors_used": 27,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/idle_2.png",
+      "sha256": "660e585a49cc0f0dfdaa7482ce46ef20487faf8905a60675d57ea55848cd97e0",
+      "fit": {
+        "measured_px": 1165,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 26,
+        "palette_colors_used": 26,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/idle_3.png",
+      "sha256": "6c7a048b571ffcf072e7f2185de8a9fcb8ed1ceec8e364f88899d45e4765685b",
+      "fit": {
+        "measured_px": 1131,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/idle_4.png",
+      "sha256": "08e44ea695efffed9ced3851c503023379c5d1d5f2799ceb23415371b43db02c",
+      "fit": {
+        "measured_px": 1152,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/idle_5.png",
+      "sha256": "2d62608fb033fa86ce81d977e80700408511f5b633bda1aaaffc69c3048b11ae",
+      "fit": {
+        "measured_px": 1164,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 26,
+        "palette_colors_used": 26,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/land_0.png",
+      "sha256": "be56a71dd5cdf89c3c1f10f99c7b0f622d72081ef85e3897b45abe8037b0c53c",
+      "fit": {
+        "measured_px": 671,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 27,
+        "palette_colors_used": 27,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/land_1.png",
+      "sha256": "dcce2b4eb3c4ced2237971e6f7b59fec6e9170f0fa0c1fa8ac9106287e38df9b",
+      "fit": {
+        "measured_px": 775,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 27,
+        "palette_colors_used": 27,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/pet_0.png",
+      "sha256": "284b1fe69d62d116e0015ddc6c3b68872d0b0866e861a01617ed2116cb101aa6",
+      "fit": {
+        "measured_px": 1058,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 27,
+        "palette_colors_used": 27,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/pet_1.png",
+      "sha256": "a1dad5c98ed63388d320195ca8b69890b391b544850f5f875c00da3b38c78e22",
+      "fit": {
+        "measured_px": 1040,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 26,
+        "palette_colors_used": 26,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/sleep_0.png",
+      "sha256": "c139eccf9b29b87779d90bf3b1aa6e106b5831cac7d3065c6cc68539d26d7620",
+      "fit": {
+        "measured_px": 1114,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 29,
+        "palette_colors_used": 29,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/sleep_1.png",
+      "sha256": "0f467b8b835d5a520634825ced4cd74744536454119dbba9665852f0cabe7832",
+      "fit": {
+        "measured_px": 1149,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 31,
+        "palette_colors_used": 31,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/sleep_2.png",
+      "sha256": "7fe0006e00234fe28be405aa66bdfbfc621bcdb1b720231b0abaec05b242558d",
+      "fit": {
+        "measured_px": 1157,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 32,
+        "palette_colors_used": 32,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/sleep_3.png",
+      "sha256": "b50722f8506125e41db0531ed24c40076a47bd660ac57a664c13dea6c7f0854c",
+      "fit": {
+        "measured_px": 1121,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 30,
+        "palette_colors_used": 30,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/walk_0.png",
+      "sha256": "db80c90acb0961fb6059dd426a7c5e3e1c3538be00f3bc53a2e36f1fcc2b5825",
+      "fit": {
+        "measured_px": 1225,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 29,
+        "palette_colors_used": 29,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/walk_1.png",
+      "sha256": "d2a8811a0695783babb73b67ecf513214e03c73bfe71510bff62d2a62c185872",
+      "fit": {
+        "measured_px": 1212,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/walk_2.png",
+      "sha256": "c352a8fb080556e8a28f2e6907dbcbf12df04cb1e95cc00878c496408340f698",
+      "fit": {
+        "measured_px": 1196,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/walk_3.png",
+      "sha256": "d92850dd4bb27033c3b258a0766100d375c725c71b97d9bec100e37790893ee4",
+      "fit": {
+        "measured_px": 1210,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/walk_4.png",
+      "sha256": "f98726d269e80b866750e49ae18edc70dcf9f3f4c3af53c9a1baeb11809ce736",
+      "fit": {
+        "measured_px": 1224,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/walk_5.png",
+      "sha256": "78240239761d05371ce34d19c0c6f5116c9f55942c762552a0510cd79e21a2e0",
+      "fit": {
+        "measured_px": 1209,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/walk_6.png",
+      "sha256": "31ad1a48690ad0e8286c208a29b5eefb7bb2d80b5d5ce30a779e8c0602f67ad2",
+      "fit": {
+        "measured_px": 1203,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 29,
+        "palette_colors_used": 29,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/yuzu-capybara/walk_7.png",
+      "sha256": "2e7a425f4d5eebd4e4327b24b80a630ee19abcaf09168d15cefa732fca91a129",
+      "fit": {
+        "measured_px": 1199,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 30,
+        "palette_colors_used": 30,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    }
+  ]
+}

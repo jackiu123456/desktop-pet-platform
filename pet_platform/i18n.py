@@ -19,7 +19,14 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
         "bubble_sleep_cfg": "Timer",
         "bubble_lang": "繁中/EN",
         "bubble_quit": "Quit",
+        "bubble_summon_all": "Summon All ({count})",
+        "bubble_dismiss_others": "Only Keep Me",
+        "summoned_all_msg": "Everyone is here to play! 🐾",
+        "dismissed_others_msg": "Just the two of us now~",
         "reload_pets": "Reload Pets",
+        "bubble_shortcut": "Desktop Icon",
+        "shortcut_created_msg": "Desktop shortcut ready! 🖥",
+        "shortcut_failed_msg": "Couldn't create shortcut.",
         "loaded_pets": "Loaded {count} pets!",
         "lang_switched": "Switched to English!",
         "gallery_title": "Desktop Pet Gallery",
@@ -55,7 +62,14 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
         "bubble_sleep_cfg": "睡眠設定",
         "bubble_lang": "EN/繁中",
         "bubble_quit": "離開",
+        "bubble_summon_all": "召喚全部 ({count})",
+        "bubble_dismiss_others": "只留這隻",
+        "summoned_all_msg": "大家一起出來玩囉！🐾",
+        "dismissed_others_msg": "其他夥伴先回去休息囉～",
         "reload_pets": "重新載入寵物",
+        "bubble_shortcut": "建立桌面圖示",
+        "shortcut_created_msg": "桌面捷徑已建立好囉！🖥",
+        "shortcut_failed_msg": "建立桌面圖示失敗…",
         "loaded_pets": "已載入 {count} 隻寵物！",
         "lang_switched": "已切換為繁體中文！",
         "gallery_title": "桌面寵物圖鑑",
@@ -78,6 +92,59 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
         "warnings_title": "寵物載入警告",
     },
 }
+
+
+PAIR_GREETINGS: dict[tuple[str, str], dict[str, list[tuple[str, str]]]] = {
+    ("kuro-neko-spirit", "mochi-shiba"): {
+        "zh-TW": [
+            ("別靠太近啦 ☽", "汪！小黑好帥！🐾"),
+            ("靈火不是玩具 ✦", "一起巡邏嗎？🐾"),
+        ],
+        "en": [
+            ("Back off, puppy ☽", "Woof! Cool bell! 🐾"),
+            ("Not a toy... ✦", "Stroll together? 🐾"),
+        ],
+    },
+    ("kuro-neko-spirit", "yuzu-capybara"): {
+        "zh-TW": [
+            ("橘子蠻香的 ☽", "借你聞聞～🍊"),
+            ("這也能發呆？", "嗯，很舒服～🍊"),
+        ],
+        "en": [
+            ("Nice citrus... ☽", "*chill vibes* 🍊"),
+            ("Still daydreaming?", "Always cozy~ 🍊"),
+        ],
+    },
+    ("mochi-shiba", "yuzu-capybara"): {
+        "zh-TW": [
+            ("橘子好香！🐾", "別碰掉囉～🍊"),
+            ("汪！好朋友！", "慢慢散步吧～🍊"),
+        ],
+        "en": [
+            ("Smells fresh! 🐾", "Careful, Mochi~ 🍊"),
+            ("Best buddies! 🐾", "Slow strolls~ 🍊"),
+        ],
+    },
+}
+
+
+def get_pair_greeting(lang: str, pet_a_id: str, pet_b_id: str) -> tuple[str, str]:
+    """Return a localized (line_for_a, line_for_b) greeting for two pets meeting."""
+    import random
+
+    norm = normalize_language(lang)
+    key = (pet_a_id, pet_b_id)
+    rev_key = (pet_b_id, pet_a_id)
+    if key in PAIR_GREETINGS:
+        lines = PAIR_GREETINGS[key].get(norm) or PAIR_GREETINGS[key]["en"]
+        return random.choice(lines)
+    if rev_key in PAIR_GREETINGS:
+        lines = PAIR_GREETINGS[rev_key].get(norm) or PAIR_GREETINGS[rev_key]["en"]
+        b_line, a_line = random.choice(lines)
+        return (a_line, b_line)
+    if norm == "zh-TW":
+        return ("嗨！在這邊散步嗎？✦", "對呀，一起逛逛桌面吧！🐾")
+    return ("Hey there, taskbar friend! ✦", "Hi! Let's stroll together! 🐾")
 
 
 def normalize_language(lang: str | None) -> str:

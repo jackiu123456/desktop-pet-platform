@@ -14,25 +14,25 @@
       "description": "頭頂穩穩頂著一顆新鮮柚子、整天處於溫泉放空狀態的佛系水豚。",
       "quotes": {
         "idle": [
-          "呼啊……頭上的柚子今天也維持著完美平衡呢♨",
-          "不用急、慢慢來就好～像泡在溫泉裡一樣……",
-          "*安詳地放空中，什麼煩惱都沒有*"
+          "柚子穩穩的～♨",
+          "慢慢來就好～",
+          "*佛系放空中*"
         ],
         "click": [
-          "嗯？……喔，你好呀朋友。要一起發呆嗎？♨",
-          "*慢了半拍才注意到你，溫柔地眨了眨眼*"
+          "嗯？一起發呆嗎 ♨",
+          "*溫柔地眨眨眼*"
         ],
         "feed": [
-          "*喀滋、喀滋* 嗯……好清香的柑橘點心，謝謝你。",
-          "吃飽了就更想泡溫泉了呢……🍊"
+          "*喀滋* 好清香 🍊",
+          "吃飽想泡湯了～♨"
         ],
         "pet": [
-          "*眼睛瞇成一條幸福的線* 暖呼呼的，就像溫泉水一樣……",
-          "摸起來好平靜……頭上的柚子也沒掉下來喔♨"
+          "*暖呼呼瞇眼*",
+          "柚子沒掉喔 ♨"
         ],
         "sleep": [
-          "Zzz……在 41 度的柚子溫泉裡漂浮……",
-          "*呼嚕……超放鬆的水豚夢鄉*"
+          "Zzz…柚子溫泉中…",
+          "*呼嚕水豚夢鄉*"
         ]
       }
     }
@@ -63,25 +63,25 @@
   },
   "quotes": {
     "idle": [
-      "Ah... the yuzu on my head is perfectly balanced today~ ♨",
-      "No rush at all... just vibing like it's hot-spring o'clock.",
-      "*zoned out in absolute serenity*"
+      "Yuzu stays balanced~ ♨",
+      "No rush... just vibing",
+      "*zen capybara mode*"
     ],
     "click": [
-      "Hmm?... Oh, hello friend. Care to chill together? ♨",
-      "*blinks very, very peacefully*"
+      "Hmm? Chill time? ♨",
+      "*blinks peacefully*"
     ],
     "feed": [
-      "*munch... munch* Refreshing citrus snack. Much appreciated.",
-      "Now I'm cozy and full... 🍊"
+      "*munch* Sweet citrus~",
+      "Cozy and full 🍊"
     ],
     "pet": [
-      "*melts into pure hot-spring bliss*",
-      "So warm... and the yuzu didn't even wobble ♨"
+      "*pure hot-spring bliss*",
+      "Yuzu didn't wobble ♨"
     ],
     "sleep": [
-      "Zzz... floating in a warm yuzu bath...",
-      "*peaceful, unbothered capybara snooze*"
+      "Zzz... yuzu bath...",
+      "*chill snooze*"
     ]
   },
   "frames": {

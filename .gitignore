@@ -8,4 +8,5 @@ dist/
 *.spec
 settings.json
 exports/
+.forge/
 *.ico

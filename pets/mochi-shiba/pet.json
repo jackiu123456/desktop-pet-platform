@@ -14,25 +14,25 @@
       "description": "圍著紅色溫暖小圍巾、最喜歡被摸頭和吃點心的開朗赤柴。",
       "quotes": {
         "idle": [
-          "汪嗚～！主人在忙嗎？分你一半柴犬元氣♪",
-          "*開心地聞聞你的滑鼠游標*",
-          "今天散步時間到了嗎？尾巴已經準備好囉！"
+          "汪！分你一點元氣 ♪",
+          "*聞聞你的游標*",
+          "要散步了嗎？🐾"
         ],
         "click": [
-          "汪！是要跟我玩還是要休息一下呀？🐾",
-          "嗚汪～被點名了好開心！*用力搖尾巴*"
+          "汪！要休息嗎？🐾",
+          "嘿嘿！*搖尾巴*"
         ],
         "feed": [
-          "*啊嗚啊嗚* 超級香的肉乾！你是世界第一好主人！",
-          "太好吃了吧！！再來一口好不好♪"
+          "*啊嗚* 好香喔！",
+          "超好吃！！再來♪"
         ],
         "pet": [
-          "*幸福地瞇起眼睛搖尾巴* 嘿嘿～最喜歡你了！",
-          "就是那裡！耳朵後面抓抓超級舒服～🐾"
+          "*瞇眼搖尾巴* 喜歡！",
+          "耳後超舒服～🐾"
         ],
         "sleep": [
-          "Zzz……夢到跟主人一起在草地奔跑……",
-          "*抱著紅圍巾軟綿綿地打呼*"
+          "Zzz…在草地奔跑…",
+          "*抱圍巾軟呼呼睡*"
         ]
       }
     }
@@ -62,25 +62,25 @@
   },
   "quotes": {
     "idle": [
-      "Woof~! Want half of my Shiba energy boost? ♪",
-      "*sniffs your cursor with a wagging tail*",
-      "Is it walkies time yet? My paws are ready! 🐾"
+      "Woof~! Shiba energy boost ♪",
+      "*sniffs your cursor*",
+      "Walkies time? 🐾"
     ],
     "click": [
-      "Arf! Time for a quick stretch together?",
-      "Bork~! *happy tail wags nonstop*"
+      "Arf! Break time?",
+      "Bork~! *tail wags*"
     ],
     "feed": [
-      "*nom nom* Best treat ever! You're the best human!",
-      "So yummy!! Can I have one more? ♪"
+      "*nom nom* Best treat!",
+      "Yummy!! More? ♪"
     ],
     "pet": [
-      "*happy wiggle* Hehe, I love headpats!",
-      "Right behind the ears—that's the best spot! 🐾"
+      "*happy tail wiggle*",
+      "Behind the ears! 🐾"
     ],
     "sleep": [
-      "Zzz... chasing butterflies in the park...",
-      "*cozy puppy snores in warm red scarf*"
+      "Zzz... chasing clouds...",
+      "*cozy scarf snores*"
     ]
   },
   "frames": {

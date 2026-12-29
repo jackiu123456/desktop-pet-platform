@@ -1,0 +1,313 @@
+{
+  "schema": "codeart2d.codeart_meta.v1",
+  "art_source": "code",
+  "placeholder": false,
+  "disclosure": "code-drawn, no image model",
+  "generator": "render_pixelspec.py",
+  "spec_sha256": "3bf5d37ac0aa93d4db039fe56b00da788f8bb9e4895032aa55297a3acbe6a54f",
+  "renderer": {
+    "name": "codeart_core.render_pixelspec",
+    "version": "1.1"
+  },
+  "palette": {
+    "colors": {
+      "k": "#3b2316",
+      "d": "#6e3820",
+      "n": "#1e3a4c",
+      "m": "#8a1c3b",
+      "g": "#d9822b",
+      "f": "#f5b041",
+      "y": "#ffe066",
+      "w": "#fff5e1",
+      "c": "#e8cfb2",
+      "r": "#e63946",
+      "R": "#ff758f",
+      "p": "#ff5c8a",
+      "P": "#ffb3c6",
+      "l": "#4ca64c",
+      "L": "#80ed99",
+      "t": "#48cae4",
+      "T": "#ade8f4",
+      "h": "#ffffff"
+    },
+    "variants": {}
+  },
+  "outputs": [
+    {
+      "path": "base/frames/taiyaki.png",
+      "sha256": "ecd65e1c201f122b333f405ba5b58864096eec953f5a06f43ba2872d29a58703",
+      "bytes": 252
+    },
+    {
+      "path": "base/frames/bone.png",
+      "sha256": "5b8fdfedc60cd6c4873ce597bcbeb91cc1370b445cf4b9db417f0f4d22135baa",
+      "bytes": 314
+    },
+    {
+      "path": "base/frames/yuzu.png",
+      "sha256": "8ac0a4ee567c28e17e7cdf890e4ead1ae3489357d08aee2ed461559e45346ae5",
+      "bytes": 227
+    },
+    {
+      "path": "base/frames/heart.png",
+      "sha256": "522093cf3d0d45732f3c56f2c37152d736d004fe7b6147636e2c43fcb8be39e5",
+      "bytes": 223
+    },
+    {
+      "path": "base/frames/sparkle.png",
+      "sha256": "edd15eafbe97f33eec3c5b066460efcdcdf539e605bc3db87cea0c9b5a5d8142",
+      "bytes": 234
+    },
+    {
+      "path": "base/frames/wisp.png",
+      "sha256": "c26e1f5ec8fe520b030058876e29cf2a544d90e2dd79b676e09d9ba62bc36f70",
+      "bytes": 191
+    },
+    {
+      "path": "preview-x6.png",
+      "sha256": "e7a0c282e5b0477cfef9718cec2198d739344d6d783a3b4091ab378fbfa93503",
+      "bytes": 1673
+    }
+  ],
+  "qa": {
+    "status": "pass",
+    "method": "render_pixelspec.py: every published frame PNG is read back and measured with codeart_core.qa_pixels against the resolved palette of its variant (alpha census, exact palette lookup and, with an outline, 4-neighbour outline gaps and L-corners); each check is the worst frame against its gate in codeart_core.QA_PIXEL_GATES",
+    "notProven": [
+      "Readability, silhouette and appeal at game scale; check them on a review sheet (pixel_qa.py --review).",
+      "Motion, timing and spacing between frames; numbers do not judge animation quality.",
+      "That the art matches the brief and the intent of the spec."
+    ],
+    "checks": [
+      {
+        "id": "partial_alpha",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "off_palette",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "outline_gaps",
+        "status": "pass",
+        "value": 0,
+        "threshold": 0
+      },
+      {
+        "id": "l_corners",
+        "status": "pass",
+        "value": 2,
+        "threshold": 10
+      }
+    ],
+    "inputs": [
+      {
+        "path": "../../specs/pet_fx.pixelspec.json",
+        "sha256": "3bf5d37ac0aa93d4db039fe56b00da788f8bb9e4895032aa55297a3acbe6a54f",
+        "bytes": 5167
+      }
+    ],
+    "outputs": [
+      {
+        "path": "base/frames/taiyaki.png",
+        "sha256": "ecd65e1c201f122b333f405ba5b58864096eec953f5a06f43ba2872d29a58703",
+        "bytes": 252
+      },
+      {
+        "path": "base/frames/bone.png",
+        "sha256": "5b8fdfedc60cd6c4873ce597bcbeb91cc1370b445cf4b9db417f0f4d22135baa",
+        "bytes": 314
+      },
+      {
+        "path": "base/frames/yuzu.png",
+        "sha256": "8ac0a4ee567c28e17e7cdf890e4ead1ae3489357d08aee2ed461559e45346ae5",
+        "bytes": 227
+      },
+      {
+        "path": "base/frames/heart.png",
+        "sha256": "522093cf3d0d45732f3c56f2c37152d736d004fe7b6147636e2c43fcb8be39e5",
+        "bytes": 223
+      },
+      {
+        "path": "base/frames/sparkle.png",
+        "sha256": "edd15eafbe97f33eec3c5b066460efcdcdf539e605bc3db87cea0c9b5a5d8142",
+        "bytes": 234
+      },
+      {
+        "path": "base/frames/wisp.png",
+        "sha256": "c26e1f5ec8fe520b030058876e29cf2a544d90e2dd79b676e09d9ba62bc36f70",
+        "bytes": 191
+      }
+    ],
+    "tool": {
+      "name": "render_pixelspec.py",
+      "version": "1.1.3"
+    },
+    "frames": [
+      {
+        "file": "base/frames/taiyaki.png",
+        "variant": "base",
+        "frame": "taiyaki",
+        "visible": 133,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 4,
+        "orphans": 10,
+        "l_corners": 1,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          1,
+          16,
+          13
+        ]
+      },
+      {
+        "file": "base/frames/bone.png",
+        "variant": "base",
+        "frame": "bone",
+        "visible": 106,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 7,
+        "orphans": 32,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          0,
+          3,
+          16,
+          12
+        ]
+      },
+      {
+        "file": "base/frames/yuzu.png",
+        "variant": "base",
+        "frame": "yuzu",
+        "visible": 108,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 8,
+        "orphans": 10,
+        "l_corners": 2,
+        "outline_gaps": 0,
+        "bbox": [
+          2,
+          1,
+          14,
+          13
+        ]
+      },
+      {
+        "file": "base/frames/heart.png",
+        "variant": "base",
+        "frame": "heart",
+        "visible": 112,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 4,
+        "orphans": 19,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          1,
+          1,
+          15,
+          13
+        ]
+      },
+      {
+        "file": "base/frames/sparkle.png",
+        "variant": "base",
+        "frame": "sparkle",
+        "visible": 88,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 7,
+        "orphans": 13,
+        "l_corners": 0,
+        "outline_gaps": 0,
+        "bbox": [
+          1,
+          0,
+          15,
+          12
+        ]
+      },
+      {
+        "file": "base/frames/wisp.png",
+        "variant": "base",
+        "frame": "wisp",
+        "visible": 72,
+        "partial_alpha": 0,
+        "off_palette": 0,
+        "colors": 4,
+        "orphans": 15,
+        "l_corners": 1,
+        "outline_gaps": 0,
+        "bbox": [
+          2,
+          0,
+          13,
+          13
+        ]
+      }
+    ]
+  },
+  "pixelspec": {
+    "name": "pet_fx",
+    "schema": "codeart2d.pixelspec.v1",
+    "canvas": [
+      16,
+      16
+    ],
+    "anchor_px": [
+      8,
+      14
+    ],
+    "outline": "selout",
+    "variants": {
+      "base": "base"
+    },
+    "frames": [
+      {
+        "index": 0,
+        "name": "taiyaki",
+        "file": "frames/taiyaki.png"
+      },
+      {
+        "index": 1,
+        "name": "bone",
+        "file": "frames/bone.png"
+      },
+      {
+        "index": 2,
+        "name": "yuzu",
+        "file": "frames/yuzu.png"
+      },
+      {
+        "index": 3,
+        "name": "heart",
+        "file": "frames/heart.png"
+      },
+      {
+        "index": 4,
+        "name": "sparkle",
+        "file": "frames/sparkle.png"
+      },
+      {
+        "index": 5,
+        "name": "wisp",
+        "file": "frames/wisp.png"
+      }
+    ],
+    "preview": {
+      "file": "preview-x6.png",
+      "scale": 6,
+      "layout": "rows are variants, columns are distinct frames"
+    }
+  }
+}

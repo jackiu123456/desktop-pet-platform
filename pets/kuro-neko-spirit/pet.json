@@ -14,26 +14,26 @@
       "description": "擁有金色雙眸、額頭新月印記與漂浮靈火的黑色動漫系使魔貓咪。",
       "quotes": {
         "idle": [
-          "哼，契約者，記得補充水分啊……這可是使魔的忠告 ☽",
-          "今天螢幕上的魔力波動有點躁動呢……✦",
-          "唔、只是無聊貼在玻璃上看你工作而已！",
-          "本使魔可沒有在等你摸我喔……大概吧。"
+          "記得喝水啊……☽",
+          "魔力有點躁動呢 ✦",
+          "才不是在等你摸喔",
+          "*盯著你的游標*"
         ],
         "click": [
-          "喵！？吾正在冥想結界裡，別突然戳過來！",
-          "區區人類，竟然敢直接觸碰暗影使魔……下次先說一聲啦！"
+          "喵！？別亂戳！",
+          "哼……嚇到吾了 ☽"
         ],
         "feed": [
-          "唔……勉強收下這份魔力供品了。還算美味 ✦",
-          "*發出古老星界符文般的呼嚕聲* 魔力稍微恢復了呢～"
+          "勉強收下啦 ✦",
+          "*呼嚕呼嚕恢復魔力*"
         ],
         "pet": [
-          "什、什麼……下巴那邊才沒有很舒服呢！（呼嚕嚕）",
-          "好啦，看在契約份上，准你再多摸兩下……☽"
+          "下、下巴還行……",
+          "只准摸兩下喔 ☽"
         ],
         "sleep": [
-          "暫時退回星界領域休息了……有事再喚吾名 Zzz",
-          "*捲成一顆散發微光的黑影毛球*"
+          "星界休息中……Zzz",
+          "*捲成黑影毛球*"
         ]
       }
     }
@@ -63,26 +63,26 @@
   },
   "quotes": {
     "idle": [
-      "Hmph. Don't forget to hydrate, contractor... familiar's orders ☽",
-      "The mana ripples on your screen feel restless today... ✦",
-      "I-I'm merely inspecting the glass, not waiting for headpats!",
-      "*watches your cursor with glowing golden eyes*"
+      "Hydrate, mortal ☽",
+      "Mana ripples... ✦",
+      "Not waiting for pats!",
+      "*watches your cursor*"
     ],
     "click": [
-      "Nya?! Do not poke a familiar mid-meditation!",
-      "Hmph... bold of you to tap the shadow guardian unannounced."
+      "Nya?! Hands off!",
+      "Hmph... bold tap ☽"
     ],
     "feed": [
-      "An acceptable offering, mortal. My mana surges! ✦",
-      "*purrs softly in ancient astral runes*"
+      "Acceptable offering ✦",
+      "*soft astral purr*"
     ],
     "pet": [
-      "T-that chin scratch is... passable. Keep going, human.",
-      "Do not misread this purr... I merely tolerate your warmth ☽"
+      "P-passable chin rub...",
+      "Just two pats ☽"
     ],
     "sleep": [
-      "Returning to the astral veil to rest... Zzz",
-      "*curls into a quiet obsidian orb*"
+      "Astral nap... Zzz",
+      "*curls into shadow orb*"
     ]
   },
   "frames": {

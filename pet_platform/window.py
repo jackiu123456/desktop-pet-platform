@@ -13,9 +13,19 @@ from pathlib import Path
 from tkinter import messagebox
 
 from .bubble_menu import BubbleAction, BubbleMenu, TRANSPARENT_KEY
-from .i18n import normalize_language, tr
+from .i18n import get_pair_greeting, normalize_language, tr
 from .models import PetDefinition, discover_pets
-from .renderer import clear_sprite_cache, render_frame
+from .renderer import HAS_PIL, clear_sprite_cache, render_frame
+from .shortcut import create_desktop_shortcut
+
+if HAS_PIL:
+    from PIL import Image, ImageTk
+
+FEED_FX_MAP: dict[str, str] = {
+    "kuro-neko-spirit": "taiyaki",
+    "mochi-shiba": "bone",
+    "yuzu-capybara": "yuzu",
+}
 
 
 def get_work_area(root: tk.Misc) -> tuple[int, int, int, int]:
@@ -47,31 +57,29 @@ def clamp_position(
     return (max(w_left, min(max_x, x)), max(w_top, min(max_y, y)))
 
 
-def _rounded_bubble_points(
-    x0: float, y0: float, x1: float, y1: float, r: float
+def _pill_bubble_points(
+    x0: float, y0: float, x1: float, y1: float, radius: float = 20.0, steps: int = 8
 ) -> list[float]:
-    """Return polygon points for a smooth rounded rectangle."""
-    r = min(r, (x1 - x0) / 3.0, (y1 - y0) / 3.0)
-    return [
-        x0 + r, y0,
-        x1 - r, y0,
-        x1, y0,
-        x1, y0 + r,
-        x1, y1 - r,
-        x1, y1,
-        x1 - r, y1,
-        x0 + r, y1,
-        x0, y1,
-        x0, y1 - r,
-        x0, y0 + r,
-        x0, y0,
-    ]
+    """Return dense polygon vertices for a smooth capsule/cloud-pill frame."""
+    r = max(4.0, min(radius, (x1 - x0) / 2.2, (y1 - y0) / 2.0))
+    pts: list[float] = []
+    corners = (
+        (x1 - r, y0 + r, -math.pi / 2.0, 0.0),
+        (x1 - r, y1 - r, 0.0, math.pi / 2.0),
+        (x0 + r, y1 - r, math.pi / 2.0, math.pi),
+        (x0 + r, y0 + r, math.pi, 1.5 * math.pi),
+    )
+    for cx, cy, start_a, end_a in corners:
+        for idx in range(steps + 1):
+            a = start_a + (end_a - start_a) * (idx / steps)
+            pts.extend((cx + r * math.cos(a), cy + r * math.sin(a)))
+    return pts
 
 
 class DesktopPetApp:
     """Interactive desktop pet window supporting 2D roaming, anchored idle, and themed chat."""
 
-    MOTION_TICK_MS = 33  # ~30 FPS smooth position updates
+    MOTION_TICK_MS = 16  # ~60 FPS smooth position updates
     SLEEP_PERIOD_CHOICES_MIN = (5, 10, 15)
 
     def __init__(
@@ -80,32 +88,70 @@ class DesktopPetApp:
         initial_pet_id: str | None = None,
         scale: float = 1.0,
         lang: str | None = None,
+        *,
+        master_app: DesktopPetApp | None = None,
+        load_companions: bool = False,
+        all_pets: bool = False,
+        remember_pet: bool = False,
+        settings_path: Path | None = None,
+        spawn_offset_ratio: float | None = None,
     ) -> None:
+        self.master_app = master_app
         self.pets_dir = pets_dir
-        if getattr(sys, "frozen", False):
-            self.settings_path = Path.home() / ".desktop_pet_platform" / "settings.json"
-        else:
-            self.settings_path = pets_dir.parent / "settings.json"
-        settings = self._read_settings()
-        self.lang = normalize_language(lang or settings.get("lang"))
-        self.sleep_duration_min: float = self._parse_non_negative_float(
-            settings.get("sleep_duration_min"), default=0.0
-        )
-        self.auto_sleep_min: float = self._parse_non_negative_float(
-            settings.get("auto_sleep_min"), default=3.0
-        )
-        self.scale = max(0.6, min(2.5, scale))
-        self.pets, self.load_errors = discover_pets(pets_dir)
-        if not self.pets:
-            raise RuntimeError(f"No valid pets found in {pets_dir}")
+        self._load_companions_enabled = load_companions and master_app is None
+        self._remember_pet_enabled = remember_pet and master_app is None
+        self._spawn_offset_ratio = spawn_offset_ratio
+        self.companions: list[DesktopPetApp] = []
+        self._pair_cooldowns: dict[tuple[str, str], float] = {}
+        self._last_social_ts = 0.0
+        self._fx_photo_cache: dict[tuple[str, float], object] = {}
+        self._fx_refs: dict[int, object] = {}
 
-        self.pet_map: dict[str, PetDefinition] = {p.id: p for p in self.pets}
+        if master_app is not None:
+            self.settings_path = master_app.settings_path
+            self.lang = master_app.lang
+            self.sleep_duration_min = master_app.sleep_duration_min
+            self.auto_sleep_min = master_app.auto_sleep_min
+            self.scale = master_app.scale
+            self.pets = master_app.pets
+            self.load_errors = master_app.load_errors
+            self.pet_map = master_app.pet_map
+            self.root: tk.Tk | tk.Toplevel = tk.Toplevel(master_app.root)
+        else:
+            if settings_path is not None:
+                self.settings_path = settings_path
+            elif getattr(sys, "frozen", False):
+                self.settings_path = Path.home() / ".desktop_pet_platform" / "settings.json"
+            else:
+                self.settings_path = pets_dir.parent / "settings.json"
+            settings = self._read_settings()
+            self.lang = normalize_language(lang or settings.get("lang"))
+            self._desktop_shortcut_created = bool(settings.get("desktop_shortcut_created", False))
+            self.sleep_duration_min = self._parse_non_negative_float(
+                settings.get("sleep_duration_min"), default=0.0
+            )
+            self.auto_sleep_min = self._parse_non_negative_float(
+                settings.get("auto_sleep_min"), default=3.0
+            )
+            self.scale = max(0.6, min(2.5, scale))
+            self.pets, self.load_errors = discover_pets(pets_dir)
+            if not self.pets:
+                raise RuntimeError(f"No valid pets found in {pets_dir}")
+            self.pet_map: dict[str, PetDefinition] = {p.id: p for p in self.pets}
+            self.root = tk.Tk()
+
+        saved_pet_id = settings.get("last_pet") if master_app is None else None
         if initial_pet_id and initial_pet_id in self.pet_map:
             self.current_pet = self.pet_map[initial_pet_id]
+        elif (
+            self._remember_pet_enabled
+            and isinstance(saved_pet_id, str)
+            and saved_pet_id in self.pet_map
+        ):
+            self.current_pet = self.pet_map[saved_pet_id]
         else:
             self.current_pet = self.pets[0]
 
-        self.root = tk.Tk()
         self.root.overrideredirect(True)
         self.root.attributes("-topmost", True)
         try:
@@ -149,7 +195,12 @@ class DesktopPetApp:
         self._behavior_until = now + 2.2
         self._last_idle_chat = now
         self._last_rare_idle = now
+        self._rare_idle_count = 0
         self._first_stroll_done = False
+        self._backflip_start_ts: float | None = None
+        self._backflip_origin_cx = 0.0
+        self._backflip_target_cx = 0.0
+        self._backflip_ground_y = 0.0
         self._drag_offset = (0, 0)
         self._dragging = False
         self._bubble_clear_job: str | None = None
@@ -158,6 +209,10 @@ class DesktopPetApp:
         self._behavior_job: str | None = None
         self._fx_items: list[int] = []
         self._sleep_until: float | None = None
+        self._last_motion_ts = now
+        self._cached_work_area: tuple[int, int, int, int] | None = None
+        self._work_area_ts = 0.0
+        self._desktop_shortcut_created = False
 
         self.bubble_menu = BubbleMenu(self.root, lambda: get_work_area(self.root))
 
@@ -166,9 +221,37 @@ class DesktopPetApp:
         self._announce_current_pet()
         self._bind_events()
 
+        if (
+            master_app is None
+            and self._remember_pet_enabled
+            and getattr(sys, "frozen", False)
+            and sys.platform == "win32"
+            and not self._desktop_shortcut_created
+        ):
+            self.create_desktop_icon(announce=False)
+
         self._schedule_next_animation(250)
         self._motion_job = self.root.after(self.MOTION_TICK_MS, self._tick_motion)
         self._behavior_job = self.root.after(2200, self._tick_behavior)
+
+        if master_app is None:
+            if all_pets:
+                self.summon_all_pets(announce=False, save=False)
+            elif self._load_companions_enabled:
+                saved_companions = settings.get("companions")
+                if isinstance(saved_companions, list):
+                    slots = len(saved_companions)
+                    for idx, pid in enumerate(saved_companions):
+                        if isinstance(pid, str):
+                            ratio = 0.22 + 0.45 * (idx / max(1, slots - 1)) if slots > 1 else 0.30
+                            self.summon_companion(pid, save=False, offset_ratio=ratio)
+
+    def _hub(self) -> DesktopPetApp:
+        return self.master_app if self.master_app is not None else self
+
+    def all_pet_windows(self) -> list[DesktopPetApp]:
+        hub = self._hub()
+        return [hub, *[c for c in hub.companions if c.root.winfo_exists()]]
 
     @staticmethod
     def _parse_non_negative_float(val: object, default: float) -> float:
@@ -189,14 +272,22 @@ class DesktopPetApp:
         return {}
 
     def _save_settings(self) -> None:
+        hub = self._hub()
         try:
-            self.settings_path.parent.mkdir(parents=True, exist_ok=True)
-            payload = {
-                "lang": self.lang,
-                "sleep_duration_min": self.sleep_duration_min,
-                "auto_sleep_min": self.auto_sleep_min,
+            hub.settings_path.parent.mkdir(parents=True, exist_ok=True)
+            existing = hub._read_settings()
+            payload: dict[str, object] = {
+                "lang": hub.lang,
+                "sleep_duration_min": hub.sleep_duration_min,
+                "auto_sleep_min": hub.auto_sleep_min,
             }
-            self.settings_path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
+            if hub._remember_pet_enabled:
+                payload["last_pet"] = hub.current_pet.id
+            elif isinstance(existing.get("last_pet"), str):
+                payload["last_pet"] = existing["last_pet"]
+            if hub._desktop_shortcut_created or bool(existing.get("desktop_shortcut_created", False)):
+                payload["desktop_shortcut_created"] = True
+            hub.settings_path.write_text(json.dumps(payload, indent=2), encoding="utf-8")
         except OSError:
             pass
 
@@ -221,15 +312,24 @@ class DesktopPetApp:
             int(self.current_pet.canvas_size[1] * self.scale),
         )
 
+    def _get_work_area(self, force: bool = False) -> tuple[int, int, int, int]:
+        now = time.monotonic()
+        if force or self._cached_work_area is None or (now - self._work_area_ts) >= 0.5:
+            self._cached_work_area = get_work_area(self.root)
+            self._work_area_ts = now
+        return self._cached_work_area
+
     def _window_size(self) -> tuple[int, int]:
-        self.root.update_idletasks()
         cw, ch = self._canvas_size()
+        if not self._bubble_visible:
+            return (cw, ch)
+        self.root.update_idletasks()
         win_w = max(cw, self.root.winfo_reqwidth())
         win_h = max(ch, self.root.winfo_reqheight())
         return (win_w, win_h)
 
     def _clamp_anchor(self, cx: float, bottom_y: float) -> tuple[float, float]:
-        w_left, w_top, w_right, w_bottom = get_work_area(self.root)
+        w_left, w_top, w_right, w_bottom = self._get_work_area()
         cw, ch = self._canvas_size()
         min_cx = w_left + cw / 2.0 + 8.0
         max_cx = max(min_cx, w_right - cw / 2.0 - 8.0)
@@ -239,7 +339,7 @@ class DesktopPetApp:
 
     def _sync_geometry_from_anchor(self) -> None:
         """Position root window from (_pet_cx, _pet_bottom_y) so bubbles never move the pet."""
-        work_area = get_work_area(self.root)
+        work_area = self._get_work_area()
         win_w, win_h = self._window_size()
         raw_x = int(round(self._pet_cx - win_w / 2.0))
         raw_y = int(round(self._pet_bottom_y - win_h))
@@ -252,6 +352,7 @@ class DesktopPetApp:
         self.vx = 0.0
         self.vy = 0.0
         self._walk_target = None
+        self._backflip_start_ts = None
         self.frame_index = 0
 
     def _apply_pet(self, pet: PetDefinition, announce: bool = False) -> None:
@@ -268,9 +369,13 @@ class DesktopPetApp:
             self._announce_current_pet()
 
     def _place_initial_position(self) -> None:
-        w_left, _, w_right, w_bottom = get_work_area(self.root)
+        w_left, _, w_right, w_bottom = self._get_work_area(force=True)
         cw, _ = self._canvas_size()
-        self._pet_cx = max(w_left + cw / 2.0 + 20.0, w_right - cw / 2.0 - 70.0)
+        if self._spawn_offset_ratio is not None:
+            usable_w = max(120.0, (w_right - w_left) - cw - 80.0)
+            self._pet_cx = w_left + cw / 2.0 + 40.0 + usable_w * self._spawn_offset_ratio
+        else:
+            self._pet_cx = max(w_left + cw / 2.0 + 20.0, w_right - cw / 2.0 - 70.0)
         self._pet_bottom_y = float(w_bottom)
         self._pet_cx, self._pet_bottom_y = self._clamp_anchor(self._pet_cx, self._pet_bottom_y)
         self._sync_geometry_from_anchor()
@@ -283,9 +388,12 @@ class DesktopPetApp:
         self.canvas.bind("<Button-3>", self._show_bubble_menu)
 
     def toggle_language(self) -> None:
-        self.lang = "en" if self.lang == "zh-TW" else "zh-TW"
+        hub = self._hub()
+        new_lang = "en" if hub.lang == "zh-TW" else "zh-TW"
+        for win in self.all_pet_windows():
+            win.lang = new_lang
+            win.root.title(win._t("app_title", name=win._pet_name()))
         self._save_settings()
-        self.root.title(self._t("app_title", name=self._pet_name()))
         self.show_bubble(self._t("lang_switched"))
 
     def _show_bubble_menu(self, _event: tk.Event) -> None:
@@ -321,9 +429,11 @@ class DesktopPetApp:
         self.bubble_menu.show(pet_cx, pet_cy, pet_radius, actions)
 
     def _open_pet_switcher_bubbles(self) -> None:
+        hub = self._hub()
+        active_ids = {win.current_pet.id for win in self.all_pet_windows()}
         items: list[BubbleAction] = []
         for pet in self.pets:
-            tag = "◆" if pet.category == "anime" else "●"
+            tag = "★" if pet.id == self.current_pet.id else ("◆" if pet.category == "anime" else "●")
             active = pet.id == self.current_pet.id
             fill = "#D0EBFF" if active else ("#F3F0FF" if pet.category == "anime" else "#FFF9DB")
             hover = "#A5D8FF" if active else ("#E5DBFF" if pet.category == "anime" else "#FFF3BF")
@@ -339,6 +449,41 @@ class DesktopPetApp:
                     lambda pid=pet.id: self.switch_pet(pid),
                 )
             )
+        if len(active_ids) < len(self.pets):
+            items.append(
+                BubbleAction(
+                    "+",
+                    self._t("bubble_summon_all", count=len(self.pets)),
+                    "#EBFBEE",
+                    "#D3F9D8",
+                    "#2F9E44",
+                    "#2B8A3E",
+                    self.summon_all_pets,
+                )
+            )
+        if hub.companions:
+            items.append(
+                BubbleAction(
+                    "−",
+                    self._t("bubble_dismiss_others"),
+                    "#FFF0F6",
+                    "#FFDEEB",
+                    "#D6336C",
+                    "#A61E4D",
+                    self.dismiss_companions,
+                )
+            )
+        items.append(
+            BubbleAction(
+                "🖥",
+                self._t("bubble_shortcut"),
+                "#EDF2FF",
+                "#DBE4FF",
+                "#4C6EF5",
+                "#364FC7",
+                self.create_desktop_icon,
+            )
+        )
         items.append(
             BubbleAction(
                 "↻",
@@ -352,6 +497,19 @@ class DesktopPetApp:
         )
         self.bubble_menu.show_pet_switcher(items)
 
+    def create_desktop_icon(self, *, announce: bool = True) -> None:
+        """Create Desktop Pet.lnk on Windows Desktop with Kuro's pixel icon."""
+        hub = self._hub()
+        try:
+            create_desktop_shortcut(hub.pets_dir)
+            hub._desktop_shortcut_created = True
+            hub._save_settings()
+            if announce:
+                self.show_bubble(self._t("shortcut_created_msg"))
+        except Exception:
+            if announce:
+                self.show_bubble(self._t("shortcut_failed_msg"))
+
     def _on_press(self, event: tk.Event) -> None:
         if self.bubble_menu.is_open:
             self.bubble_menu.close()
@@ -360,7 +518,7 @@ class DesktopPetApp:
 
     def _on_drag(self, event: tk.Event) -> None:
         self._dragging = True
-        work_area = get_work_area(self.root)
+        work_area = self._get_work_area(force=True)
         win_w, win_h = self._window_size()
         raw_x = event.x_root - self._drag_offset[0]
         raw_y = event.y_root - self._drag_offset[1]
@@ -369,7 +527,14 @@ class DesktopPetApp:
             cx + win_w / 2.0, float(cy + win_h)
         )
         self.root.geometry(f"+{cx}+{cy}")
-        if self.state != "sleep":
+        if self.state == "sleep":
+            self.wake_up()
+        if "drag" in self.current_pet.sprites:
+            if self.state != "drag":
+                self._stop_motion("drag")
+                self._redraw()
+                self._reschedule_animation(self._current_anim_delay())
+        else:
             ground_by = float(work_area[3])
             if self._pet_bottom_y < ground_by - 8.0 and "fall" in self.current_pet.sprites:
                 if self.state != "fall":
@@ -382,7 +547,7 @@ class DesktopPetApp:
         self._dragging = False
         self._pet_cx, self._pet_bottom_y = self._clamp_anchor(self._pet_cx, self._pet_bottom_y)
         self._sync_geometry_from_anchor()
-        ground_by = float(get_work_area(self.root)[3])
+        ground_by = float(self._get_work_area(force=True)[3])
         if not was_dragging:
             if self.state == "sleep":
                 self.wake_up()
@@ -393,11 +558,16 @@ class DesktopPetApp:
                 self.show_bubble(random.choice(self._pet_quotes("click")))
                 self._redraw()
                 self._reschedule_animation(self._current_anim_delay())
-        elif self.state != "sleep":
+        else:
+            was_sleeping = self.state == "sleep"
+            if was_sleeping:
+                self._sleep_until = None
+                self.show_bubble(random.choice(self._pet_quotes("click")))
             self.last_interaction = time.monotonic()
             if self._pet_bottom_y < ground_by - 4.0:
                 self._stop_motion("fall")
-                self.vy = 2.5
+                self.vy = 45.0
+                self._last_motion_ts = time.monotonic()
                 self._behavior_until = time.monotonic() + 3.5
                 self._redraw()
                 self._reschedule_animation(self._current_anim_delay())
@@ -415,7 +585,7 @@ class DesktopPetApp:
         self._stop_motion(next_state)
         self._behavior_until = time.monotonic() + 2.6
         self.show_bubble(random.choice(self._pet_quotes("pet")))
-        self._spawn_fx("♥", "#FF5C8A")
+        self._spawn_fx("♥", "#FF5C8A", fx_name="heart")
         self._redraw()
         self._reschedule_animation(self._current_anim_delay())
 
@@ -428,12 +598,15 @@ class DesktopPetApp:
         self._stop_motion(next_state)
         self._behavior_until = time.monotonic() + 2.8
         self.show_bubble(random.choice(self._pet_quotes("feed")))
-        self._spawn_fx("★", "#FFB703")
+        treat_fx = FEED_FX_MAP.get(self.current_pet.id, "sparkle")
+        self._spawn_fx("★", "#FFB703", fx_name=treat_fx, dx=-24)
+        accent_fx = "wisp" if self.current_pet.id == "kuro-neko-spirit" else "sparkle"
+        self._spawn_fx("✦", "#80FFDB", fx_name=accent_fx, dx=26, dy=-2)
         self._redraw()
         self._reschedule_animation(self._current_anim_delay())
 
     def start_sleep(self) -> None:
-        """Put the pet to sleep for a configured or random 5/10/15-min period (click to wake early)."""
+        """Put the pet to sleep for a configured or random 5/10/15-min period (click or drag to wake early)."""
         self._stop_motion("sleep")
         if self.sleep_duration_min > 0.0:
             duration_min = self.sleep_duration_min
@@ -445,7 +618,7 @@ class DesktopPetApp:
         self._reschedule_animation(self._current_anim_delay())
 
     def wake_up(self) -> None:
-        """Wake the sleeping pet when clicked or timer expires."""
+        """Wake the sleeping pet when clicked, dragged, or timer expires."""
         self._sleep_until = None
         self.last_interaction = time.monotonic()
         self._stop_motion("idle")
@@ -462,36 +635,106 @@ class DesktopPetApp:
 
     def switch_pet(self, pet_id: str) -> None:
         if pet_id in self.pet_map:
+            old_pet = self.current_pet
+            for win in self.all_pet_windows():
+                if win is not self and win.current_pet.id == pet_id:
+                    win._apply_pet(old_pet, announce=False)
+                    break
             self._apply_pet(self.pet_map[pet_id], announce=True)
             self._behavior_until = time.monotonic() + 2.2
             self._reschedule_animation(self._current_anim_delay())
+            self._save_settings()
+
+    def summon_companion(
+        self,
+        pet_id: str,
+        *,
+        save: bool = True,
+        offset_ratio: float | None = None,
+    ) -> DesktopPetApp | None:
+        hub = self._hub()
+        if pet_id not in hub.pet_map:
+            return None
+        if any(win.current_pet.id == pet_id for win in hub.all_pet_windows()):
+            return None
+        ratio = offset_ratio if offset_ratio is not None else random.uniform(0.15, 0.72)
+        companion = DesktopPetApp(
+            hub.pets_dir,
+            initial_pet_id=pet_id,
+            scale=hub.scale,
+            lang=hub.lang,
+            master_app=hub,
+            spawn_offset_ratio=ratio,
+        )
+        hub.companions.append(companion)
+        return companion
+
+    def summon_all_pets(self, *, announce: bool = True, save: bool = True) -> list[DesktopPetApp]:
+        hub = self._hub()
+        active_ids = {win.current_pet.id for win in hub.all_pet_windows()}
+        missing = [p.id for p in hub.pets if p.id not in active_ids]
+        created: list[DesktopPetApp] = []
+        for idx, pid in enumerate(missing):
+            ratio = 0.20 + 0.50 * (idx / max(1, len(missing))) if len(missing) > 1 else 0.32
+            comp = hub.summon_companion(pid, save=False, offset_ratio=ratio)
+            if comp is not None:
+                created.append(comp)
+        if announce:
+            self.show_bubble(self._t("summoned_all_msg"))
+        return created
+
+    def dismiss_companions(self, *, save: bool = True) -> None:
+        hub = self._hub()
+        if self.master_app is not None:
+            # Keep the clicked window's pet on the primary hub before dismissing companions.
+            clicked_pet = self.current_pet
+            if hub.current_pet.id != clicked_pet.id:
+                hub._apply_pet(clicked_pet, announce=False)
+        for comp in list(hub.companions):
+            comp._destroy_window_only()
+        hub.companions.clear()
+        if save:
+            hub._save_settings()
+        hub.show_bubble(hub._t("dismissed_others_msg"))
 
     def reload_pets(self) -> None:
-        clear_sprite_cache(self.canvas)
-        pets, errors = discover_pets(self.pets_dir)
+        hub = self._hub()
+        pets, errors = discover_pets(hub.pets_dir)
         if pets:
-            self.pets = pets
-            self.pet_map = {p.id: p for p in pets}
-            if self.current_pet.id in self.pet_map:
-                self._apply_pet(self.pet_map[self.current_pet.id])
+            for win in hub.all_pet_windows():
+                clear_sprite_cache(win.canvas)
+                win._fx_photo_cache.clear()
+                win.pets = pets
+                win.pet_map = {p.id: p for p in pets}
+                if win.current_pet.id in win.pet_map:
+                    win._apply_pet(win.pet_map[win.current_pet.id])
             self.show_bubble(self._t("loaded_pets", count=len(pets)))
         if errors:
             details = "\n".join(f"- {p.name}: {err}" for p, err in errors)
             messagebox.showwarning(self._t("warnings_title"), details)
 
     def _draw_styled_chatbox(self, text: str) -> None:
-        """Render a character-themed rounded speech bubble on bubble_canvas."""
+        """Render the Style B soft cloud-pill speech bubble with two floating dots."""
         style = self.current_pet.chat_style
         bc = self.bubble_canvas
         bc.delete("all")
 
         font = ("Microsoft JhengHei UI", 9, "bold")
-        pad_x = 12
-        pad_y = 8
-        tail_h = 8
-        max_text_w = 196
+        pad_x = 16
+        pad_y = 9
+        max_text_w = 188
+        badge = style.badge.strip()
 
-        tmp_id = bc.create_text(
+        bw = 0
+        bh = 0
+        if badge:
+            badge_tmp = bc.create_text(0, 0, text=badge, font=font, anchor=tk.NW)
+            bx_min, by_min, bx_max, by_max = bc.bbox(badge_tmp)
+            bc.delete(badge_tmp)
+            bw = max(8, bx_max - bx_min)
+            bh = max(12, by_max - by_min)
+
+        txt_tmp = bc.create_text(
             0,
             0,
             text=text,
@@ -499,70 +742,100 @@ class DesktopPetApp:
             width=max_text_w,
             anchor=tk.NW,
         )
-        x0, y0, x1, y1 = bc.bbox(tmp_id)
-        bc.delete(tmp_id)
+        tx_min, ty_min, tx_max, ty_max = bc.bbox(txt_tmp)
+        bc.delete(txt_tmp)
 
-        tw = max(48, x1 - x0)
-        th = max(18, y1 - y0)
-        box_w = int(tw + pad_x * 2)
-        box_h = int(th + pad_y * 2)
-        total_w = max(box_w + 4, 80)
-        total_h = box_h + tail_h + 2
+        tw = max(44, tx_max - tx_min)
+        th = max(18, ty_max - ty_min)
+        gap = 5 if badge else 0
+        content_w = bw + gap + tw
+        content_h = max(bh, th)
+
+        box_w = max(int(content_w + pad_x * 2), 92)
+        box_h = max(int(content_h + pad_y * 2), 34)
+        total_w = box_w + 6
+
+        bx0 = 3.0
+        by0 = 2.0
+        bx1 = float(total_w - 3)
+        by1 = by0 + float(box_h)
+        mid_x = total_w / 2.0
+
+        # Style B: two soft circular thought dots tapering below the cloud pill
+        r1 = 5.0
+        dot1_cy = by1 + 3.0 + 4.0 + r1
+        r2 = 3.5
+        dot2_cx = mid_x + 7.0
+        dot2_cy = dot1_cy + r1 + 3.0 + r2
+        total_h = int(math.ceil(dot2_cy + r2 + 3.0))
 
         bc.config(width=total_w, height=total_h)
-        bx0 = 2
-        by0 = 2
-        bx1 = total_w - 2
-        by1 = box_h
 
-        pts = _rounded_bubble_points(bx0, by0, bx1, by1, 12.0)
+        # Crisp sticker drop-lip beneath the capsule
+        shadow_pts = _pill_bubble_points(bx0, by0 + 3.0, bx1, by1 + 3.0, radius=20.0)
         bc.create_polygon(
-            *pts,
-            smooth=True,
+            *shadow_pts,
+            smooth=False,
+            fill=style.border,
+            outline="",
+            tags=("chat_shadow",),
+        )
+
+        pill_pts = _pill_bubble_points(bx0, by0, bx1, by1, radius=20.0)
+        bc.create_polygon(
+            *pill_pts,
+            smooth=False,
             fill=style.bg,
             outline=style.border,
             width=2,
+            tags=("chat_pill",),
         )
-        bc.create_line(
-            bx0 + 12,
-            by0 + 3,
-            bx1 - 12,
-            by0 + 3,
-            fill=style.accent,
-            width=2,
-            capstyle=tk.ROUND,
-        )
-        mid_x = total_w / 2.0
-        bc.create_polygon(
-            mid_x - 7,
-            by1 - 1,
-            mid_x + 7,
-            by1 - 1,
-            mid_x,
-            by1 + tail_h,
-            fill=style.bg,
-            outline=style.border,
-            width=2,
-        )
-        bc.create_line(
-            mid_x - 6,
-            by1,
-            mid_x + 6,
-            by1,
-            fill=style.bg,
-            width=3,
-        )
+
+        start_x = (total_w - content_w) / 2.0
+        center_y = by0 + (by1 - by0) / 2.0
+        if badge:
+            bc.create_text(
+                start_x + bw / 2.0,
+                center_y,
+                text=badge,
+                fill=style.accent,
+                font=font,
+                tags=("chat_badge",),
+            )
+
         bc.create_text(
-            total_w / 2.0,
-            by0 + (by1 - by0) / 2.0 + 1,
+            start_x + bw + gap + tw / 2.0,
+            center_y,
             text=text,
             fill=style.fg,
             font=font,
             width=max_text_w,
             justify=tk.CENTER,
+            tags=("chat_text",),
         )
 
-    def show_bubble(self, text: str, duration_ms: int = 3800) -> None:
+        bc.create_oval(
+            mid_x - r1,
+            dot1_cy - r1,
+            mid_x + r1,
+            dot1_cy + r1,
+            fill=style.bg,
+            outline=style.border,
+            width=2,
+            tags=("chat_dot_1",),
+        )
+        bc.create_oval(
+            dot2_cx - r2,
+            dot2_cy - r2,
+            dot2_cx + r2,
+            dot2_cy + r2,
+            fill=style.bg,
+            outline=style.border,
+            width=2,
+            tags=("chat_dot_2",),
+        )
+
+    def show_bubble(self, text: str, duration_ms: int = 2800) -> None:
         self._draw_styled_chatbox(text)
         if not self._bubble_visible:
             self.bubble_canvas.pack(side=tk.TOP, pady=(0, 2))
@@ -580,20 +853,74 @@ class DesktopPetApp:
         self._sync_geometry_from_anchor()
         self._bubble_clear_job = None
 
-    def _spawn_fx(self, symbol: str, color: str) -> None:
+    def _load_fx_photo(self, fx_name: str) -> object | None:
+        if not HAS_PIL:
+            return None
+        key = (fx_name, self.scale)
+        cached = self._fx_photo_cache.get(key)
+        if cached is not None:
+            return cached
+        fx_path = self.pets_dir / "shared_fx" / f"{fx_name}.png"
+        if not fx_path.is_file():
+            return None
+        with Image.open(fx_path) as raw:
+            img = raw.convert("RGBA")
+        target_px = max(16, int(round(32 * self.scale)))
+        img = img.resize((target_px, target_px), Image.Resampling.NEAREST)
+        r, g, b, a = img.split()
+        a = a.point(lambda p: 255 if p >= 110 else 0)
+        img = Image.merge("RGBA", (r, g, b, a))
+        photo = ImageTk.PhotoImage(img)
+        self._fx_photo_cache[key] = photo
+        return photo
+
+    def _spawn_fx(
+        self,
+        symbol: str,
+        color: str,
+        *,
+        fx_name: str | None = None,
+        dx: int | None = None,
+        dy: int = 0,
+    ) -> None:
         w = int(self.current_pet.canvas_size[0] * self.scale)
-        item = self.canvas.create_text(
-            w * 0.5 + random.randint(-14, 14),
-            18,
-            text=symbol,
-            fill=color,
-            font=("Segoe UI", int(14 * self.scale), "bold"),
-        )
+        raw_x = w * 0.5 + (dx if dx is not None else random.randint(-22, 22)) * self.scale
+        x_pos = max(20.0 * self.scale, min(w - 20.0 * self.scale, raw_x))
+        y_pos = max(36.0 * self.scale, (46.0 + dy) * self.scale)
+        photo = self._load_fx_photo(fx_name) if fx_name else None
+        if photo is not None:
+            item = self.canvas.create_image(x_pos, y_pos, image=photo)  # type: ignore[arg-type]
+            self._fx_refs[item] = photo
+        else:
+            item = self.canvas.create_text(
+                x_pos,
+                y_pos,
+                text=symbol,
+                fill=color,
+                font=("Segoe UI", int(14 * self.scale), "bold"),
+            )
         self._fx_items.append(item)
-        self.root.after(700, lambda i=item: self._remove_fx(i))
+        self._animate_fx(item, 0)
+
+    def _animate_fx(self, item: int, step: int) -> None:
+        if item not in self._fx_items:
+            return
+        if step >= 14:
+            self._remove_fx(item)
+            return
+        try:
+            if step > 0:
+                self.canvas.move(item, 0, -1.1 * self.scale)
+            self.root.after(55, lambda i=item, s=step + 1: self._animate_fx(i, s))
+        except tk.TclError:
+            self._remove_fx(item)
 
     def _remove_fx(self, item: int) -> None:
-        self.canvas.delete(item)
+        try:
+            self.canvas.delete(item)
+        except tk.TclError:
+            pass
+        self._fx_refs.pop(item, None)
         if item in self._fx_items:
             self._fx_items.remove(item)
 
@@ -602,7 +929,7 @@ class DesktopPetApp:
         has_idle_sprites = len(self.current_pet.sprites.get("idle", [])) > 1
         if self.state == "idle" and not has_idle_sprites:
             bob = self.current_pet.behavior.idle_bob * (1 if self.frame_index % 2 else -1) * 0.5
-        elif self.state == "happy":
+        elif self.state == "happy" and len(self.current_pet.sprites.get("happy", [])) <= 1:
             bob = -self.current_pet.behavior.hop_height if self.frame_index % 2 else 0.0
         render_frame(
             self.canvas,
@@ -624,6 +951,11 @@ class DesktopPetApp:
             if self.frame_index == 1:
                 return 1100  # Gentle blink/smile
             if len(idle_frames) >= 6:
+                if self.current_pet.id == "kuro-neko-spirit":
+                    # Smooth 8-frame backflip: crouch (idle_2) -> aerial flip (idle_3..7) -> land/sit (idle_8..9)
+                    return {2: 125, 3: 95, 4: 90, 5: 115, 6: 90, 7: 85, 8: 135, 9: 210}.get(
+                        self.frame_index, 120
+                    )
                 # Smooth 4-frame screen interaction: ready -> leap -> hold press -> land
                 if self.frame_index == 4:
                     return 750
@@ -632,12 +964,27 @@ class DesktopPetApp:
                 return 1400
             return 1100
         if self.state == "sleep":
-            return max(900, behavior.idle_interval_ms)
+            sleep_frames = self.current_pet.sprites.get("sleep") or []
+            if len(sleep_frames) >= 4 and (self.frame_index % len(sleep_frames)) == 2:
+                return 600  # Gentle pause at inhale peak & dream bubble
+            return 450 if len(sleep_frames) > 1 else max(900, behavior.idle_interval_ms)
+        if self.state == "drag":
+            return 180
         if self.state == "fall":
-            return 160
+            return 200
         if self.state == "land":
-            return 150 if self.frame_index == 0 else 170
-        if self.state in ("pet", "feed"):
+            return 110 if self.frame_index == 0 else 130
+        if self.state == "happy":
+            happy_frames = self.current_pet.sprites.get("happy") or []
+            if len(happy_frames) >= 4:
+                return (120, 150, 240, 160)[self.frame_index % len(happy_frames)]
+            return max(80, behavior.frame_interval_ms)
+        if self.state == "pet":
+            return 260
+        if self.state == "feed":
+            feed_frames = self.current_pet.sprites.get("feed") or []
+            if len(feed_frames) >= 4:
+                return 750 if (self.frame_index % len(feed_frames)) == len(feed_frames) - 1 else 450
             return 260
         return max(80, behavior.frame_interval_ms)
 
@@ -652,7 +999,33 @@ class DesktopPetApp:
         if self.frame_index >= 2:
             if self.frame_index + 1 < count:
                 self.frame_index += 1
+                if self.current_pet.id == "kuro-neko-spirit":
+                    if self.frame_index == 3:
+                        w_left, _, w_right, w_bottom = self._get_work_area()
+                        cw, _ = self._canvas_size()
+                        min_cx = w_left + cw / 2.0 + 12.0
+                        max_cx = max(min_cx, w_right - cw / 2.0 - 12.0)
+                        dir_sign = 1.0 if self.facing_left else -1.0
+                        leap = 40.0 * self.scale
+                        self._backflip_start_ts = time.monotonic()
+                        self._backflip_origin_cx = self._pet_cx
+                        self._backflip_target_cx = max(
+                            min_cx, min(max_cx, self._pet_cx + dir_sign * leap)
+                        )
+                        self._backflip_ground_y = float(w_bottom)
+                    elif self.frame_index == 8 and self._backflip_start_ts is not None:
+                        self._backflip_start_ts = None
+                        self._pet_cx, self._pet_bottom_y = self._clamp_anchor(
+                            self._backflip_target_cx, self._backflip_ground_y
+                        )
+                        self._sync_geometry_from_anchor()
             else:
+                if self._backflip_start_ts is not None:
+                    self._backflip_start_ts = None
+                    self._pet_cx, self._pet_bottom_y = self._clamp_anchor(
+                        self._backflip_target_cx, self._backflip_ground_y
+                    )
+                    self._sync_geometry_from_anchor()
                 self.frame_index = 0
             return
 
@@ -661,9 +1034,12 @@ class DesktopPetApp:
             return
 
         now = time.monotonic()
-        if count >= 3 and (now - self._last_rare_idle) >= 16.0 and random.random() < 0.35:
+        cooldown_sec = 16.0 if self._rare_idle_count == 0 else 65.0
+        chance = 0.35 if self._rare_idle_count == 0 else 0.22
+        if count >= 3 and (now - self._last_rare_idle) >= cooldown_sec and random.random() < chance:
             self.frame_index = 2
             self._last_rare_idle = now
+            self._rare_idle_count += 1
         else:
             self.frame_index = 1
 
@@ -679,6 +1055,26 @@ class DesktopPetApp:
     def _tick_animation(self) -> None:
         if self.state == "idle":
             self._advance_idle_frame()
+        elif self.state == "happy":
+            happy_frames = self.current_pet.sprites.get("happy") or []
+            if len(happy_frames) >= 4:
+                if self.frame_index + 1 < len(happy_frames):
+                    self.frame_index += 1
+                else:
+                    self._stop_motion("idle")
+                    self._behavior_until = time.monotonic() + 3.0
+            else:
+                self.frame_index += 1
+        elif self.state == "feed":
+            feed_frames = self.current_pet.sprites.get("feed") or []
+            if len(feed_frames) >= 4:
+                if self.frame_index + 1 < len(feed_frames):
+                    self.frame_index += 1
+                else:
+                    self._stop_motion("idle")
+                    self._behavior_until = time.monotonic() + 3.0
+            else:
+                self.frame_index += 1
         elif self.state == "land":
             land_frames = self.current_pet.sprites.get("land") or []
             if self.frame_index + 1 < len(land_frames):
@@ -692,8 +1088,14 @@ class DesktopPetApp:
         self._schedule_next_animation(self._current_anim_delay())
 
     def _tick_motion(self) -> None:
-        """Smooth ~30 FPS taskbar walking & gravity fall/land; stays still when stopped."""
-        w_left, _, w_right, w_bottom = get_work_area(self.root)
+        """Smooth ~60 FPS dt-normalized walking & gravity fall/land; stays still when stopped."""
+        now = time.monotonic()
+        elapsed = now - self._last_motion_ts
+        self._last_motion_ts = now
+        dt = (self.MOTION_TICK_MS / 1000.0) if elapsed < 0.004 else min(0.045, elapsed)
+        scale30 = dt / 0.033
+
+        w_left, _, w_right, w_bottom = self._get_work_area()
         cw, _ = self._canvas_size()
         min_cx = w_left + cw / 2.0 + 12.0
         max_cx = max(min_cx, w_right - cw / 2.0 - 12.0)
@@ -701,13 +1103,30 @@ class DesktopPetApp:
 
         if not self._dragging:
             moved = False
-            # Float/fall gently back down onto the black taskbar when released above it.
-            if self._pet_bottom_y < ground_by:
+            if (
+                self.state == "idle"
+                and self.current_pet.id == "kuro-neko-spirit"
+                and self._backflip_start_ts is not None
+                and self.frame_index in (3, 4, 5, 6, 7)
+            ):
+                u = min(1.0, max(0.0, (now - self._backflip_start_ts) / 0.465))
+                arc_h = 56.0 * self.scale * 4.0 * u * (1.0 - u)
+                horiz_t = 1.0 - (1.0 - u) ** 1.3
+                cx = (
+                    self._backflip_origin_cx
+                    + (self._backflip_target_cx - self._backflip_origin_cx) * horiz_t
+                )
+                self._pet_cx, self._pet_bottom_y = self._clamp_anchor(
+                    cx, self._backflip_ground_y - arc_h
+                )
+                moved = True
+            # Float/fall smoothly back down onto the black taskbar when released above it.
+            elif self._pet_bottom_y < ground_by:
                 if self.state == "fall":
-                    self.vy = min(13.0, max(2.5, self.vy + 0.65))
-                    step = self.vy
+                    self.vy = min(360.0, max(45.0, self.vy + 310.0 * dt))
+                    step = self.vy * dt
                 else:
-                    step = 7.0
+                    step = 280.0 * dt
                 self._pet_bottom_y = min(ground_by, self._pet_bottom_y + step)
                 moved = True
                 if self._pet_bottom_y >= ground_by and self.state == "fall":
@@ -720,7 +1139,7 @@ class DesktopPetApp:
                     self._reschedule_animation(self._current_anim_delay())
 
             if self.state == "walk" and self.vx != 0.0:
-                next_cx = self._pet_cx + self.vx
+                next_cx = self._pet_cx + self.vx * scale30
                 if next_cx <= min_cx:
                     next_cx = min_cx
                     self.vx = abs(self.vx)
@@ -777,7 +1196,9 @@ class DesktopPetApp:
         if self.state == "sleep":
             if self._sleep_until is not None and now >= self._sleep_until:
                 self.wake_up()
-        elif self.state in ("fall", "land"):
+        elif self._dragging or self.state in ("drag", "fall", "land") or (
+            self.state == "idle" and self.frame_index >= 2
+        ):
             pass
         elif self.auto_sleep_min > 0.0 and (now - self.last_interaction) >= self.auto_sleep_min * 60.0:
             self.start_sleep()
@@ -795,14 +1216,66 @@ class DesktopPetApp:
                     self._start_walk()
                 else:
                     self._behavior_until = now + random.uniform(4.5, 8.5)
-                    if now - self._last_idle_chat >= 18.0:
+                    if now - self._last_idle_chat >= 30.0:
                         self._last_idle_chat = now
                         self.show_bubble(random.choice(self._pet_quotes("idle")))
 
+        if self.master_app is None:
+            self._check_pet_interactions(now)
+
         self._behavior_job = self.root.after(800, self._tick_behavior)
 
-    def quit(self) -> None:
-        """Cancel pending scheduled callbacks and close the desktop pet cleanly."""
+    def _check_pet_interactions(self, now: float) -> None:
+        windows = self.all_pet_windows()
+        if len(windows) < 2:
+            return
+        for i in range(len(windows)):
+            for j in range(i + 1, len(windows)):
+                a = windows[i]
+                b = windows[j]
+                if a._dragging or b._dragging:
+                    continue
+                if a.state not in ("idle", "walk") or b.state not in ("idle", "walk"):
+                    continue
+                if abs(a._pet_bottom_y - b._pet_bottom_y) > 12.0:
+                    continue
+                if abs(a._pet_cx - b._pet_cx) > 115.0:
+                    continue
+                pair_key = tuple(sorted((a.current_pet.id, b.current_pet.id)))
+                if (now - a._last_social_ts) < 16.0 or (now - b._last_social_ts) < 16.0:
+                    continue
+                if (now - self._pair_cooldowns.get(pair_key, 0.0)) < 22.0:
+                    continue
+
+                self._pair_cooldowns[pair_key] = now
+                a._last_social_ts = now
+                b._last_social_ts = now
+                a.facing_left = a._pet_cx > b._pet_cx
+                b.facing_left = b._pet_cx > a._pet_cx
+                a._stop_motion("idle")
+                b._stop_motion("idle")
+                a._behavior_until = now + 4.2
+                b._behavior_until = now + 4.2
+                a._redraw()
+                b._redraw()
+                a._reschedule_animation(a._current_anim_delay())
+                b._reschedule_animation(b._current_anim_delay())
+
+                a._spawn_fx("♥", "#FF5C8A", fx_name="heart")
+                b_fx = "wisp" if b.current_pet.id == "kuro-neko-spirit" else "sparkle"
+                b._spawn_fx("✦", "#FFD166", fx_name=b_fx)
+
+                line_a, line_b = get_pair_greeting(self.lang, a.current_pet.id, b.current_pet.id)
+                a.show_bubble(line_a, duration_ms=4200)
+
+                def _reply(target: DesktopPetApp = b, msg: str = line_b) -> None:
+                    if target.root.winfo_exists():
+                        target.show_bubble(msg, duration_ms=4200)
+
+                self.root.after(850, _reply)
+                return
+
+    def _destroy_window_only(self) -> None:
         self.bubble_menu.close()
         for job in (self._bubble_clear_job, self._anim_job, self._motion_job, self._behavior_job):
             if job is not None:
@@ -814,10 +1287,27 @@ class DesktopPetApp:
         self._anim_job = None
         self._motion_job = None
         self._behavior_job = None
+        self._fx_items.clear()
+        self._fx_refs.clear()
         try:
             self.root.destroy()
         except tk.TclError:
             pass
+
+    def quit(self) -> None:
+        """Cancel pending scheduled callbacks and close this pet (or entire app if primary)."""
+        if self.master_app is not None:
+            if self in self.master_app.companions:
+                self.master_app.companions.remove(self)
+                if self.master_app._load_companions_enabled:
+                    self.master_app._save_settings()
+            self._destroy_window_only()
+            return
+
+        for comp in list(self.companions):
+            comp._destroy_window_only()
+        self.companions.clear()
+        self._destroy_window_only()
 
     def run(self) -> None:
         self.root.mainloop()

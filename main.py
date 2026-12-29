@@ -7,6 +7,7 @@ import sys
 from pathlib import Path
 
 from pet_platform.models import discover_pets
+from pet_platform.shortcut import create_desktop_shortcut
 
 
 def default_pets_dir() -> Path:
@@ -57,10 +58,24 @@ def main(argv: list[str] | None = None) -> int:
         default=None,
         help="UI language ('zh-TW' or 'en'; defaults to saved setting or zh-TW)",
     )
+    parser.add_argument(
+        "--all-pets",
+        action="store_true",
+        help="Launch all available pets together on the taskbar",
+    )
     parser.add_argument("--list", action="store_true", help="List available pets and exit")
     parser.add_argument("--validate", action="store_true", help="Validate all pet definitions and exit")
+    parser.add_argument(
+        "--shortcut",
+        action="store_true",
+        help="Create a Desktop Pet shortcut icon on the Windows Desktop and exit",
+    )
     args = parser.parse_args(argv)
 
+    if args.shortcut:
+        lnk = create_desktop_shortcut(args.pets_dir)
+        print(f"Created desktop shortcut: {lnk}")
+        return 0
     if args.validate:
         return cmd_validate(args.pets_dir)
     if args.list:
@@ -73,6 +88,9 @@ def main(argv: list[str] | None = None) -> int:
         initial_pet_id=args.pet,
         scale=args.scale,
         lang=args.lang,
+        load_companions=False,
+        remember_pet=True,
+        all_pets=args.all_pets,
     )
     app.run()
     return 0

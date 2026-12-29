@@ -1,0 +1,542 @@
+{
+  "schema": "generate2dsprite.palette_lock.v1",
+  "palette": {
+    "path": "palette.json",
+    "sha256": "103b47fb32b78a5f88057674cc4623c41bdf5d9e2bad8283207e86f6605ff843",
+    "bytes": 2523
+  },
+  "colors": [
+    "#34131d",
+    "#37161e",
+    "#592527",
+    "#602728",
+    "#652929",
+    "#682b2b",
+    "#6a3130",
+    "#5e3d42",
+    "#77352f",
+    "#882327",
+    "#79423a",
+    "#724745",
+    "#98262b",
+    "#7a4946",
+    "#9f252b",
+    "#764e4b",
+    "#9e2e2e",
+    "#a6252c",
+    "#b7262d",
+    "#a05033",
+    "#a25333",
+    "#a75432",
+    "#ca2e32",
+    "#9d6051",
+    "#a3614f",
+    "#a26551",
+    "#a66754",
+    "#d73436",
+    "#4882ba",
+    "#cb6732",
+    "#d06a32",
+    "#d36c33",
+    "#d76c54",
+    "#ca7851",
+    "#b7866f",
+    "#a48e89",
+    "#da7637",
+    "#ca8768",
+    "#b59b8f",
+    "#e5883e",
+    "#fa7a81",
+    "#d59877",
+    "#de9761",
+    "#6eb1e7",
+    "#e29a60",
+    "#ed9644",
+    "#e19c65",
+    "#ee9745",
+    "#e39f61",
+    "#f09945",
+    "#dba785",
+    "#daa987",
+    "#f2a557",
+    "#e3ad8b",
+    "#ecaf5b",
+    "#eeab93",
+    "#e4b28e",
+    "#e6b793",
+    "#f4cfac",
+    "#f7d2ac",
+    "#f8d8b8",
+    "#eddcce",
+    "#fce7c6",
+    "#e6f7ff"
+  ],
+  "transparent_index": 255,
+  "sources": [
+    {
+      "path": "../../reduced/mochi-shiba/drag_0.png",
+      "sha256": "14484fb3203303ef031a00bc6ac34938ed6e182503d5e525f253ec83019593db",
+      "fit": {
+        "measured_px": 1083,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 26,
+        "palette_colors_used": 26,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/drag_1.png",
+      "sha256": "38cb5e40b9ed67736cab7c1425f0d133c80cd0867fcfa428e85363f949493954",
+      "fit": {
+        "measured_px": 1075,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/fall_0.png",
+      "sha256": "16c597c66859705b0e64c2253c6bb897f480316f399c0a618b2dddad98e94d1b",
+      "fit": {
+        "measured_px": 1088,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/fall_1.png",
+      "sha256": "83b964bd5386422c2c563eb674038bd96ec986faf1c2344ad99e92aecb8df298",
+      "fit": {
+        "measured_px": 1099,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 29,
+        "palette_colors_used": 29,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/feed_0.png",
+      "sha256": "37755d3cebc4e51dad0289c20967e5a96cfbc4bc2aa132baab1f4a84e86af226",
+      "fit": {
+        "measured_px": 1278,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 27,
+        "palette_colors_used": 27,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/feed_1.png",
+      "sha256": "37b577583d81f3025dd3d8778a62a677f1ecc5927febc5e3b91983957ce68d22",
+      "fit": {
+        "measured_px": 1256,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 30,
+        "palette_colors_used": 30,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/feed_2.png",
+      "sha256": "15f955d1839432c92ae6dc1824d125bb63bfe1e90fbc07067cd02e06d502f7b7",
+      "fit": {
+        "measured_px": 1230,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 24,
+        "palette_colors_used": 24,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/feed_3.png",
+      "sha256": "7e929fe9f397450834be668e38e37220f9040ff705ff38c5c1281d0071e73873",
+      "fit": {
+        "measured_px": 1243,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 27,
+        "palette_colors_used": 27,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/happy_0.png",
+      "sha256": "81191372c9591668cb827af1b46c0cdde58bcba5823b2093a1fb9ac747ec98c0",
+      "fit": {
+        "measured_px": 1136,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 27,
+        "palette_colors_used": 27,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/idle_0.png",
+      "sha256": "4d0cf39e2425338122a8c4639b8256eff9e2d442ad6bcfed6093519e4f4aba7f",
+      "fit": {
+        "measured_px": 1103,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 27,
+        "palette_colors_used": 27,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/idle_1.png",
+      "sha256": "9f38181cf7265aa994ff76ad8f0a67f7cc73c59b62473c40d33becf728bd8300",
+      "fit": {
+        "measured_px": 1098,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 26,
+        "palette_colors_used": 26,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/idle_2.png",
+      "sha256": "3c1b1e35ebeeee725de5d02f08b3fe2b2871fa8914d748a9518584d03fd3ca72",
+      "fit": {
+        "measured_px": 958,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 29,
+        "palette_colors_used": 29,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/idle_3.png",
+      "sha256": "d04c43d946741948290584a578ad987236f05133e74b2bb68f0a5112233a8260",
+      "fit": {
+        "measured_px": 997,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 29,
+        "palette_colors_used": 29,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/idle_4.png",
+      "sha256": "37931036710d58009ccb1db01f495416b649807fde6db784a2649208ac8efc09",
+      "fit": {
+        "measured_px": 999,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 30,
+        "palette_colors_used": 30,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/idle_5.png",
+      "sha256": "9fa22796f637be662d0a3a74521da5aa07bb60c71b69dd01c549bb25e6c2c11d",
+      "fit": {
+        "measured_px": 987,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/land_0.png",
+      "sha256": "eba79a15cb18fa23f505daafb2d00780d4b2d4d2328f0e675dfb185c2c0b4638",
+      "fit": {
+        "measured_px": 842,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 26,
+        "palette_colors_used": 26,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/land_1.png",
+      "sha256": "9610a1a1e7456231c28af0cd4b7af849104348e3e3550fc10f2642c8e46fa4c0",
+      "fit": {
+        "measured_px": 1061,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 27,
+        "palette_colors_used": 27,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/pet_0.png",
+      "sha256": "3cfbe6ccaec14de797af40a411ea789b6f615fda419fcfcb6155c0f128cdd62c",
+      "fit": {
+        "measured_px": 1169,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 31,
+        "palette_colors_used": 31,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/pet_1.png",
+      "sha256": "70d66f851a38049d6cce5f64c39fbe4f6bcb9c2f9e36299354ed5a5001cd8052",
+      "fit": {
+        "measured_px": 1187,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/sleep_0.png",
+      "sha256": "643fe70643bbb4110701f16b163bfa046a68dd2ac2f7dcb66613e6618ef0fb20",
+      "fit": {
+        "measured_px": 877,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/sleep_1.png",
+      "sha256": "21c4ba10584c925ccdc58a7453119934cf67c93691af1ef978d149946df4e077",
+      "fit": {
+        "measured_px": 908,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 30,
+        "palette_colors_used": 30,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/sleep_2.png",
+      "sha256": "43f2f49b6f5c5b30b4fae863c332b2d0a7fb1756233f1611c5f56fe6b4069e93",
+      "fit": {
+        "measured_px": 915,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 30,
+        "palette_colors_used": 30,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/sleep_3.png",
+      "sha256": "39f65659d1973df654574b13dec289da41e03be449922e43cc7e79dfd6a51b91",
+      "fit": {
+        "measured_px": 881,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 29,
+        "palette_colors_used": 29,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/walk_0.png",
+      "sha256": "9d7dfd074facdbfff2c5ddb49e29e9d444e2eb99238189e2c9a65e4827935a9e",
+      "fit": {
+        "measured_px": 1323,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 27,
+        "palette_colors_used": 27,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/walk_1.png",
+      "sha256": "51fd3aec7e5a498c9d198a320a13cf0d13b194be9a2f29e222bc4f96fe75209d",
+      "fit": {
+        "measured_px": 1275,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/walk_2.png",
+      "sha256": "5386239a9d694b1f045a54745f0eea16551421286c9ee114be64f25eddab6578",
+      "fit": {
+        "measured_px": 1240,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 27,
+        "palette_colors_used": 27,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/walk_3.png",
+      "sha256": "104a712e42bd2c41dbc7b89b576858faa5b94d6f0f6c89904610d26f4af5674a",
+      "fit": {
+        "measured_px": 1295,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 28,
+        "palette_colors_used": 28,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/walk_4.png",
+      "sha256": "926393b6c782e19999996e4847ce49631fdd388ad12eacdddace29bdce055134",
+      "fit": {
+        "measured_px": 1324,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 27,
+        "palette_colors_used": 27,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/walk_5.png",
+      "sha256": "ed9a79b28cbed0e736aaabf8bc2d93599163d415919b3312c8132a922dd7e6d6",
+      "fit": {
+        "measured_px": 1278,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 29,
+        "palette_colors_used": 29,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/walk_6.png",
+      "sha256": "5bdc1f66eb1e40aa364e63f0deff5d3a6a90755e801518252f23245dfe63a7b7",
+      "fit": {
+        "measured_px": 1244,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 26,
+        "palette_colors_used": 26,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    },
+    {
+      "path": "../../reduced/mochi-shiba/walk_7.png",
+      "sha256": "65bed509d87dac2c97b39d331f8c8cd2ba4178ccbc1c22064f45e995deb930c4",
+      "fit": {
+        "measured_px": 1291,
+        "alpha_threshold": 1,
+        "off_palette_px": 0,
+        "partial_alpha_px": 0,
+        "colors": 29,
+        "palette_colors_used": 29,
+        "mean_delta_e": 0.0,
+        "p95_delta_e": 0.0,
+        "max_delta_e": 0.0
+      }
+    }
+  ]
+}
