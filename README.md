@@ -1,4 +1,4 @@
-# Python Desktop Pet Platform
+# Desktop Pet Platform
 
 [![Download DesktopPet.exe](https://img.shields.io/badge/Download-DesktopPet.exe%20(Windows)-2ea44f?style=for-the-badge&logo=windows)](https://github.com/jackiu123456/desktop-pet-platform/releases/latest/download/DesktopPet.exe)
 
