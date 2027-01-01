@@ -2,7 +2,7 @@
   "schema": "generate2dsprite.animation_clips.v2",
   "source_manifest": {
     "path": "../../mochi-shiba-clips-manifest.json",
-    "file_sha256": "ba86013d3d68216df2eab43258c088d5753bf0a68227ffcdc24c44f09491fc2b",
+    "file_sha256": "083a7bdd4b0b6ddeb159d70306cca0526f88d7358ca194ac9ff0f19af7c6e8d3",
     "copy": "source-manifest.json"
   },
   "frame_size": [
@@ -24,15 +24,15 @@
       "name": "idle_0",
       "source": {
         "path": "../../final_1x/mochi-shiba/idle_0.png",
-        "file_sha256": "6a6215a68fa284b57cbf7e73be636e87b5cb341a503625549f4a46a73b228f19",
-        "bytes": 2305,
+        "file_sha256": "8a6bebf45cb9f0fd6f7746b5168aba81bc1e251e2cfe9ae438c38caaccb0d519",
+        "bytes": 2393,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "8af2082f5dfc049736957512d2bc0cb0d59714a9325920b64ba046f6963f9a2e",
+      "rgba_pixel_sha256": "647ac7cd3e814621dde398189f6994e0475d4d3e7855128ac51ea9a1439148d6",
       "transparent_pixel_count": 2033,
       "visible_pixel_count": 1103,
       "near_duplicates": [],
@@ -44,19 +44,19 @@
       "name": "idle_1",
       "source": {
         "path": "../../final_1x/mochi-shiba/idle_1.png",
-        "file_sha256": "99b92a9e559b422136cca87371f81067cc0f2563d84bf88080ca439ac71c9482",
-        "bytes": 2305,
+        "file_sha256": "226c3667a8a9d95dc7f2af5cd6679cf202ac54fd52fbdd12208faeca9bffff3e",
+        "bytes": 2337,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "d833241a64ba1dc4ef79637ebce021eba76c796ade23979d02f255d91b75920d",
+      "rgba_pixel_sha256": "dbc2628eb8796d75129165ff6969e594cf450019030f35d80b245e327078b36a",
       "transparent_pixel_count": 2038,
       "visible_pixel_count": 1098,
       "near_duplicates": [
-        18
+        30
       ],
       "holds": [],
       "file": "frames/frame-01.png"
@@ -66,17 +66,17 @@
       "name": "idle_2",
       "source": {
         "path": "../../final_1x/mochi-shiba/idle_2.png",
-        "file_sha256": "d0d8983830273b9c3cde89897ab9f32c12b03f65968e1620c088daff7f339573",
-        "bytes": 2173,
+        "file_sha256": "04c8505675452cdd1fb2a288c4e424f8ce28a9da8433699187f9bb4b29dbd1c5",
+        "bytes": 1799,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "a7f27ac1f5a784891aad092e5c94ee133e5e8bb98b0be29922cd4fe193a8b71b",
-      "transparent_pixel_count": 2178,
-      "visible_pixel_count": 958,
+      "rgba_pixel_sha256": "8e1ca95aabe03e5d89073250aeb00b3e7e2bb2d453b44fb9fc283dfd4de82f0e",
+      "transparent_pixel_count": 2300,
+      "visible_pixel_count": 836,
       "near_duplicates": [],
       "holds": [],
       "file": "frames/frame-02.png"
@@ -86,17 +86,17 @@
       "name": "idle_3",
       "source": {
         "path": "../../final_1x/mochi-shiba/idle_3.png",
-        "file_sha256": "e8ef81a3ab4c5ee247e7b103acf6576e2c95659b8493891f2f025fbd6d7fec19",
-        "bytes": 2307,
+        "file_sha256": "09ce06a8f31bfbd603f53dbf5722f9ad623653a5c83c8eecfeb5789ae9049d51",
+        "bytes": 1797,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "c6d030c3c1d37f7b0a9508c6edfbd036463605ad18e64b26beaec8fa8b67a241",
-      "transparent_pixel_count": 2139,
-      "visible_pixel_count": 997,
+      "rgba_pixel_sha256": "63b0f3d55275d25812d906e9cc0a657f550eb65b3304b3848b321ed2635a3021",
+      "transparent_pixel_count": 2373,
+      "visible_pixel_count": 763,
       "near_duplicates": [],
       "holds": [],
       "file": "frames/frame-03.png"
@@ -106,17 +106,17 @@
       "name": "idle_4",
       "source": {
         "path": "../../final_1x/mochi-shiba/idle_4.png",
-        "file_sha256": "cc598d2992bdd94232993a01206de9144bc23a13173e25cce84dc05f2f6d9d39",
-        "bytes": 2375,
+        "file_sha256": "5afcca9a493e76697b14dadd1c9f386d92b184e5afd986574741a0ae94ebd0e1",
+        "bytes": 1789,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "99363860508326ea54e5262dc02ac95df0fe20bb7c468db79457bed1e89fb36a",
-      "transparent_pixel_count": 2137,
-      "visible_pixel_count": 999,
+      "rgba_pixel_sha256": "f40feb472dfb9ecee823f9bbcddd0e550a46eebf6415f61f105a75fc31faa39b",
+      "transparent_pixel_count": 2383,
+      "visible_pixel_count": 753,
       "near_duplicates": [],
       "holds": [],
       "file": "frames/frame-04.png"
@@ -126,135 +126,135 @@
       "name": "idle_5",
       "source": {
         "path": "../../final_1x/mochi-shiba/idle_5.png",
-        "file_sha256": "6bb9c4530378f60bd4917828e023d4cf36c187bb5522baca368a6cd84863d57b",
-        "bytes": 2213,
+        "file_sha256": "3831332c14c52cb05cc084e515a8de34a4c7ca08475e1bcfaf096eeaa376a40d",
+        "bytes": 2007,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "0597aea362540f90b08aabfb1453bfd713e520290f2b0cc10906515698bd2dfd",
-      "transparent_pixel_count": 2149,
-      "visible_pixel_count": 987,
+      "rgba_pixel_sha256": "71d9f0b7798b387755c562947b2ee53ea20157c38d4e0c5eee3d5e38baf78f9c",
+      "transparent_pixel_count": 2348,
+      "visible_pixel_count": 788,
       "near_duplicates": [],
       "holds": [],
       "file": "frames/frame-05.png"
     },
     {
       "index": 6,
-      "name": "walk_0",
+      "name": "idle_6",
       "source": {
-        "path": "../../final_1x/mochi-shiba/walk_0.png",
-        "file_sha256": "01e8a4cd899dbf8ffd02df045080c6b1aaa98f933559d90caee27a40c1cac557",
-        "bytes": 2725,
+        "path": "../../final_1x/mochi-shiba/idle_6.png",
+        "file_sha256": "f35400ca5794a96e990f3020522057052f33ab616b466cfb2b37df6c4062130f",
+        "bytes": 2102,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "3602153951b7662c0286f5f2d69b6e78e770ec8b15a3b364d4d9f20e19837b48",
-      "transparent_pixel_count": 1813,
-      "visible_pixel_count": 1323,
+      "rgba_pixel_sha256": "138e7267b79f3c6468375560582b8c28d489429b94ad49254277cebb93378ac5",
+      "transparent_pixel_count": 2285,
+      "visible_pixel_count": 851,
       "near_duplicates": [],
       "holds": [],
       "file": "frames/frame-06.png"
     },
     {
       "index": 7,
-      "name": "walk_1",
+      "name": "idle_7",
       "source": {
-        "path": "../../final_1x/mochi-shiba/walk_1.png",
-        "file_sha256": "44b2ec4b34441caf926c7b4dd7657985b194b6ae2699d6aedf47896e4c3b748d",
-        "bytes": 2533,
+        "path": "../../final_1x/mochi-shiba/idle_7.png",
+        "file_sha256": "6f1576d08e151b5cc0e10551d03ecbbbbf3d3b7d955b1ccf8d73b6f25df1b434",
+        "bytes": 2347,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "24f3dd8886e41d961cd22fe7d1a328d4d83679d0e6fd41ead68289b3053a3ec9",
-      "transparent_pixel_count": 1861,
-      "visible_pixel_count": 1275,
+      "rgba_pixel_sha256": "b54b9897a6a584f1d680c662cfbd54c03e49bc82ad3cb0a0a58ab1bc3d7a5c67",
+      "transparent_pixel_count": 2020,
+      "visible_pixel_count": 1116,
       "near_duplicates": [],
       "holds": [],
       "file": "frames/frame-07.png"
     },
     {
       "index": 8,
-      "name": "walk_2",
+      "name": "idle_8",
       "source": {
-        "path": "../../final_1x/mochi-shiba/walk_2.png",
-        "file_sha256": "78ebdcd9e67f81fb9bdcb06b1ad8cb123dce99d4b9a156d575d0dcd1a578e501",
-        "bytes": 2584,
+        "path": "../../final_1x/mochi-shiba/idle_8.png",
+        "file_sha256": "0d25eae21e62ff7b71da169e3f999f35a5430df89486b510f09a64a24c093741",
+        "bytes": 2252,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "3cdb5766b8b88a3f59632317c9efaa54a03b4e875be04b590e1bc395aa52a431",
-      "transparent_pixel_count": 1896,
-      "visible_pixel_count": 1240,
+      "rgba_pixel_sha256": "62c3dc322390de054012c36df688a823954ead5dfc45fc91349065b792d9044a",
+      "transparent_pixel_count": 2017,
+      "visible_pixel_count": 1119,
       "near_duplicates": [],
       "holds": [],
       "file": "frames/frame-08.png"
     },
     {
       "index": 9,
-      "name": "walk_3",
+      "name": "idle_9",
       "source": {
-        "path": "../../final_1x/mochi-shiba/walk_3.png",
-        "file_sha256": "330d28c1cb12d1a53a1cd808e7151b7f79f1cff4fd996de7527ea4e08b6b54a2",
-        "bytes": 2696,
+        "path": "../../final_1x/mochi-shiba/idle_9.png",
+        "file_sha256": "58ed4d5d4d8483fde0b002a2dd9560b21849bb6f93dd25a84ff270b4dec246ea",
+        "bytes": 2311,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "0a5bb267033715f16ad86b94f7be68be0ecbf445ca6f38b09530b7e82e73a6f7",
-      "transparent_pixel_count": 1841,
-      "visible_pixel_count": 1295,
+      "rgba_pixel_sha256": "1b257591e5c6b5cfab630011723ffd85cc77baec3cc49238e09238bc0f9a0ad2",
+      "transparent_pixel_count": 1948,
+      "visible_pixel_count": 1188,
       "near_duplicates": [],
       "holds": [],
       "file": "frames/frame-09.png"
     },
     {
       "index": 10,
-      "name": "walk_4",
+      "name": "walk_0",
       "source": {
-        "path": "../../final_1x/mochi-shiba/walk_4.png",
-        "file_sha256": "6eca6183d060fa56c354612972a26224f263bfa3ee0e0f9e57bfd1e9abd3e570",
-        "bytes": 2591,
+        "path": "../../final_1x/mochi-shiba/walk_0.png",
+        "file_sha256": "1e87e6ee745c7647524d3453ab1f4442ee579dd03e71ca92401d7178c4f099c5",
+        "bytes": 2837,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "fc87c5ee9a89071f8928994df7f23ddf895ee5378d3283cff9771f43951887f2",
-      "transparent_pixel_count": 1812,
-      "visible_pixel_count": 1324,
+      "rgba_pixel_sha256": "5ba1696e81c9a6df8ce36d467bc619a53b9d3a5897a1e9f48b39ed86d68c4fa2",
+      "transparent_pixel_count": 1813,
+      "visible_pixel_count": 1323,
       "near_duplicates": [],
       "holds": [],
       "file": "frames/frame-10.png"
     },
     {
       "index": 11,
-      "name": "walk_5",
+      "name": "walk_1",
       "source": {
-        "path": "../../final_1x/mochi-shiba/walk_5.png",
-        "file_sha256": "839f2af2b20ee1b9dbd7ec495e3de203ae9f486a19cb03de533cfe64ffe4ede2",
-        "bytes": 2643,
+        "path": "../../final_1x/mochi-shiba/walk_1.png",
+        "file_sha256": "ddeef5b75555a2d425c4d059dd8d253b7f78ae368278a4e02f5f39f1dc11295f",
+        "bytes": 2972,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "944a673f1b580586443dfbbe5ab9181261a12eb52f8a5ff5022a7f106ce58836",
+      "rgba_pixel_sha256": "9c4839bd6ecdcc0d731873e52b1c3b984e3e63460678f85cfd05cf5a54465517",
       "transparent_pixel_count": 1858,
       "visible_pixel_count": 1278,
       "near_duplicates": [],
@@ -263,46 +263,286 @@
     },
     {
       "index": 12,
-      "name": "walk_6",
+      "name": "walk_2",
       "source": {
-        "path": "../../final_1x/mochi-shiba/walk_6.png",
-        "file_sha256": "228542b3b889d1cdade93ade0c0312bf7a29dfdbc412ecd61e9fba24f1d3e3f9",
-        "bytes": 2581,
+        "path": "../../final_1x/mochi-shiba/walk_2.png",
+        "file_sha256": "9c3ee6de7cd926db81981fdc8edffedf1434069ef8497a06cf148ce7b046c5fe",
+        "bytes": 2785,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "544027732204a85bf7104159a24e402391fc5cfdd09ab439301e29544954b572",
-      "transparent_pixel_count": 1892,
-      "visible_pixel_count": 1244,
+      "rgba_pixel_sha256": "064c1e1ced0a995a8bd2526b51890260f6b87598c2661f1f0f931c141073395a",
+      "transparent_pixel_count": 1861,
+      "visible_pixel_count": 1275,
       "near_duplicates": [],
       "holds": [],
       "file": "frames/frame-12.png"
     },
     {
       "index": 13,
-      "name": "walk_7",
+      "name": "walk_3",
       "source": {
-        "path": "../../final_1x/mochi-shiba/walk_7.png",
-        "file_sha256": "15e0f15598986bafec9575eb822e86286f6eb217f04ba210adb55b3c8f615341",
-        "bytes": 2737,
+        "path": "../../final_1x/mochi-shiba/walk_3.png",
+        "file_sha256": "ab8f5d1df0fd7025b14f40adbd058b48fabc65bd83966d56f325d94fe37539e2",
+        "bytes": 2778,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "993eb5f6af532fb07532140e39fb9c145ae3e523d0e28e6525b6e7e7def8b689",
-      "transparent_pixel_count": 1845,
-      "visible_pixel_count": 1291,
+      "rgba_pixel_sha256": "4ce387f759c9e1e1e961ad58f3ade789065967cb2f5db9b673b7ea288ceeb47e",
+      "transparent_pixel_count": 1915,
+      "visible_pixel_count": 1221,
       "near_duplicates": [],
       "holds": [],
       "file": "frames/frame-13.png"
     },
     {
       "index": 14,
+      "name": "walk_4",
+      "source": {
+        "path": "../../final_1x/mochi-shiba/walk_4.png",
+        "file_sha256": "7b08ef5dd26c471889e5afcb228717086ed21bd4cb1aeb39bd4f6f36470a1f09",
+        "bytes": 2689,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "bb5b552e39e75859b3fc99497c35b7c305eb78724e5bec160a42d39442c6d87b",
+      "transparent_pixel_count": 1896,
+      "visible_pixel_count": 1240,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-14.png"
+    },
+    {
+      "index": 15,
+      "name": "walk_5",
+      "source": {
+        "path": "../../final_1x/mochi-shiba/walk_5.png",
+        "file_sha256": "67eab6bd289b244fa15a694de3d140824823a5c52c0bc2d3cff32adc1b9e7a24",
+        "bytes": 2751,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "1f1ac866b64fdbfb447e71fdfa915b80accda8c5d0fe905f1f2137894fd32f27",
+      "transparent_pixel_count": 1914,
+      "visible_pixel_count": 1222,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-15.png"
+    },
+    {
+      "index": 16,
+      "name": "walk_6",
+      "source": {
+        "path": "../../final_1x/mochi-shiba/walk_6.png",
+        "file_sha256": "3c3e23b562d4e411fd2bee8ba5daf983eea80ce17d3976432713219b15cdd444",
+        "bytes": 2728,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "cd5741620568e7466550c32eaa97386ca65a9bedddf9b0e848f5d4ad1bc860b2",
+      "transparent_pixel_count": 1841,
+      "visible_pixel_count": 1295,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-16.png"
+    },
+    {
+      "index": 17,
+      "name": "walk_7",
+      "source": {
+        "path": "../../final_1x/mochi-shiba/walk_7.png",
+        "file_sha256": "34a8a7cf020c2cd8e4b4cbcf6a42f02a262690232341ccba3239536165aba72f",
+        "bytes": 2865,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "023eb8f6da3d9b342c810cf5288c4f696f902318b14a8b77a5826ccc9bd5c245",
+      "transparent_pixel_count": 1867,
+      "visible_pixel_count": 1269,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-17.png"
+    },
+    {
+      "index": 18,
+      "name": "walk_8",
+      "source": {
+        "path": "../../final_1x/mochi-shiba/walk_8.png",
+        "file_sha256": "c12b75efae5011c06cd9da521e5d19166ae4cc437f837ff38022edf342b2df2c",
+        "bytes": 2676,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "d2aeb841010266dddff25ba6dd0f0daee53522cbb7cc2a3c528df92562f3a292",
+      "transparent_pixel_count": 1812,
+      "visible_pixel_count": 1324,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-18.png"
+    },
+    {
+      "index": 19,
+      "name": "walk_9",
+      "source": {
+        "path": "../../final_1x/mochi-shiba/walk_9.png",
+        "file_sha256": "dde355595dd2b630b6beaf6586b280a2be532d5e36081d6e50e010e4ea3a086d",
+        "bytes": 2862,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "170c753ff8168933102d6ebb24175ac31289abc5ba0be08ba0290bd49d569d3c",
+      "transparent_pixel_count": 1863,
+      "visible_pixel_count": 1273,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-19.png"
+    },
+    {
+      "index": 20,
+      "name": "walk_10",
+      "source": {
+        "path": "../../final_1x/mochi-shiba/walk_10.png",
+        "file_sha256": "504df4c27b2ee3e5ffb50ec340e6928f603c588e0fb89bab25e7a843e3433b19",
+        "bytes": 2789,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "cf5f0ec69c6f42fa2efb79eef5caa8425ceca96dac0cf296d52f3d6181398ffa",
+      "transparent_pixel_count": 1858,
+      "visible_pixel_count": 1278,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-20.png"
+    },
+    {
+      "index": 21,
+      "name": "walk_11",
+      "source": {
+        "path": "../../final_1x/mochi-shiba/walk_11.png",
+        "file_sha256": "36e0bca07d381c116463756468199baf824b0207f3299024b55795ef097a58bc",
+        "bytes": 2788,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "e02d90a7924fdad2181738910915fd554312ad6cca6ccbca55928e9889e4ea99",
+      "transparent_pixel_count": 1913,
+      "visible_pixel_count": 1223,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-21.png"
+    },
+    {
+      "index": 22,
+      "name": "walk_12",
+      "source": {
+        "path": "../../final_1x/mochi-shiba/walk_12.png",
+        "file_sha256": "07d951b96e142ae22324f13cb7a6fb5e441b1b81f4fad79fafcedd969323af71",
+        "bytes": 2685,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "01dd0ce9c3261fe6b77e5aba64d5c24f99b7a964f02ee8a777e6ab5514f682b0",
+      "transparent_pixel_count": 1892,
+      "visible_pixel_count": 1244,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-22.png"
+    },
+    {
+      "index": 23,
+      "name": "walk_13",
+      "source": {
+        "path": "../../final_1x/mochi-shiba/walk_13.png",
+        "file_sha256": "d49539254014df1b8a4def1e1d15f19bc47289c9f43217cc8f39ee65800bf0b5",
+        "bytes": 2798,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "ebd948a8871cba85f6ccf7f4808ded137748030ff63a3ef589de361d5cc6c832",
+      "transparent_pixel_count": 1926,
+      "visible_pixel_count": 1210,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-23.png"
+    },
+    {
+      "index": 24,
+      "name": "walk_14",
+      "source": {
+        "path": "../../final_1x/mochi-shiba/walk_14.png",
+        "file_sha256": "3bbbb9a684e9e2a03c1998e3a900baaa45c417fef6fc5e68f5fef1483b7f7a17",
+        "bytes": 2825,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "aa6933b15c113f3473aaf0d28c503af3f3f50ef01a3bf9de4171efd07ab438ed",
+      "transparent_pixel_count": 1845,
+      "visible_pixel_count": 1291,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-24.png"
+    },
+    {
+      "index": 25,
+      "name": "walk_15",
+      "source": {
+        "path": "../../final_1x/mochi-shiba/walk_15.png",
+        "file_sha256": "bd2167a7563251fa4b9d21c41792297c3b3c76337f1fe672b6e6a0ccb4f6597c",
+        "bytes": 2919,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "38c41cf3748cf3a59eeb53a2711cd32ee440d5f9c0ec28c1892e96bfd2f66c2b",
+      "transparent_pixel_count": 1863,
+      "visible_pixel_count": 1273,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-25.png"
+    },
+    {
+      "index": 26,
       "name": "sleep_0",
       "source": {
         "path": "../../final_1x/mochi-shiba/sleep_0.png",
@@ -319,10 +559,10 @@
       "visible_pixel_count": 877,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-14.png"
+      "file": "frames/frame-26.png"
     },
     {
-      "index": 15,
+      "index": 27,
       "name": "sleep_1",
       "source": {
         "path": "../../final_1x/mochi-shiba/sleep_1.png",
@@ -339,10 +579,10 @@
       "visible_pixel_count": 908,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-15.png"
+      "file": "frames/frame-27.png"
     },
     {
-      "index": 16,
+      "index": 28,
       "name": "sleep_2",
       "source": {
         "path": "../../final_1x/mochi-shiba/sleep_2.png",
@@ -359,10 +599,10 @@
       "visible_pixel_count": 915,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-16.png"
+      "file": "frames/frame-28.png"
     },
     {
-      "index": 17,
+      "index": 29,
       "name": "sleep_3",
       "source": {
         "path": "../../final_1x/mochi-shiba/sleep_3.png",
@@ -379,10 +619,10 @@
       "visible_pixel_count": 881,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-17.png"
+      "file": "frames/frame-29.png"
     },
     {
-      "index": 18,
+      "index": 30,
       "name": "happy_0",
       "source": {
         "path": "../../final_1x/mochi-shiba/happy_0.png",
@@ -401,10 +641,10 @@
         1
       ],
       "holds": [],
-      "file": "frames/frame-18.png"
+      "file": "frames/frame-30.png"
     },
     {
-      "index": 19,
+      "index": 31,
       "name": "happy_1",
       "source": {
         "path": "../../final_1x/mochi-shiba/happy_1.png",
@@ -421,90 +661,50 @@
       "visible_pixel_count": 1136,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-19.png"
+      "file": "frames/frame-31.png"
     },
     {
-      "index": 20,
+      "index": 32,
       "name": "happy_2",
       "source": {
         "path": "../../final_1x/mochi-shiba/happy_2.png",
-        "file_sha256": "d2e915dd0ef10310f4ccb94ac1ee2070b77615f0b638f8ec06e949bca2f5fb7c",
-        "bytes": 2378,
+        "file_sha256": "8f52ffbe132e1bcc5676d8940da8a9f8a16232065a803d440f07d611efb59638",
+        "bytes": 2352,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "b9174332fad8e66699e89391ef6c9021083c7bb41ffb00f9a5cafdc305e6ac8d",
+      "rgba_pixel_sha256": "9d1e2c2f5c9df1dc07352a8ca16f9f6f4b7e225014235ac0d4312baabcdf1122",
       "transparent_pixel_count": 2000,
       "visible_pixel_count": 1136,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-20.png"
+      "file": "frames/frame-32.png"
     },
     {
-      "index": 21,
+      "index": 33,
       "name": "happy_3",
       "source": {
         "path": "../../final_1x/mochi-shiba/happy_3.png",
-        "file_sha256": "6a23cd1c20b7b817ee14e794db745d1b52b2233d50bd152e1ae4ed6ff6ba8d91",
-        "bytes": 2387,
+        "file_sha256": "54ce385c68b9c9fedfdb8f9d7c811d1ed9ab136289708e289d73bb0bfa9b3b7c",
+        "bytes": 2381,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "6b542c5fac9e65de6514a4b663a91437c1f7f9187185a6c6f2a5b9126701be8b",
-      "transparent_pixel_count": 2000,
-      "visible_pixel_count": 1136,
+      "rgba_pixel_sha256": "325f33f4554c8435e6eebc4e14d09fac84689cc02591a8a3ae2dbde517139eff",
+      "transparent_pixel_count": 2005,
+      "visible_pixel_count": 1131,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-21.png"
+      "file": "frames/frame-33.png"
     },
     {
-      "index": 22,
-      "name": "pet_0",
-      "source": {
-        "path": "../../final_1x/mochi-shiba/pet_0.png",
-        "file_sha256": "3cfbe6ccaec14de797af40a411ea789b6f615fda419fcfcb6155c0f128cdd62c",
-        "bytes": 2242,
-        "size": [
-          56,
-          56
-        ],
-        "mode": "RGBA"
-      },
-      "rgba_pixel_sha256": "b547aa53668067157f91e69c33e8bae0e55bdda1a38467c7e752f4c11d96d72c",
-      "transparent_pixel_count": 1967,
-      "visible_pixel_count": 1169,
-      "near_duplicates": [],
-      "holds": [],
-      "file": "frames/frame-22.png"
-    },
-    {
-      "index": 23,
-      "name": "pet_1",
-      "source": {
-        "path": "../../final_1x/mochi-shiba/pet_1.png",
-        "file_sha256": "9555e57ab48a1996f148c1e5aae371d538b3c759df094702ada9a86ba20b0ce9",
-        "bytes": 2504,
-        "size": [
-          56,
-          56
-        ],
-        "mode": "RGBA"
-      },
-      "rgba_pixel_sha256": "532fe4c9edce64747d73f72d2964deabab6e53c14148ad5e16b55fe604c174cc",
-      "transparent_pixel_count": 1949,
-      "visible_pixel_count": 1187,
-      "near_duplicates": [],
-      "holds": [],
-      "file": "frames/frame-23.png"
-    },
-    {
-      "index": 24,
+      "index": 34,
       "name": "feed_0",
       "source": {
         "path": "../../final_1x/mochi-shiba/feed_0.png",
@@ -521,10 +721,10 @@
       "visible_pixel_count": 1278,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-24.png"
+      "file": "frames/frame-34.png"
     },
     {
-      "index": 25,
+      "index": 35,
       "name": "feed_1",
       "source": {
         "path": "../../final_1x/mochi-shiba/feed_1.png",
@@ -541,10 +741,10 @@
       "visible_pixel_count": 1256,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-25.png"
+      "file": "frames/frame-35.png"
     },
     {
-      "index": 26,
+      "index": 36,
       "name": "feed_2",
       "source": {
         "path": "../../final_1x/mochi-shiba/feed_2.png",
@@ -561,10 +761,10 @@
       "visible_pixel_count": 1230,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-26.png"
+      "file": "frames/frame-36.png"
     },
     {
-      "index": 27,
+      "index": 37,
       "name": "feed_3",
       "source": {
         "path": "../../final_1x/mochi-shiba/feed_3.png",
@@ -581,10 +781,50 @@
       "visible_pixel_count": 1243,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-27.png"
+      "file": "frames/frame-37.png"
     },
     {
-      "index": 28,
+      "index": 38,
+      "name": "pet_0",
+      "source": {
+        "path": "../../final_1x/mochi-shiba/pet_0.png",
+        "file_sha256": "3cfbe6ccaec14de797af40a411ea789b6f615fda419fcfcb6155c0f128cdd62c",
+        "bytes": 2242,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "b547aa53668067157f91e69c33e8bae0e55bdda1a38467c7e752f4c11d96d72c",
+      "transparent_pixel_count": 1967,
+      "visible_pixel_count": 1169,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-38.png"
+    },
+    {
+      "index": 39,
+      "name": "pet_1",
+      "source": {
+        "path": "../../final_1x/mochi-shiba/pet_1.png",
+        "file_sha256": "9555e57ab48a1996f148c1e5aae371d538b3c759df094702ada9a86ba20b0ce9",
+        "bytes": 2504,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "532fe4c9edce64747d73f72d2964deabab6e53c14148ad5e16b55fe604c174cc",
+      "transparent_pixel_count": 1949,
+      "visible_pixel_count": 1187,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-39.png"
+    },
+    {
+      "index": 40,
       "name": "drag_0",
       "source": {
         "path": "../../final_1x/mochi-shiba/drag_0.png",
@@ -601,30 +841,30 @@
       "visible_pixel_count": 1083,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-28.png"
+      "file": "frames/frame-40.png"
     },
     {
-      "index": 29,
+      "index": 41,
       "name": "drag_1",
       "source": {
         "path": "../../final_1x/mochi-shiba/drag_1.png",
-        "file_sha256": "5d8027ea0f2d85f64cd10014c943784a19e5efe9fb19fefb4fbddd54fdb866e0",
-        "bytes": 2345,
+        "file_sha256": "d18c507c4a996b95687f2f941b4fc68c597860412c21f6288a5d47ee22d28632",
+        "bytes": 2354,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "b3175051325fe228f7f7d9bf186a1378dc4e7b229d4cfecb3725182d9704794a",
+      "rgba_pixel_sha256": "8a888a76f3887a183274dddc170927960f7aade8c403206e4a11d259eb158354",
       "transparent_pixel_count": 2061,
       "visible_pixel_count": 1075,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-29.png"
+      "file": "frames/frame-41.png"
     },
     {
-      "index": 30,
+      "index": 42,
       "name": "fall_0",
       "source": {
         "path": "../../final_1x/mochi-shiba/fall_0.png",
@@ -641,10 +881,10 @@
       "visible_pixel_count": 1088,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-30.png"
+      "file": "frames/frame-42.png"
     },
     {
-      "index": 31,
+      "index": 43,
       "name": "fall_1",
       "source": {
         "path": "../../final_1x/mochi-shiba/fall_1.png",
@@ -661,47 +901,47 @@
       "visible_pixel_count": 1099,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-31.png"
+      "file": "frames/frame-43.png"
     },
     {
-      "index": 32,
+      "index": 44,
       "name": "land_0",
       "source": {
         "path": "../../final_1x/mochi-shiba/land_0.png",
-        "file_sha256": "eba79a15cb18fa23f505daafb2d00780d4b2d4d2328f0e675dfb185c2c0b4638",
-        "bytes": 1718,
+        "file_sha256": "43acfa35599833b8437f9c522df933538ffc2424a52f154a4f0faaed25fd1d41",
+        "bytes": 1719,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "98ab9e54efacddc2027adfae60a8b82a7c34433a261c0213725615cc210438fc",
+      "rgba_pixel_sha256": "12b838d609da870675ff2da0522041887a428f23e883e14ef5d064d3ad4092eb",
       "transparent_pixel_count": 2294,
       "visible_pixel_count": 842,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-32.png"
+      "file": "frames/frame-44.png"
     },
     {
-      "index": 33,
+      "index": 45,
       "name": "land_1",
       "source": {
         "path": "../../final_1x/mochi-shiba/land_1.png",
-        "file_sha256": "9723481da3629f48f1b6f4aa504bf79d3b51643e4358ee390fe6f58e9435401e",
-        "bytes": 2238,
+        "file_sha256": "5062c5e86241ab47e8c0c718dd8bfb15567e706ea7a71adb69d58d04a8450433",
+        "bytes": 2336,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "93b8a3b25a8f9a7bce9835f894f52f0c34a70047d2d6a749f31b93711f16655e",
-      "transparent_pixel_count": 2075,
-      "visible_pixel_count": 1061,
+      "rgba_pixel_sha256": "1bcc043cceb0740f3de64c6665c723600d7f3a23fba05353fa4249832a719fa8",
+      "transparent_pixel_count": 1962,
+      "visible_pixel_count": 1174,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-33.png"
+      "file": "frames/frame-45.png"
     }
   ],
   "clips": {
@@ -712,61 +952,77 @@
         2,
         3,
         4,
-        5
+        5,
+        6,
+        7,
+        8,
+        9
       ],
       "duration_ms": [
         4000,
         1100,
+        133,
+        117,
         150,
-        150,
-        750,
-        150
+        217,
+        133,
+        133,
+        167,
+        217
       ],
       "loop": true,
-      "total_duration_ms": 6300,
+      "total_duration_ms": 6367,
       "nominal_fps": null,
-      "average_fps": 0.9523809523809523,
+      "average_fps": 1.570598397989634,
       "loop_policy": "cycle",
       "timing_source": "ticks",
       "ticks": [
         240,
         66,
+        8,
+        7,
         9,
-        9,
-        45,
-        9
+        13,
+        8,
+        8,
+        10,
+        13
       ],
       "tick_hz": 60,
       "events_ms": [],
       "tick_grid": {
         "hz": 60,
-        "max_drift_ms": 0.0,
+        "max_drift_ms": 0.333,
         "frame_ticks": [
           240,
           66,
+          8,
+          7,
           9,
-          9,
-          45,
-          9
+          13,
+          8,
+          8,
+          10,
+          13
         ],
         "zero_tick_positions": [],
         "even": false,
-        "cycle_ticks": 378.0,
-        "cycle_aligned": true,
+        "cycle_ticks": 382.02,
+        "cycle_aligned": false,
         "method": "cumulative integer-ms frame boundaries rounded half-up to the nearest tick"
       },
       "holds": [],
       "seam": {
-        "frames": 6,
-        "seam": 27.235332,
-        "adjacent_median": 21.078683,
-        "adjacent_p95": 39.322608,
-        "adjacent_max": 39.875319,
-        "seam_over_median": 1.292079,
-        "seam_over_p95": 0.692613,
+        "frames": 10,
+        "seam": 16.990035,
+        "adjacent_median": 28.048868,
+        "adjacent_p95": 44.678476,
+        "adjacent_max": 47.881378,
+        "seam_over_median": 0.60573,
+        "seam_over_p95": 0.380273,
         "method": "premultiplied RGBA mean absolute difference (0-255); seam = last -> first",
-        "adjacent_mean": 26.509726,
-        "wrap_ratio": 1.027371
+        "adjacent_mean": 28.695126,
+        "wrap_ratio": 0.592088
       },
       "preview": {
         "file": "clips/clip-00.webp",
@@ -790,100 +1046,168 @@
           {
             "index": 2,
             "start_ms": 5100,
-            "duration_ms": 150,
+            "duration_ms": 133,
             "clip_positions": [
               2
             ]
           },
           {
             "index": 3,
-            "start_ms": 5250,
-            "duration_ms": 150,
+            "start_ms": 5233,
+            "duration_ms": 117,
             "clip_positions": [
               3
             ]
           },
           {
             "index": 4,
-            "start_ms": 5400,
-            "duration_ms": 750,
+            "start_ms": 5350,
+            "duration_ms": 150,
             "clip_positions": [
               4
             ]
           },
           {
             "index": 5,
-            "start_ms": 6150,
-            "duration_ms": 150,
+            "start_ms": 5500,
+            "duration_ms": 217,
             "clip_positions": [
               5
             ]
+          },
+          {
+            "index": 6,
+            "start_ms": 5717,
+            "duration_ms": 133,
+            "clip_positions": [
+              6
+            ]
+          },
+          {
+            "index": 7,
+            "start_ms": 5850,
+            "duration_ms": 133,
+            "clip_positions": [
+              7
+            ]
+          },
+          {
+            "index": 8,
+            "start_ms": 5983,
+            "duration_ms": 167,
+            "clip_positions": [
+              8
+            ]
+          },
+          {
+            "index": 9,
+            "start_ms": 6150,
+            "duration_ms": 217,
+            "clip_positions": [
+              9
+            ]
           }
         ],
-        "decoded_frame_count": 6,
-        "total_duration_ms": 6300,
+        "decoded_frame_count": 10,
+        "total_duration_ms": 6367,
         "native_loop_count": 0,
         "timeline_verified": true,
         "alpha_and_visible_rgb_exact": true,
         "hidden_rgb_guaranteed": false,
         "lossless": true,
-        "file_sha256": "a56cf26638a7a72e89c5321e790034dd115412c66fb07f9dc49adfe9281e0e0b",
+        "file_sha256": "25f5fa5fe63d9fd72ed9d262502a67b41ece47ca84c61f7344aa5f04198ae5d4",
         "scale": 2
       },
       "transitions": [
         {
           "from_position": 0,
           "to_position": 1,
-          "premultiplied_rgb_mae": 15.042836,
+          "premultiplied_rgb_mae": 15.04528,
           "alpha_mae": 11.953125,
           "changed_visible_pixels": 774
         },
         {
           "from_position": 1,
           "to_position": 2,
-          "premultiplied_rgb_mae": 20.553253,
-          "alpha_mae": 19.190051,
-          "changed_visible_pixels": 850
+          "premultiplied_rgb_mae": 44.218113,
+          "alpha_mae": 58.871173,
+          "changed_visible_pixels": 1261
         },
         {
           "from_position": 2,
           "to_position": 3,
-          "premultiplied_rgb_mae": 38.99139,
-          "alpha_mae": 42.527105,
-          "changed_visible_pixels": 1163
+          "premultiplied_rgb_mae": 22.517326,
+          "alpha_mae": 24.963329,
+          "changed_visible_pixels": 807
         },
         {
           "from_position": 3,
           "to_position": 4,
-          "premultiplied_rgb_mae": 21.274553,
-          "alpha_mae": 20.491071,
-          "changed_visible_pixels": 920
+          "premultiplied_rgb_mae": 18.593538,
+          "alpha_mae": 17.563776,
+          "changed_visible_pixels": 762
         },
         {
           "from_position": 4,
           "to_position": 5,
-          "premultiplied_rgb_mae": 36.363731,
-          "alpha_mae": 39.355867,
-          "changed_visible_pixels": 1145
+          "premultiplied_rgb_mae": 12.105336,
+          "alpha_mae": 11.790497,
+          "changed_visible_pixels": 578
+        },
+        {
+          "from_position": 5,
+          "to_position": 6,
+          "premultiplied_rgb_mae": 27.234268,
+          "alpha_mae": 30.492666,
+          "changed_visible_pixels": 931
+        },
+        {
+          "from_position": 6,
+          "to_position": 7,
+          "premultiplied_rgb_mae": 37.905613,
+          "alpha_mae": 45.779656,
+          "changed_visible_pixels": 1176
+        },
+        {
+          "from_position": 7,
+          "to_position": 8,
+          "premultiplied_rgb_mae": 34.172726,
+          "alpha_mae": 37.648278,
+          "changed_visible_pixels": 1192
+        },
+        {
+          "from_position": 8,
+          "to_position": 9,
+          "premultiplied_rgb_mae": 38.46928,
+          "alpha_mae": 43.177615,
+          "changed_visible_pixels": 1317
         }
       ],
       "last_to_first": {
         "applies_to_playback": true,
-        "premultiplied_rgb_mae": 27.044004,
-        "alpha_mae": 27.809311,
-        "changed_visible_pixels": 980
+        "premultiplied_rgb_mae": 18.018496,
+        "alpha_mae": 13.904656,
+        "changed_visible_pixels": 884
       }
     },
     "walk": {
       "frames": [
-        6,
-        7,
-        8,
-        9,
         10,
         11,
         12,
-        13
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
       ],
       "duration_ms": [
         117,
@@ -893,15 +1217,31 @@
         116,
         117,
         117,
-        116
+        116,
+        117,
+        117,
+        116,
+        117,
+        117,
+        116,
+        117,
+        117
       ],
       "loop": true,
-      "total_duration_ms": 933,
+      "total_duration_ms": 1867,
       "nominal_fps": 8.571428571428571,
-      "average_fps": 8.57449088960343,
+      "average_fps": 8.56989823245849,
       "loop_policy": "cycle",
       "timing_source": "ticks",
       "ticks": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
         7,
         7,
         7,
@@ -925,26 +1265,34 @@
           7,
           7,
           7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
           7
         ],
         "zero_tick_positions": [],
         "even": true,
-        "cycle_ticks": 55.98,
+        "cycle_ticks": 112.02,
         "cycle_aligned": false,
         "method": "cumulative integer-ms frame boundaries rounded half-up to the nearest tick"
       },
       "holds": [],
       "seam": {
-        "frames": 8,
-        "seam": 14.476164,
-        "adjacent_median": 15.792889,
-        "adjacent_p95": 18.916574,
-        "adjacent_max": 19.117586,
-        "seam_over_median": 0.916625,
-        "seam_over_p95": 0.765264,
+        "frames": 16,
+        "seam": 8.44324,
+        "adjacent_median": 11.953364,
+        "adjacent_p95": 18.49607,
+        "adjacent_max": 18.632175,
+        "seam_over_median": 0.706348,
+        "seam_over_p95": 0.456488,
         "method": "premultiplied RGBA mean absolute difference (0-255); seam = last -> first",
-        "adjacent_mean": 16.430769,
-        "wrap_ratio": 0.88104
+        "adjacent_mean": 12.272491,
+        "wrap_ratio": 0.687981
       },
       "preview": {
         "file": "clips/clip-01.webp",
@@ -1012,82 +1360,202 @@
             "clip_positions": [
               7
             ]
+          },
+          {
+            "index": 8,
+            "start_ms": 933,
+            "duration_ms": 117,
+            "clip_positions": [
+              8
+            ]
+          },
+          {
+            "index": 9,
+            "start_ms": 1050,
+            "duration_ms": 117,
+            "clip_positions": [
+              9
+            ]
+          },
+          {
+            "index": 10,
+            "start_ms": 1167,
+            "duration_ms": 116,
+            "clip_positions": [
+              10
+            ]
+          },
+          {
+            "index": 11,
+            "start_ms": 1283,
+            "duration_ms": 117,
+            "clip_positions": [
+              11
+            ]
+          },
+          {
+            "index": 12,
+            "start_ms": 1400,
+            "duration_ms": 117,
+            "clip_positions": [
+              12
+            ]
+          },
+          {
+            "index": 13,
+            "start_ms": 1517,
+            "duration_ms": 116,
+            "clip_positions": [
+              13
+            ]
+          },
+          {
+            "index": 14,
+            "start_ms": 1633,
+            "duration_ms": 117,
+            "clip_positions": [
+              14
+            ]
+          },
+          {
+            "index": 15,
+            "start_ms": 1750,
+            "duration_ms": 117,
+            "clip_positions": [
+              15
+            ]
           }
         ],
-        "decoded_frame_count": 8,
-        "total_duration_ms": 933,
+        "decoded_frame_count": 16,
+        "total_duration_ms": 1867,
         "native_loop_count": 0,
         "timeline_verified": true,
         "alpha_and_visible_rgb_exact": true,
         "hidden_rgb_guaranteed": false,
         "lossless": true,
-        "file_sha256": "0ee368e711295af1ce348bce39da0c1042262f14ad3d0990dbbcf7a684bcb566",
+        "file_sha256": "a5f5cb633eaee8030ed5f5f35a796ac705a7b2db77f7621d0d09b9e2511adff8",
         "scale": 2
       },
       "transitions": [
         {
           "from_position": 0,
           "to_position": 1,
-          "premultiplied_rgb_mae": 19.230017,
-          "alpha_mae": 16.100128,
-          "changed_visible_pixels": 907
+          "premultiplied_rgb_mae": 6.742028,
+          "alpha_mae": 6.423788,
+          "changed_visible_pixels": 590
         },
         {
           "from_position": 1,
           "to_position": 2,
-          "premultiplied_rgb_mae": 15.14594,
-          "alpha_mae": 17.645089,
-          "changed_visible_pixels": 763
+          "premultiplied_rgb_mae": 6.017432,
+          "alpha_mae": 4.634885,
+          "changed_visible_pixels": 567
         },
         {
           "from_position": 2,
           "to_position": 3,
-          "premultiplied_rgb_mae": 15.717581,
-          "alpha_mae": 16.018814,
-          "changed_visible_pixels": 780
+          "premultiplied_rgb_mae": 17.599489,
+          "alpha_mae": 18.051658,
+          "changed_visible_pixels": 945
         },
         {
           "from_position": 3,
           "to_position": 4,
-          "premultiplied_rgb_mae": 13.880527,
-          "alpha_mae": 14.880421,
-          "changed_visible_pixels": 730
+          "premultiplied_rgb_mae": 9.992666,
+          "alpha_mae": 10.326849,
+          "changed_visible_pixels": 684
         },
         {
           "from_position": 4,
           "to_position": 5,
-          "premultiplied_rgb_mae": 19.418686,
-          "alpha_mae": 18.214286,
-          "changed_visible_pixels": 919
+          "premultiplied_rgb_mae": 12.475447,
+          "alpha_mae": 9.107143,
+          "changed_visible_pixels": 810
         },
         {
           "from_position": 5,
           "to_position": 6,
-          "premultiplied_rgb_mae": 13.264987,
-          "alpha_mae": 16.58801,
-          "changed_visible_pixels": 683
+          "premultiplied_rgb_mae": 14.62872,
+          "alpha_mae": 14.555166,
+          "changed_visible_pixels": 862
         },
         {
           "from_position": 6,
           "to_position": 7,
-          "premultiplied_rgb_mae": 17.611288,
-          "alpha_mae": 17.807717,
-          "changed_visible_pixels": 853
+          "premultiplied_rgb_mae": 12.468431,
+          "alpha_mae": 10.408163,
+          "changed_visible_pixels": 812
+        },
+        {
+          "from_position": 7,
+          "to_position": 8,
+          "premultiplied_rgb_mae": 17.045813,
+          "alpha_mae": 15.856186,
+          "changed_visible_pixels": 943
+        },
+        {
+          "from_position": 8,
+          "to_position": 9,
+          "premultiplied_rgb_mae": 19.015413,
+          "alpha_mae": 17.482462,
+          "changed_visible_pixels": 980
+        },
+        {
+          "from_position": 9,
+          "to_position": 10,
+          "premultiplied_rgb_mae": 6.807292,
+          "alpha_mae": 7.074298,
+          "changed_visible_pixels": 576
+        },
+        {
+          "from_position": 10,
+          "to_position": 11,
+          "premultiplied_rgb_mae": 14.865434,
+          "alpha_mae": 15.368304,
+          "changed_visible_pixels": 871
+        },
+        {
+          "from_position": 11,
+          "to_position": 12,
+          "premultiplied_rgb_mae": 14.89392,
+          "alpha_mae": 13.416773,
+          "changed_visible_pixels": 861
+        },
+        {
+          "from_position": 12,
+          "to_position": 13,
+          "premultiplied_rgb_mae": 9.286883,
+          "alpha_mae": 8.61926,
+          "changed_visible_pixels": 665
+        },
+        {
+          "from_position": 13,
+          "to_position": 14,
+          "premultiplied_rgb_mae": 18.485119,
+          "alpha_mae": 18.295599,
+          "changed_visible_pixels": 959
+        },
+        {
+          "from_position": 14,
+          "to_position": 15,
+          "premultiplied_rgb_mae": 6.688244,
+          "alpha_mae": 5.691964,
+          "changed_visible_pixels": 579
         }
       ],
       "last_to_first": {
         "applies_to_playback": true,
-        "premultiplied_rgb_mae": 14.368516,
-        "alpha_mae": 14.799107,
-        "changed_visible_pixels": 753
+        "premultiplied_rgb_mae": 9.251913,
+        "alpha_mae": 6.017219,
+        "changed_visible_pixels": 728
       }
     },
     "sleep": {
       "frames": [
-        14,
-        15,
-        16,
-        17
+        26,
+        27,
+        28,
+        29
       ],
       "duration_ms": [
         450,
@@ -1215,10 +1683,10 @@
     },
     "happy": {
       "frames": [
-        18,
-        19,
-        20,
-        21
+        30,
+        31,
+        32,
+        33
       ],
       "duration_ms": [
         117,
@@ -1299,7 +1767,7 @@
         "alpha_and_visible_rgb_exact": true,
         "hidden_rgb_guaranteed": false,
         "lossless": true,
-        "file_sha256": "a5755ec5e689ceb08149e3d3606d17ed35d491a194a3ab476588417f00798996",
+        "file_sha256": "530e20704496a9ccaccb918a54f60d6cda6246e86cf1ae8ec38f13e4036efae1",
         "scale": 2
       },
       "transitions": [
@@ -1313,29 +1781,29 @@
         {
           "from_position": 1,
           "to_position": 2,
-          "premultiplied_rgb_mae": 13.718112,
-          "alpha_mae": 11.383929,
-          "changed_visible_pixels": 725
+          "premultiplied_rgb_mae": 15.676021,
+          "alpha_mae": 13.823342,
+          "changed_visible_pixels": 766
         },
         {
           "from_position": 2,
           "to_position": 3,
-          "premultiplied_rgb_mae": 22.936968,
-          "alpha_mae": 20.653699,
-          "changed_visible_pixels": 937
+          "premultiplied_rgb_mae": 25.554209,
+          "alpha_mae": 24.150191,
+          "changed_visible_pixels": 976
         }
       ],
       "last_to_first": {
         "applies_to_playback": false,
-        "premultiplied_rgb_mae": 40.602467,
-        "alpha_mae": 49.438776,
-        "changed_visible_pixels": 1304
+        "premultiplied_rgb_mae": 40.382122,
+        "alpha_mae": 48.869579,
+        "changed_visible_pixels": 1298
       }
     },
     "pet": {
       "frames": [
-        22,
-        23
+        38,
+        39
       ],
       "duration_ms": [
         267,
@@ -1428,10 +1896,10 @@
     },
     "feed": {
       "frames": [
-        24,
-        25,
-        26,
-        27
+        34,
+        35,
+        36,
+        37
       ],
       "duration_ms": [
         450,
@@ -1547,8 +2015,8 @@
     },
     "drag": {
       "frames": [
-        28,
-        29
+        40,
+        41
       ],
       "duration_ms": [
         183,
@@ -1583,14 +2051,14 @@
       "holds": [],
       "seam": {
         "frames": 2,
-        "seam": 25.86376,
-        "adjacent_median": 25.86376,
-        "adjacent_p95": 25.86376,
-        "adjacent_max": 25.86376,
+        "seam": 25.950813,
+        "adjacent_median": 25.950813,
+        "adjacent_p95": 25.950813,
+        "adjacent_max": 25.950813,
         "seam_over_median": 1.0,
         "seam_over_p95": 1.0,
         "method": "premultiplied RGBA mean absolute difference (0-255); seam = last -> first",
-        "adjacent_mean": 25.86376,
+        "adjacent_mean": 25.950813,
         "wrap_ratio": 1.0
       },
       "preview": {
@@ -1620,29 +2088,29 @@
         "alpha_and_visible_rgb_exact": true,
         "hidden_rgb_guaranteed": false,
         "lossless": true,
-        "file_sha256": "9688b6137862a904cab9fc98f93767cd7bfb2217184cc18dc015234308064714",
+        "file_sha256": "cc57401f880cf09ead20e1c926c490ef37624f5fdc4ea1a3d2884c2ab0ea59a2",
         "scale": 2
       },
       "transitions": [
         {
           "from_position": 0,
           "to_position": 1,
-          "premultiplied_rgb_mae": 25.432079,
+          "premultiplied_rgb_mae": 25.548151,
           "alpha_mae": 27.158801,
-          "changed_visible_pixels": 966
+          "changed_visible_pixels": 971
         }
       ],
       "last_to_first": {
         "applies_to_playback": true,
-        "premultiplied_rgb_mae": 25.432079,
+        "premultiplied_rgb_mae": 25.548151,
         "alpha_mae": 27.158801,
-        "changed_visible_pixels": 966
+        "changed_visible_pixels": 971
       }
     },
     "fall": {
       "frames": [
-        30,
-        31
+        42,
+        43
       ],
       "duration_ms": [
         200,
@@ -1735,8 +2203,8 @@
     },
     "land": {
       "frames": [
-        32,
-        33
+        44,
+        45
       ],
       "duration_ms": [
         117,
@@ -1795,23 +2263,23 @@
         "alpha_and_visible_rgb_exact": true,
         "hidden_rgb_guaranteed": false,
         "lossless": true,
-        "file_sha256": "59616f60204858beb65d846e77c6f278d91e00570a67a621dc1f05ba85847d37",
+        "file_sha256": "c9d857bd591dbaba1d4c37383d65fe5761d190bdd0ebf8ee25c716e439e70ccc",
         "scale": 2
       },
       "transitions": [
         {
           "from_position": 0,
           "to_position": 1,
-          "premultiplied_rgb_mae": 37.016796,
-          "alpha_mae": 43.828125,
-          "changed_visible_pixels": 1143
+          "premultiplied_rgb_mae": 40.380951,
+          "alpha_mae": 48.300383,
+          "changed_visible_pixels": 1216
         }
       ],
       "last_to_first": {
         "applies_to_playback": false,
-        "premultiplied_rgb_mae": 37.016796,
-        "alpha_mae": 43.828125,
-        "changed_visible_pixels": 1143
+        "premultiplied_rgb_mae": 40.380951,
+        "alpha_mae": 48.300383,
+        "changed_visible_pixels": 1216
       }
     }
   },
@@ -1827,8 +2295,8 @@
     "near_duplicate_pairs": [
       [
         1,
-        18,
-        0.1803
+        30,
+        0.1944
       ]
     ],
     "tick_hz": 60,
@@ -1841,7 +2309,7 @@
     "requested_scale": 2,
     "annotated_with_shared_root": true,
     "not_a_runtime_atlas": true,
-    "file_sha256": "310be83bc01b68df362487c0a201e28f6dbdbb19cec66f70be2bc09fd48e9886"
+    "file_sha256": "8e1e5aabe91c1ca29d7e3dc6fafc2d6450ef327119fd62ba0622cd73bb952e14"
   },
   "review": {
     "scale": 2,
@@ -1859,7 +2327,7 @@
           "dark",
           "checker"
         ],
-        "positions_shown": 6,
+        "positions_shown": 10,
         "truncated": false
       },
       "walk": {
@@ -1869,7 +2337,7 @@
           "dark",
           "checker"
         ],
-        "positions_shown": 8,
+        "positions_shown": 16,
         "truncated": false
       },
       "sleep": {
@@ -1947,13 +2415,13 @@
       "idle": {
         "file": "review/onion-00.png",
         "background": "checker",
-        "positions_shown": 6,
+        "positions_shown": 10,
         "truncated": false
       },
       "walk": {
         "file": "review/onion-01.png",
         "background": "checker",
-        "positions_shown": 8,
+        "positions_shown": 16,
         "truncated": false
       },
       "sleep": {
@@ -2028,7 +2496,7 @@
         },
         {
           "clip": "walk",
-          "frame": 6,
+          "frame": 10,
           "anchor_screen_x": 192,
           "rows": [
             [
@@ -2045,7 +2513,7 @@
         },
         {
           "clip": "sleep",
-          "frame": 14,
+          "frame": 26,
           "anchor_screen_x": 320,
           "rows": [
             [
@@ -2062,7 +2530,7 @@
         },
         {
           "clip": "happy",
-          "frame": 18,
+          "frame": 30,
           "anchor_screen_x": 448,
           "rows": [
             [
@@ -2079,7 +2547,7 @@
         },
         {
           "clip": "pet",
-          "frame": 22,
+          "frame": 38,
           "anchor_screen_x": 576,
           "rows": [
             [
@@ -2096,7 +2564,7 @@
         },
         {
           "clip": "feed",
-          "frame": 24,
+          "frame": 34,
           "anchor_screen_x": 704,
           "rows": [
             [
@@ -2113,7 +2581,7 @@
         },
         {
           "clip": "drag",
-          "frame": 28,
+          "frame": 40,
           "anchor_screen_x": 64,
           "rows": [
             [
@@ -2130,7 +2598,7 @@
         },
         {
           "clip": "fall",
-          "frame": 30,
+          "frame": 42,
           "anchor_screen_x": 192,
           "rows": [
             [
@@ -2147,7 +2615,7 @@
         },
         {
           "clip": "land",
-          "frame": 32,
+          "frame": 44,
           "anchor_screen_x": 320,
           "rows": [
             [
@@ -2188,7 +2656,7 @@
       {
         "id": "png_byte_copy",
         "status": "pass",
-        "value": 34,
+        "value": 46,
         "threshold": null
       },
       {
@@ -2218,7 +2686,7 @@
       {
         "id": "loop_seam",
         "status": "needs-visual-review",
-        "value": 1.027371,
+        "value": 1.0,
         "threshold": null
       },
       {
@@ -2231,78 +2699,138 @@
     "inputs": [
       {
         "path": "../../mochi-shiba-clips-manifest.json",
-        "sha256": "ba86013d3d68216df2eab43258c088d5753bf0a68227ffcdc24c44f09491fc2b",
-        "bytes": 5195
+        "sha256": "083a7bdd4b0b6ddeb159d70306cca0526f88d7358ca194ac9ff0f19af7c6e8d3",
+        "bytes": 6559
       },
       {
         "path": "../../final_1x/mochi-shiba/idle_0.png",
-        "sha256": "6a6215a68fa284b57cbf7e73be636e87b5cb341a503625549f4a46a73b228f19",
-        "bytes": 2305
+        "sha256": "8a6bebf45cb9f0fd6f7746b5168aba81bc1e251e2cfe9ae438c38caaccb0d519",
+        "bytes": 2393
       },
       {
         "path": "../../final_1x/mochi-shiba/idle_1.png",
-        "sha256": "99b92a9e559b422136cca87371f81067cc0f2563d84bf88080ca439ac71c9482",
-        "bytes": 2305
+        "sha256": "226c3667a8a9d95dc7f2af5cd6679cf202ac54fd52fbdd12208faeca9bffff3e",
+        "bytes": 2337
       },
       {
         "path": "../../final_1x/mochi-shiba/idle_2.png",
-        "sha256": "d0d8983830273b9c3cde89897ab9f32c12b03f65968e1620c088daff7f339573",
-        "bytes": 2173
+        "sha256": "04c8505675452cdd1fb2a288c4e424f8ce28a9da8433699187f9bb4b29dbd1c5",
+        "bytes": 1799
       },
       {
         "path": "../../final_1x/mochi-shiba/idle_3.png",
-        "sha256": "e8ef81a3ab4c5ee247e7b103acf6576e2c95659b8493891f2f025fbd6d7fec19",
-        "bytes": 2307
+        "sha256": "09ce06a8f31bfbd603f53dbf5722f9ad623653a5c83c8eecfeb5789ae9049d51",
+        "bytes": 1797
       },
       {
         "path": "../../final_1x/mochi-shiba/idle_4.png",
-        "sha256": "cc598d2992bdd94232993a01206de9144bc23a13173e25cce84dc05f2f6d9d39",
-        "bytes": 2375
+        "sha256": "5afcca9a493e76697b14dadd1c9f386d92b184e5afd986574741a0ae94ebd0e1",
+        "bytes": 1789
       },
       {
         "path": "../../final_1x/mochi-shiba/idle_5.png",
-        "sha256": "6bb9c4530378f60bd4917828e023d4cf36c187bb5522baca368a6cd84863d57b",
-        "bytes": 2213
+        "sha256": "3831332c14c52cb05cc084e515a8de34a4c7ca08475e1bcfaf096eeaa376a40d",
+        "bytes": 2007
+      },
+      {
+        "path": "../../final_1x/mochi-shiba/idle_6.png",
+        "sha256": "f35400ca5794a96e990f3020522057052f33ab616b466cfb2b37df6c4062130f",
+        "bytes": 2102
+      },
+      {
+        "path": "../../final_1x/mochi-shiba/idle_7.png",
+        "sha256": "6f1576d08e151b5cc0e10551d03ecbbbbf3d3b7d955b1ccf8d73b6f25df1b434",
+        "bytes": 2347
+      },
+      {
+        "path": "../../final_1x/mochi-shiba/idle_8.png",
+        "sha256": "0d25eae21e62ff7b71da169e3f999f35a5430df89486b510f09a64a24c093741",
+        "bytes": 2252
+      },
+      {
+        "path": "../../final_1x/mochi-shiba/idle_9.png",
+        "sha256": "58ed4d5d4d8483fde0b002a2dd9560b21849bb6f93dd25a84ff270b4dec246ea",
+        "bytes": 2311
       },
       {
         "path": "../../final_1x/mochi-shiba/walk_0.png",
-        "sha256": "01e8a4cd899dbf8ffd02df045080c6b1aaa98f933559d90caee27a40c1cac557",
-        "bytes": 2725
+        "sha256": "1e87e6ee745c7647524d3453ab1f4442ee579dd03e71ca92401d7178c4f099c5",
+        "bytes": 2837
       },
       {
         "path": "../../final_1x/mochi-shiba/walk_1.png",
-        "sha256": "44b2ec4b34441caf926c7b4dd7657985b194b6ae2699d6aedf47896e4c3b748d",
-        "bytes": 2533
+        "sha256": "ddeef5b75555a2d425c4d059dd8d253b7f78ae368278a4e02f5f39f1dc11295f",
+        "bytes": 2972
       },
       {
         "path": "../../final_1x/mochi-shiba/walk_2.png",
-        "sha256": "78ebdcd9e67f81fb9bdcb06b1ad8cb123dce99d4b9a156d575d0dcd1a578e501",
-        "bytes": 2584
+        "sha256": "9c3ee6de7cd926db81981fdc8edffedf1434069ef8497a06cf148ce7b046c5fe",
+        "bytes": 2785
       },
       {
         "path": "../../final_1x/mochi-shiba/walk_3.png",
-        "sha256": "330d28c1cb12d1a53a1cd808e7151b7f79f1cff4fd996de7527ea4e08b6b54a2",
-        "bytes": 2696
+        "sha256": "ab8f5d1df0fd7025b14f40adbd058b48fabc65bd83966d56f325d94fe37539e2",
+        "bytes": 2778
       },
       {
         "path": "../../final_1x/mochi-shiba/walk_4.png",
-        "sha256": "6eca6183d060fa56c354612972a26224f263bfa3ee0e0f9e57bfd1e9abd3e570",
-        "bytes": 2591
+        "sha256": "7b08ef5dd26c471889e5afcb228717086ed21bd4cb1aeb39bd4f6f36470a1f09",
+        "bytes": 2689
       },
       {
         "path": "../../final_1x/mochi-shiba/walk_5.png",
-        "sha256": "839f2af2b20ee1b9dbd7ec495e3de203ae9f486a19cb03de533cfe64ffe4ede2",
-        "bytes": 2643
+        "sha256": "67eab6bd289b244fa15a694de3d140824823a5c52c0bc2d3cff32adc1b9e7a24",
+        "bytes": 2751
       },
       {
         "path": "../../final_1x/mochi-shiba/walk_6.png",
-        "sha256": "228542b3b889d1cdade93ade0c0312bf7a29dfdbc412ecd61e9fba24f1d3e3f9",
-        "bytes": 2581
+        "sha256": "3c3e23b562d4e411fd2bee8ba5daf983eea80ce17d3976432713219b15cdd444",
+        "bytes": 2728
       },
       {
         "path": "../../final_1x/mochi-shiba/walk_7.png",
-        "sha256": "15e0f15598986bafec9575eb822e86286f6eb217f04ba210adb55b3c8f615341",
-        "bytes": 2737
+        "sha256": "34a8a7cf020c2cd8e4b4cbcf6a42f02a262690232341ccba3239536165aba72f",
+        "bytes": 2865
+      },
+      {
+        "path": "../../final_1x/mochi-shiba/walk_8.png",
+        "sha256": "c12b75efae5011c06cd9da521e5d19166ae4cc437f837ff38022edf342b2df2c",
+        "bytes": 2676
+      },
+      {
+        "path": "../../final_1x/mochi-shiba/walk_9.png",
+        "sha256": "dde355595dd2b630b6beaf6586b280a2be532d5e36081d6e50e010e4ea3a086d",
+        "bytes": 2862
+      },
+      {
+        "path": "../../final_1x/mochi-shiba/walk_10.png",
+        "sha256": "504df4c27b2ee3e5ffb50ec340e6928f603c588e0fb89bab25e7a843e3433b19",
+        "bytes": 2789
+      },
+      {
+        "path": "../../final_1x/mochi-shiba/walk_11.png",
+        "sha256": "36e0bca07d381c116463756468199baf824b0207f3299024b55795ef097a58bc",
+        "bytes": 2788
+      },
+      {
+        "path": "../../final_1x/mochi-shiba/walk_12.png",
+        "sha256": "07d951b96e142ae22324f13cb7a6fb5e441b1b81f4fad79fafcedd969323af71",
+        "bytes": 2685
+      },
+      {
+        "path": "../../final_1x/mochi-shiba/walk_13.png",
+        "sha256": "d49539254014df1b8a4def1e1d15f19bc47289c9f43217cc8f39ee65800bf0b5",
+        "bytes": 2798
+      },
+      {
+        "path": "../../final_1x/mochi-shiba/walk_14.png",
+        "sha256": "3bbbb9a684e9e2a03c1998e3a900baaa45c417fef6fc5e68f5fef1483b7f7a17",
+        "bytes": 2825
+      },
+      {
+        "path": "../../final_1x/mochi-shiba/walk_15.png",
+        "sha256": "bd2167a7563251fa4b9d21c41792297c3b3c76337f1fe672b6e6a0ccb4f6597c",
+        "bytes": 2919
       },
       {
         "path": "../../final_1x/mochi-shiba/sleep_0.png",
@@ -2336,23 +2864,13 @@
       },
       {
         "path": "../../final_1x/mochi-shiba/happy_2.png",
-        "sha256": "d2e915dd0ef10310f4ccb94ac1ee2070b77615f0b638f8ec06e949bca2f5fb7c",
-        "bytes": 2378
+        "sha256": "8f52ffbe132e1bcc5676d8940da8a9f8a16232065a803d440f07d611efb59638",
+        "bytes": 2352
       },
       {
         "path": "../../final_1x/mochi-shiba/happy_3.png",
-        "sha256": "6a23cd1c20b7b817ee14e794db745d1b52b2233d50bd152e1ae4ed6ff6ba8d91",
-        "bytes": 2387
-      },
-      {
-        "path": "../../final_1x/mochi-shiba/pet_0.png",
-        "sha256": "3cfbe6ccaec14de797af40a411ea789b6f615fda419fcfcb6155c0f128cdd62c",
-        "bytes": 2242
-      },
-      {
-        "path": "../../final_1x/mochi-shiba/pet_1.png",
-        "sha256": "9555e57ab48a1996f148c1e5aae371d538b3c759df094702ada9a86ba20b0ce9",
-        "bytes": 2504
+        "sha256": "54ce385c68b9c9fedfdb8f9d7c811d1ed9ab136289708e289d73bb0bfa9b3b7c",
+        "bytes": 2381
       },
       {
         "path": "../../final_1x/mochi-shiba/feed_0.png",
@@ -2375,14 +2893,24 @@
         "bytes": 2624
       },
       {
+        "path": "../../final_1x/mochi-shiba/pet_0.png",
+        "sha256": "3cfbe6ccaec14de797af40a411ea789b6f615fda419fcfcb6155c0f128cdd62c",
+        "bytes": 2242
+      },
+      {
+        "path": "../../final_1x/mochi-shiba/pet_1.png",
+        "sha256": "9555e57ab48a1996f148c1e5aae371d538b3c759df094702ada9a86ba20b0ce9",
+        "bytes": 2504
+      },
+      {
         "path": "../../final_1x/mochi-shiba/drag_0.png",
         "sha256": "14484fb3203303ef031a00bc6ac34938ed6e182503d5e525f253ec83019593db",
         "bytes": 2174
       },
       {
         "path": "../../final_1x/mochi-shiba/drag_1.png",
-        "sha256": "5d8027ea0f2d85f64cd10014c943784a19e5efe9fb19fefb4fbddd54fdb866e0",
-        "bytes": 2345
+        "sha256": "d18c507c4a996b95687f2f941b4fc68c597860412c21f6288a5d47ee22d28632",
+        "bytes": 2354
       },
       {
         "path": "../../final_1x/mochi-shiba/fall_0.png",
@@ -2396,195 +2924,255 @@
       },
       {
         "path": "../../final_1x/mochi-shiba/land_0.png",
-        "sha256": "eba79a15cb18fa23f505daafb2d00780d4b2d4d2328f0e675dfb185c2c0b4638",
-        "bytes": 1718
+        "sha256": "43acfa35599833b8437f9c522df933538ffc2424a52f154a4f0faaed25fd1d41",
+        "bytes": 1719
       },
       {
         "path": "../../final_1x/mochi-shiba/land_1.png",
-        "sha256": "9723481da3629f48f1b6f4aa504bf79d3b51643e4358ee390fe6f58e9435401e",
-        "bytes": 2238
+        "sha256": "5062c5e86241ab47e8c0c718dd8bfb15567e706ea7a71adb69d58d04a8450433",
+        "bytes": 2336
       }
     ],
     "outputs": [
       {
         "path": "frames/frame-00.png",
-        "sha256": "6a6215a68fa284b57cbf7e73be636e87b5cb341a503625549f4a46a73b228f19",
-        "bytes": 2305
+        "sha256": "8a6bebf45cb9f0fd6f7746b5168aba81bc1e251e2cfe9ae438c38caaccb0d519",
+        "bytes": 2393
       },
       {
         "path": "frames/frame-01.png",
-        "sha256": "99b92a9e559b422136cca87371f81067cc0f2563d84bf88080ca439ac71c9482",
-        "bytes": 2305
+        "sha256": "226c3667a8a9d95dc7f2af5cd6679cf202ac54fd52fbdd12208faeca9bffff3e",
+        "bytes": 2337
       },
       {
         "path": "frames/frame-02.png",
-        "sha256": "d0d8983830273b9c3cde89897ab9f32c12b03f65968e1620c088daff7f339573",
-        "bytes": 2173
+        "sha256": "04c8505675452cdd1fb2a288c4e424f8ce28a9da8433699187f9bb4b29dbd1c5",
+        "bytes": 1799
       },
       {
         "path": "frames/frame-03.png",
-        "sha256": "e8ef81a3ab4c5ee247e7b103acf6576e2c95659b8493891f2f025fbd6d7fec19",
-        "bytes": 2307
+        "sha256": "09ce06a8f31bfbd603f53dbf5722f9ad623653a5c83c8eecfeb5789ae9049d51",
+        "bytes": 1797
       },
       {
         "path": "frames/frame-04.png",
-        "sha256": "cc598d2992bdd94232993a01206de9144bc23a13173e25cce84dc05f2f6d9d39",
-        "bytes": 2375
+        "sha256": "5afcca9a493e76697b14dadd1c9f386d92b184e5afd986574741a0ae94ebd0e1",
+        "bytes": 1789
       },
       {
         "path": "frames/frame-05.png",
-        "sha256": "6bb9c4530378f60bd4917828e023d4cf36c187bb5522baca368a6cd84863d57b",
-        "bytes": 2213
+        "sha256": "3831332c14c52cb05cc084e515a8de34a4c7ca08475e1bcfaf096eeaa376a40d",
+        "bytes": 2007
       },
       {
         "path": "frames/frame-06.png",
-        "sha256": "01e8a4cd899dbf8ffd02df045080c6b1aaa98f933559d90caee27a40c1cac557",
-        "bytes": 2725
+        "sha256": "f35400ca5794a96e990f3020522057052f33ab616b466cfb2b37df6c4062130f",
+        "bytes": 2102
       },
       {
         "path": "frames/frame-07.png",
-        "sha256": "44b2ec4b34441caf926c7b4dd7657985b194b6ae2699d6aedf47896e4c3b748d",
-        "bytes": 2533
+        "sha256": "6f1576d08e151b5cc0e10551d03ecbbbbf3d3b7d955b1ccf8d73b6f25df1b434",
+        "bytes": 2347
       },
       {
         "path": "frames/frame-08.png",
-        "sha256": "78ebdcd9e67f81fb9bdcb06b1ad8cb123dce99d4b9a156d575d0dcd1a578e501",
-        "bytes": 2584
+        "sha256": "0d25eae21e62ff7b71da169e3f999f35a5430df89486b510f09a64a24c093741",
+        "bytes": 2252
       },
       {
         "path": "frames/frame-09.png",
-        "sha256": "330d28c1cb12d1a53a1cd808e7151b7f79f1cff4fd996de7527ea4e08b6b54a2",
-        "bytes": 2696
+        "sha256": "58ed4d5d4d8483fde0b002a2dd9560b21849bb6f93dd25a84ff270b4dec246ea",
+        "bytes": 2311
       },
       {
         "path": "frames/frame-10.png",
-        "sha256": "6eca6183d060fa56c354612972a26224f263bfa3ee0e0f9e57bfd1e9abd3e570",
-        "bytes": 2591
+        "sha256": "1e87e6ee745c7647524d3453ab1f4442ee579dd03e71ca92401d7178c4f099c5",
+        "bytes": 2837
       },
       {
         "path": "frames/frame-11.png",
-        "sha256": "839f2af2b20ee1b9dbd7ec495e3de203ae9f486a19cb03de533cfe64ffe4ede2",
-        "bytes": 2643
+        "sha256": "ddeef5b75555a2d425c4d059dd8d253b7f78ae368278a4e02f5f39f1dc11295f",
+        "bytes": 2972
       },
       {
         "path": "frames/frame-12.png",
-        "sha256": "228542b3b889d1cdade93ade0c0312bf7a29dfdbc412ecd61e9fba24f1d3e3f9",
-        "bytes": 2581
+        "sha256": "9c3ee6de7cd926db81981fdc8edffedf1434069ef8497a06cf148ce7b046c5fe",
+        "bytes": 2785
       },
       {
         "path": "frames/frame-13.png",
-        "sha256": "15e0f15598986bafec9575eb822e86286f6eb217f04ba210adb55b3c8f615341",
-        "bytes": 2737
+        "sha256": "ab8f5d1df0fd7025b14f40adbd058b48fabc65bd83966d56f325d94fe37539e2",
+        "bytes": 2778
       },
       {
         "path": "frames/frame-14.png",
+        "sha256": "7b08ef5dd26c471889e5afcb228717086ed21bd4cb1aeb39bd4f6f36470a1f09",
+        "bytes": 2689
+      },
+      {
+        "path": "frames/frame-15.png",
+        "sha256": "67eab6bd289b244fa15a694de3d140824823a5c52c0bc2d3cff32adc1b9e7a24",
+        "bytes": 2751
+      },
+      {
+        "path": "frames/frame-16.png",
+        "sha256": "3c3e23b562d4e411fd2bee8ba5daf983eea80ce17d3976432713219b15cdd444",
+        "bytes": 2728
+      },
+      {
+        "path": "frames/frame-17.png",
+        "sha256": "34a8a7cf020c2cd8e4b4cbcf6a42f02a262690232341ccba3239536165aba72f",
+        "bytes": 2865
+      },
+      {
+        "path": "frames/frame-18.png",
+        "sha256": "c12b75efae5011c06cd9da521e5d19166ae4cc437f837ff38022edf342b2df2c",
+        "bytes": 2676
+      },
+      {
+        "path": "frames/frame-19.png",
+        "sha256": "dde355595dd2b630b6beaf6586b280a2be532d5e36081d6e50e010e4ea3a086d",
+        "bytes": 2862
+      },
+      {
+        "path": "frames/frame-20.png",
+        "sha256": "504df4c27b2ee3e5ffb50ec340e6928f603c588e0fb89bab25e7a843e3433b19",
+        "bytes": 2789
+      },
+      {
+        "path": "frames/frame-21.png",
+        "sha256": "36e0bca07d381c116463756468199baf824b0207f3299024b55795ef097a58bc",
+        "bytes": 2788
+      },
+      {
+        "path": "frames/frame-22.png",
+        "sha256": "07d951b96e142ae22324f13cb7a6fb5e441b1b81f4fad79fafcedd969323af71",
+        "bytes": 2685
+      },
+      {
+        "path": "frames/frame-23.png",
+        "sha256": "d49539254014df1b8a4def1e1d15f19bc47289c9f43217cc8f39ee65800bf0b5",
+        "bytes": 2798
+      },
+      {
+        "path": "frames/frame-24.png",
+        "sha256": "3bbbb9a684e9e2a03c1998e3a900baaa45c417fef6fc5e68f5fef1483b7f7a17",
+        "bytes": 2825
+      },
+      {
+        "path": "frames/frame-25.png",
+        "sha256": "bd2167a7563251fa4b9d21c41792297c3b3c76337f1fe672b6e6a0ccb4f6597c",
+        "bytes": 2919
+      },
+      {
+        "path": "frames/frame-26.png",
         "sha256": "643fe70643bbb4110701f16b163bfa046a68dd2ac2f7dcb66613e6618ef0fb20",
         "bytes": 1773
       },
       {
-        "path": "frames/frame-15.png",
+        "path": "frames/frame-27.png",
         "sha256": "c1b3ddd05948806f92b58cc03643124c8ed103c9eb4bcd9d33252c419726eb8b",
         "bytes": 1810
       },
       {
-        "path": "frames/frame-16.png",
+        "path": "frames/frame-28.png",
         "sha256": "df6fb7fa8c36514173bd66a9c7cba2523a735171e73dcf79c9501d16dd71fe76",
         "bytes": 1821
       },
       {
-        "path": "frames/frame-17.png",
+        "path": "frames/frame-29.png",
         "sha256": "39f65659d1973df654574b13dec289da41e03be449922e43cc7e79dfd6a51b91",
         "bytes": 1771
       },
       {
-        "path": "frames/frame-18.png",
+        "path": "frames/frame-30.png",
         "sha256": "9f38181cf7265aa994ff76ad8f0a67f7cc73c59b62473c40d33becf728bd8300",
         "bytes": 2148
       },
       {
-        "path": "frames/frame-19.png",
+        "path": "frames/frame-31.png",
         "sha256": "172e4fa02f62413fbf491735428d1d333a26b1cb05f8a5106e6a1a4d4c88f54c",
         "bytes": 2428
       },
       {
-        "path": "frames/frame-20.png",
-        "sha256": "d2e915dd0ef10310f4ccb94ac1ee2070b77615f0b638f8ec06e949bca2f5fb7c",
-        "bytes": 2378
+        "path": "frames/frame-32.png",
+        "sha256": "8f52ffbe132e1bcc5676d8940da8a9f8a16232065a803d440f07d611efb59638",
+        "bytes": 2352
       },
       {
-        "path": "frames/frame-21.png",
-        "sha256": "6a23cd1c20b7b817ee14e794db745d1b52b2233d50bd152e1ae4ed6ff6ba8d91",
-        "bytes": 2387
+        "path": "frames/frame-33.png",
+        "sha256": "54ce385c68b9c9fedfdb8f9d7c811d1ed9ab136289708e289d73bb0bfa9b3b7c",
+        "bytes": 2381
       },
       {
-        "path": "frames/frame-22.png",
-        "sha256": "3cfbe6ccaec14de797af40a411ea789b6f615fda419fcfcb6155c0f128cdd62c",
-        "bytes": 2242
-      },
-      {
-        "path": "frames/frame-23.png",
-        "sha256": "9555e57ab48a1996f148c1e5aae371d538b3c759df094702ada9a86ba20b0ce9",
-        "bytes": 2504
-      },
-      {
-        "path": "frames/frame-24.png",
+        "path": "frames/frame-34.png",
         "sha256": "37755d3cebc4e51dad0289c20967e5a96cfbc4bc2aa132baab1f4a84e86af226",
         "bytes": 2417
       },
       {
-        "path": "frames/frame-25.png",
+        "path": "frames/frame-35.png",
         "sha256": "769f47fb3cc9ae1310aa1d2e4360d8c6053849fe2f0105987b8e5a767d0d028a",
         "bytes": 2576
       },
       {
-        "path": "frames/frame-26.png",
+        "path": "frames/frame-36.png",
         "sha256": "255084a20a988155313177c99650c0601e2d08d98aef60982e8146b13f6a2fb0",
         "bytes": 2496
       },
       {
-        "path": "frames/frame-27.png",
+        "path": "frames/frame-37.png",
         "sha256": "f286325878502cd14ad7ee3eebc862cb991e762d853d4f17fed861a6d13e8e50",
         "bytes": 2624
       },
       {
-        "path": "frames/frame-28.png",
+        "path": "frames/frame-38.png",
+        "sha256": "3cfbe6ccaec14de797af40a411ea789b6f615fda419fcfcb6155c0f128cdd62c",
+        "bytes": 2242
+      },
+      {
+        "path": "frames/frame-39.png",
+        "sha256": "9555e57ab48a1996f148c1e5aae371d538b3c759df094702ada9a86ba20b0ce9",
+        "bytes": 2504
+      },
+      {
+        "path": "frames/frame-40.png",
         "sha256": "14484fb3203303ef031a00bc6ac34938ed6e182503d5e525f253ec83019593db",
         "bytes": 2174
       },
       {
-        "path": "frames/frame-29.png",
-        "sha256": "5d8027ea0f2d85f64cd10014c943784a19e5efe9fb19fefb4fbddd54fdb866e0",
-        "bytes": 2345
+        "path": "frames/frame-41.png",
+        "sha256": "d18c507c4a996b95687f2f941b4fc68c597860412c21f6288a5d47ee22d28632",
+        "bytes": 2354
       },
       {
-        "path": "frames/frame-30.png",
+        "path": "frames/frame-42.png",
         "sha256": "16c597c66859705b0e64c2253c6bb897f480316f399c0a618b2dddad98e94d1b",
         "bytes": 2204
       },
       {
-        "path": "frames/frame-31.png",
+        "path": "frames/frame-43.png",
         "sha256": "0705f6003ff3d8750fcfb04cea62c35203dc2e60f10ef26615a74108118a37dd",
         "bytes": 2307
       },
       {
-        "path": "frames/frame-32.png",
-        "sha256": "eba79a15cb18fa23f505daafb2d00780d4b2d4d2328f0e675dfb185c2c0b4638",
-        "bytes": 1718
+        "path": "frames/frame-44.png",
+        "sha256": "43acfa35599833b8437f9c522df933538ffc2424a52f154a4f0faaed25fd1d41",
+        "bytes": 1719
       },
       {
-        "path": "frames/frame-33.png",
-        "sha256": "9723481da3629f48f1b6f4aa504bf79d3b51643e4358ee390fe6f58e9435401e",
-        "bytes": 2238
+        "path": "frames/frame-45.png",
+        "sha256": "5062c5e86241ab47e8c0c718dd8bfb15567e706ea7a71adb69d58d04a8450433",
+        "bytes": 2336
       },
       {
         "path": "clips/clip-00.webp",
-        "sha256": "a56cf26638a7a72e89c5321e790034dd115412c66fb07f9dc49adfe9281e0e0b",
-        "bytes": 6164
+        "sha256": "25f5fa5fe63d9fd72ed9d262502a67b41ece47ca84c61f7344aa5f04198ae5d4",
+        "bytes": 9350
       },
       {
         "path": "clips/clip-01.webp",
-        "sha256": "0ee368e711295af1ce348bce39da0c1042262f14ad3d0990dbbcf7a684bcb566",
-        "bytes": 9524
+        "sha256": "a5f5cb633eaee8030ed5f5f35a796ac705a7b2db77f7621d0d09b9e2511adff8",
+        "bytes": 19946
       },
       {
         "path": "clips/clip-02.webp",
@@ -2593,8 +3181,8 @@
       },
       {
         "path": "clips/clip-03.webp",
-        "sha256": "a5755ec5e689ceb08149e3d3606d17ed35d491a194a3ab476588417f00798996",
-        "bytes": 4190
+        "sha256": "530e20704496a9ccaccb918a54f60d6cda6246e86cf1ae8ec38f13e4036efae1",
+        "bytes": 4186
       },
       {
         "path": "clips/clip-04.webp",
@@ -2608,8 +3196,8 @@
       },
       {
         "path": "clips/clip-06.webp",
-        "sha256": "9688b6137862a904cab9fc98f93767cd7bfb2217184cc18dc015234308064714",
-        "bytes": 2044
+        "sha256": "cc57401f880cf09ead20e1c926c490ef37624f5fdc4ea1a3d2884c2ab0ea59a2",
+        "bytes": 2054
       },
       {
         "path": "clips/clip-07.webp",
@@ -2618,108 +3206,108 @@
       },
       {
         "path": "clips/clip-08.webp",
-        "sha256": "59616f60204858beb65d846e77c6f278d91e00570a67a621dc1f05ba85847d37",
-        "bytes": 1810
+        "sha256": "c9d857bd591dbaba1d4c37383d65fe5761d190bdd0ebf8ee25c716e439e70ccc",
+        "bytes": 1842
       },
       {
         "path": "contact-sheet.png",
-        "sha256": "310be83bc01b68df362487c0a201e28f6dbdbb19cec66f70be2bc09fd48e9886",
-        "bytes": 116252
+        "sha256": "8e1e5aabe91c1ca29d7e3dc6fafc2d6450ef327119fd62ba0622cd73bb952e14",
+        "bytes": 153299
       },
       {
         "path": "review/filmstrip-00.png",
-        "sha256": "0c6ec21ee240dd1077502e94e0f4ea710bae7879204b6e5d0b401601ee66e534",
-        "bytes": 64997
+        "sha256": "44815688e216d41cbe05f82055ef098dd7bbc484aa48ee1a7c34526afacfb57d",
+        "bytes": 104699
       },
       {
         "path": "review/onion-00.png",
-        "sha256": "0bd06d48f2b9dfc2ab3142efb9cd27351ffe36705d21b1b1315df042907480b6",
-        "bytes": 23225
+        "sha256": "8ae60669764af10eba0af85865be4e85fe79a71e513cbefad555a4e979bbb824",
+        "bytes": 37359
       },
       {
         "path": "review/filmstrip-01.png",
-        "sha256": "6f43ec7cefb57105e67a5c18ca7b3dee18f44d024a8926d3fdbb46a731894901",
-        "bytes": 83810
+        "sha256": "7914ba1dbcfa463f1926f7429a7a0ee9c358a7e3890c23fb55b85700c2627b94",
+        "bytes": 152064
       },
       {
         "path": "review/onion-01.png",
-        "sha256": "a6b381129d43bbd598f17f6ecd795d1d03450875c52f18be408e9d44934cfdba",
-        "bytes": 31049
+        "sha256": "0d19a77bda1f3ca9e86d716827c71496d482b620867416d9b7d8689d572c2040",
+        "bytes": 56251
       },
       {
         "path": "review/filmstrip-02.png",
-        "sha256": "1a48cbf6b3b2080e8f985d8072ff16cc1d373d3e1d49684f174b06558bf64700",
-        "bytes": 24588
+        "sha256": "b21f6943830763798744ccfe083ce8a051563c3a8faecd102bf01f41b7b40370",
+        "bytes": 25741
       },
       {
         "path": "review/onion-02.png",
-        "sha256": "5bb71123b664de1d075371c43e1ffd2c108691bf15b2f830b9289a8f3fecaef8",
-        "bytes": 8545
+        "sha256": "a5b8acdd9242cce2499159210d51c943bd8759a11812b31411b643e65849d1dd",
+        "bytes": 8726
       },
       {
         "path": "review/filmstrip-03.png",
-        "sha256": "74d0515d01de0e05603246a4f7eac160fea7b1afc09a457d70da1f6332a20abf",
-        "bytes": 38459
+        "sha256": "7e97db27a870a48cbc5fad9167d7fdb812bfccb900b7254857d487aa1eaf9ca0",
+        "bytes": 38302
       },
       {
         "path": "review/onion-03.png",
-        "sha256": "ef1b846caeb8d9d7d02b14f16e80492f7cd67ec208b6cfc0ac8e169934f64ab3",
-        "bytes": 14797
+        "sha256": "503b44b0f8fe768e57db5bce46a33482285bdb686ed3c0b223d36f65c98494f3",
+        "bytes": 14564
       },
       {
         "path": "review/filmstrip-04.png",
-        "sha256": "4be4cc031310cb9a96c0f573dbe18017de162890321fa120fb764b4ff6bacaea",
-        "bytes": 29505
+        "sha256": "d50a8212c8cbd29bab7e651071b3d16af31c95d85739f9ddc37c20f4bdb16f24",
+        "bytes": 30557
       },
       {
         "path": "review/onion-04.png",
-        "sha256": "7cd505769c6a1913345fd7217a92cb3f9f54424be67cba4b9224d4d8bdcda520",
-        "bytes": 10158
+        "sha256": "a34404f0136adb11efeedf55ac7713c4d76fbbf117e3dbe784709eef16257bec",
+        "bytes": 10417
       },
       {
         "path": "review/filmstrip-05.png",
-        "sha256": "068d3ea2bfceb6edda820f6736d69e7e57235353ea2111f591cad2b0a3f051d6",
-        "bytes": 48373
+        "sha256": "250cb8606c9ccac68397d4eb214b0f0e704ba037744c29b5572273287011e585",
+        "bytes": 48445
       },
       {
         "path": "review/onion-05.png",
-        "sha256": "bb844268eadb253da61399925f0c36961c51a6fd9aefb52c302dd5bff5f18e8d",
-        "bytes": 17404
+        "sha256": "19fa74817c1e1a985d03f552ef503ae38568363d34ec45b1c73e02a4fa9a4c66",
+        "bytes": 17402
       },
       {
         "path": "review/filmstrip-06.png",
-        "sha256": "079c28ae4cc294e8f0f6d75b81f2ab89d09f138054905492c3fda09b3334ae2b",
-        "bytes": 29198
+        "sha256": "626564bd1620b6cf1fc4a4ebdf405eef43e4c5ce5648b7ae19600905524855ee",
+        "bytes": 28228
       },
       {
         "path": "review/onion-06.png",
-        "sha256": "20e1bd8a04c16448de18b50f4a632c27ada9c80f90069785d6dffa703cdc18e5",
-        "bytes": 10444
+        "sha256": "9a025dec5c5347ea9dc9c3fbb46d6fc6bad92b1e7dad609f1600fa877e82ec3d",
+        "bytes": 9990
       },
       {
         "path": "review/filmstrip-07.png",
-        "sha256": "0dbc4867b4baf1a4e74b39fa142ed8962e1111f357bb86390a3ece01d4301478",
-        "bytes": 26952
+        "sha256": "405c5c79b750c56932d806639d6dc30b520f1eb37e79757c2a145c83eb064c5b",
+        "bytes": 27257
       },
       {
         "path": "review/onion-07.png",
-        "sha256": "0b5e1530c2759ecc40fa53e9c131c07b4d4573632982d93c8d6295f1b507eaa9",
-        "bytes": 9838
+        "sha256": "533022656fa937dc7103457b6d78541ed10529b9324ff1e9476991a7af883876",
+        "bytes": 10081
       },
       {
         "path": "review/filmstrip-08.png",
-        "sha256": "c03c6411a1dad33c2d14236078c9505a3c957870d38f262feeb7201b4d39c018",
-        "bytes": 27300
+        "sha256": "4f12faa29b98159aba6204e33a2252b5892f013b12654272ed0726d0a0c87d22",
+        "bytes": 27646
       },
       {
         "path": "review/onion-08.png",
-        "sha256": "3bd27a81bf7f18027be35fdb755beb1a23fa24eec462e610975c50c9869d9748",
-        "bytes": 9628
+        "sha256": "67db62c300019c36ea6ad51f15a19b2f6129f2ac2d98e144be90a962d51a7c75",
+        "bytes": 9543
       },
       {
         "path": "review/turn-test.png",
-        "sha256": "b27e995e8923545ddc6f73559f56696984bc3f6ad08d1a5cd89d2b263dea9c7d",
-        "bytes": 63863
+        "sha256": "aed50e18410503bc4f474ce5eacf31fde2857ab8566c59a5c00a3c772a1762b3",
+        "bytes": 64211
       }
     ],
     "tool": {

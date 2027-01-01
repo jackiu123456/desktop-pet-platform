@@ -7,7 +7,7 @@ if errorlevel 1 (
 )
 
 if "%~1"=="" (
-    start "" pythonw main.py --pet kuro-neko-spirit
+    start "" pythonw main.py
 ) else (
     start "" pythonw main.py %*
 )

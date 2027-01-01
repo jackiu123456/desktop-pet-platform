@@ -1,56 +1,122 @@
 # Desktop Pet Platform
 
-[![Download DesktopPet.exe](https://img.shields.io/badge/Download-DesktopPet.exe%20(v1.0.1%20Windows)-2ea44f?style=for-the-badge&logo=windows)](https://github.com/jackiu123456/desktop-pet-platform/releases/latest/download/DesktopPet.exe)
+A lightweight Windows desktop pet overlay (`tkinter` + `Pillow`) featuring three pixel-art companions who stroll along your taskbar, interact with each other, chat in character-themed cloud-pill bubbles, and remember the last pet you picked.
 
-👉 **[One-Click Download DesktopPet.exe — 下載後雙擊即可使用(include three pets)](https://github.com/jackiu123456/desktop-pet-platform/releases/latest/download/DesktopPet.exe)**
+---
 
-> **How to use (Windows)**: Click the link above to download `DesktopPet.exe`, then double-click it to launch Kuro on your taskbar right away (if Windows SmartScreen asks, click *More info → Run anyway*). On first launch, `DesktopPet.exe` automatically adds a **Desktop Pet** icon onto your Windows Desktop (or create one anytime via right-click → **Pets → Desktop Icon**).  
-> Developers / Source code: **[Download Source ZIP](https://github.com/jackiu123456/desktop-pet-platform/archive/refs/heads/main.zip)** (`pip install -r requirements.txt` → `start_pet.bat` or `create_desktop_shortcut.bat`).
+## 1. How to Download / 下載與使用方式
 
-A lightweight Python (`tkinter` + `Pillow`) desktop pet platform where each pet is defined declaratively in `pets/<pet-id>/pet.json` with pixel-art PNG sprites or vector fallback.
+[![Download DesktopPet.exe](https://img.shields.io/badge/Download-DesktopPet.exe%20(Windows)-2ea44f?style=for-the-badge&logo=windows)](https://github.com/jackiu123456/desktop-pet-platform/releases/latest/download/DesktopPet.exe)
 
-## Features
+👉 **[One-Click Download DesktopPet.exe — 下載後雙擊即可使用 (include three pets)](https://github.com/jackiu123456/desktop-pet-platform/releases/latest/download/DesktopPet.exe)**
 
-- **Frameless transparent overlay** (`always-on-top`), grounded cleanly on top of the Windows taskbar
-- **Startup single-pet & memory**: opens with 1 pet by default and remembers your last selected pet (`Pets -> Summon All` or `python main.py --all-pets` to bring everyone out together)
-- **ASF pixel sprites & Kuro 8-frame backflip**: palette-locked 56×56 pixel sprites across `idle`, `walk_0..7`, `happy_0..3`, `sleep_0..3`, `drag_0..1`, `fall_0..1`, `land_0..1`, `pet_0..1`, `feed_0..3`, plus Kuro's rare 8-frame parabolic backflip (`16s` first cooldown, `65s` afterwards)
-- **Style B Soft Cloud Pill chatbox**: character-themed capsule dialogue bubble with floating circular dots and concise bilingual lines
-- **Multi-pet desktop & pixel FX**: pets notice each other when close, greet automatically, and pop pixel-art treat/mood icons (`taiyaki`, `bone`, `yuzu`, `heart`, `sparkle`, `wisp`)
-- **3×2 circular bubble right-click menu**: Pet (`♥`), Treat (`★`), Nap / Wake (`☾`/`☀`), Switch Pet / Desktop Icon (`🐾`/`🖥`), Bilingual toggle (`🌐` 繁體中文 / English), and Quit (`✕`)
-- **Included pets**: `kuro-neko-spirit` (Anime), `mochi-shiba` (Normal), and `yuzu-capybara` (Normal)
-- **Extensible registry**: drop any validated `pets/<pet-id>/pet.json` + `sprites/` folder into `pets/` and switch to it from the right-click menu
+### Quick Start (Windows)
+1. Click the **Download** link above to save `DesktopPet.exe` (no Python installation required).
+2. Double-click `DesktopPet.exe` to launch your pet right on top of the Windows taskbar *(if SmartScreen warns, click **More info → Run anyway**)*.
+3. On first launch, a **Desktop Pet** shortcut icon is automatically created on your Windows Desktop *(you can also recreate it anytime via right-click → **Pets → Desktop Icon**)*.
+4. **Right-click** the pet to open the 3×2 bubble menu: **Pet (`♥`)** · **Treat (`★`)** · **Nap / Wake (`☾`/`☀`)** · **Pets (`🐾`)** · **繁中/EN (`🌐`)** · **Quit (`✕`)**.
+   - Click **Pets → Summon All (3)** to bring all three pets out together!
 
-## Setup & Usage
+<details>
+<summary><b>Developers / Run from Source Code (原始碼執行)</b></summary>
 
-Requires Python 3.10+ with standard-library `tkinter` (bundled with standard Windows Python installers).
+Download **[Source ZIP](https://github.com/jackiu123456/desktop-pet-platform/archive/refs/heads/main.zip)** or clone this repo (requires Python 3.10+):
 
 ```powershell
 pip install -r requirements.txt
 
-# Launch the default pet (or specify --pet / --lang)
+# Launch the last selected pet (or double-click start_pet.bat)
+python main.py
+
+# Create a Desktop shortcut icon with Kuro's pixel icon (or double-click create_desktop_shortcut.bat)
+python main.py --shortcut
+
+# Optional flags
 python main.py --pet kuro-neko-spirit --lang zh-TW
-
-# Launch at 1.25x scale
-python main.py --pet mochi-shiba --scale 1.25
-
-# List discovered pets
-python main.py --list
-
-# Validate all pet definitions
+python main.py --all-pets
+python main.py --scale 1.25
 python main.py --validate
-
-# Run unit tests
 python -m unittest discover -s tests
 ```
 
-## Pet Schema (`pets/<pet-id>/pet.json`)
+</details>
 
-Each pet directory under `pets/` must match its `"id"` field (lowercase `kebab-case`) and include:
-- Metadata: `id`, `name`, `category` (`"normal"` or `"anime"`), `species`, `origin`, `created_date`, `description`
-- `canvas_size`: `[width, height]` between `64` and `320`
-- `palette`: hex color dictionary (`#RRGGBB`)
-- `behavior`: `walk_speed`, `hop_height`, `idle_bob`, `frame_interval_ms`, `move_chance`, `sleep_after_seconds`
-- `quotes`: non-empty lists for `idle`, `click`, `feed`, `pet`, `sleep`
-- **Artwork** (either or both):
-  - **PNG Sprites** (recommended for high-detail art, requires `pillow`): place transparent PNG files in `pets/<pet-id>/sprites/` named `idle_0.png`, `walk_0.png`, `happy_0.png`, `sleep_0.png` (plus optional `drag_0.png`, `fall_0.png`, `land_0.png`, `pet_0.png`, and `feed_0.png`, auto-discovered), or specify `"sprites": {"idle": ["sprites/idle_0.png"], ...}` in `pet.json`.
-  - **Vector Frames** (`frames`): non-empty frame lists for `idle`, `walk`, `happy`, `sleep`, each containing vector shapes (`oval`, `rect`, `polygon`, `arc`, `line`, `text`). Used automatically when no PNG sprite is present for a state.
+---
+
+## 2. Meet the Pets / 三隻桌面寵物介紹
+
+<table>
+  <tr>
+    <th align="center" width="33%">☽ 小黑 Kuro</th>
+    <th align="center" width="33%">🐾 麻糬 Mochi</th>
+    <th align="center" width="33%">♨ 柚子 Yuzu</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="pets/kuro-neko-spirit/sprites/idle_0.png" width="140" alt="Kuro the Shadow Familiar Cat" />
+    </td>
+    <td align="center">
+      <img src="pets/mochi-shiba/sprites/idle_0.png" width="140" alt="Mochi the Shiba Inu" />
+    </td>
+    <td align="center">
+      <img src="pets/yuzu-capybara/sprites/idle_0.png" width="140" alt="Yuzu the Hot-Spring Capybara" />
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <b>Category:</b> Anime (動漫角色)<br/>
+      <b>Species:</b> Shadow Familiar Cat (暗影使魔貓)<br/>
+      A cool tsundere obsidian familiar with golden eyes, a crescent crest, and floating teal wisps. Pretends not to wait for headpats.<br/>
+      <b>Signature Move:</b> 8-frame parabolic backflip<br/>
+      <b>Favorite Treat:</b> Taiyaki (鯛魚燒)
+    </td>
+    <td>
+      <b>Category:</b> Normal (日常萌寵)<br/>
+      <b>Species:</b> Shiba Inu (赤柴犬)<br/>
+      An energetic cinnamon Shiba in a cozy red scarf who loves wagging, snacks, and cheering you on during breaks.<br/>
+      <b>Signature Move:</b> 8-frame belly-up rollover<br/>
+      <b>Favorite Treat:</b> Bone Biscuit (骨頭餅乾)
+    </td>
+    <td>
+      <b>Category:</b> Normal (日常萌寵)<br/>
+      <b>Species:</b> Hot-Spring Capybara (溫泉水豚)<br/>
+      An ultra-chill zen capybara balancing a fresh yuzu on its head. Brings calm hot-spring vibes right onto your taskbar.<br/>
+      <b>Signature Move:</b> 8-frame yuzu toss &amp; nose boop<br/>
+      <b>Favorite Treat:</b> Fresh Yuzu (新鮮柚子)
+    </td>
+  </tr>
+</table>
+
+---
+
+## 3. Actions of the Three Pets / 三隻寵物所有動作展示
+
+Each pet ships with **46 native 56×56 pixel-art sprites** across **9 actions** (plus **6 shared 16×16 pixel FX icons**), using crisp nearest-neighbor rendering and smooth ~120 FPS motion updates.
+
+| Action | Frames | Description |
+| :--- | :---: | :--- |
+| **`idle`** | 10 | Calm rest (`idle_0..1`) + each pet's rare 8-frame signature move (`idle_2..9`: triggers after `16s`, then `65s` cooldown) |
+| **`walk`** | 16 | Smooth 16-frame gait along the Windows taskbar (`115ms/frame`) with gentle stopping deceleration |
+| **`sleep`** | 4 | Cozy breathing loop with `Zzz` until clicked, dragged, or random 5 / 10 / 15-minute timer finishes |
+| **`happy`** | 4 | Joyful bounce played when clicked directly |
+| **`feed`** | 4 | 3-bite snack munch animation + full sparkle pose + floating treat pixel FX |
+| **`pet`** | 2 | Blissful headpat reaction with floating pixel hearts |
+| **`drag`** | 2 | Swaying dangle animation when picked up and dragged with the mouse |
+| **`fall`** | 2 | Gravity float/fall animation when dropped above the taskbar |
+| **`land`** | 2 | Squishy touchdown recovery onto the taskbar |
+
+### ☽ 小黑 Kuro — 46 Sprites (8-Frame Backflip)
+
+![Kuro Actions Sprite Sheet](docs/images/kuro-actions.png)
+
+### 🐾 麻糬 Mochi — 46 Sprites (8-Frame Belly-Up Roll Over)
+
+![Mochi Actions Sprite Sheet](docs/images/mochi-actions.png)
+
+### ♨ 柚子 Yuzu — 46 Sprites (8-Frame Yuzu Toss & Nose Boop)
+
+![Yuzu Actions Sprite Sheet](docs/images/yuzu-actions.png)
+
+### Shared Pixel FX Icons / 共用像素特效圖示
+
+![Shared Pixel FX Icons](docs/images/shared-fx.png)

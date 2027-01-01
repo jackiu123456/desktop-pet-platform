@@ -2,7 +2,7 @@
   "schema": "generate2dsprite.animation_clips.v2",
   "source_manifest": {
     "path": "../../kuro-neko-spirit-clips-manifest.json",
-    "file_sha256": "07792ca215f4a2eab0aa6ba0fcca540b09b1de0c1cd40978a0a84ceff5d47d04",
+    "file_sha256": "b477756ad7b0ff629cdde3467cca3611fa7210e1a677ff5562a3ba4db5099ed8",
     "copy": "source-manifest.json"
   },
   "frame_size": [
@@ -24,15 +24,15 @@
       "name": "idle_0",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/idle_0.png",
-        "file_sha256": "9e353150d9801d1a32c40a43a1409caa12a099167902995b0479009067d13cbe",
-        "bytes": 2009,
+        "file_sha256": "41f7804453210e38f5c1cc18f84ad4dfe7cf0fe3e6c59c2c18baf6a440f9cead",
+        "bytes": 2053,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "e78c71689e5727948abd80656d1f4f5b443b009463dc545ee48c7fb75f57b0db",
+      "rgba_pixel_sha256": "cb23a0f3be7da2638d3d8d8b53c4d28ca0163c7254d2586b3f5b6aea3a69383e",
       "transparent_pixel_count": 1954,
       "visible_pixel_count": 1182,
       "near_duplicates": [],
@@ -44,19 +44,19 @@
       "name": "idle_1",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/idle_1.png",
-        "file_sha256": "ada1b6cd2e2c9b88db2da052b1ebe3c4d6cb699fa2ceae422177960ca942602d",
-        "bytes": 2113,
+        "file_sha256": "2e3206108c9905d94e95bcd8637a52645e9de1c20bb36c08db1f9669c2a4ace3",
+        "bytes": 2168,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "fa131d2dc3a024becfcaeb79b75f960eb51dbad53352b46bcc1f10899fa9b373",
+      "rgba_pixel_sha256": "050cbcb176df69b028dcb255fa6c76013485ae0c8902dbb2138ecd3f68d885e6",
       "transparent_pixel_count": 1949,
       "visible_pixel_count": 1187,
       "near_duplicates": [
-        22
+        30
       ],
       "holds": [],
       "file": "frames/frame-01.png"
@@ -66,15 +66,15 @@
       "name": "idle_2",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/idle_2.png",
-        "file_sha256": "5962568294035b0e4948d486ca6f70df04aba004519dea9b9d244cfb0a8ac916",
-        "bytes": 1518,
+        "file_sha256": "59ba5d9484f38c59e8a6f29b3a47b70c12f5724d72d138b760ef9802e8ac1568",
+        "bytes": 1538,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "ce8974bb95a8ab717af49ba792655ead709ad749daef5030cdc1046de97a7be6",
+      "rgba_pixel_sha256": "53192c43193954dfe6b26793fadf403d9f639dd202ce9fecf23236dd5e96bf34",
       "transparent_pixel_count": 2326,
       "visible_pixel_count": 810,
       "near_duplicates": [],
@@ -86,15 +86,15 @@
       "name": "idle_3",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/idle_3.png",
-        "file_sha256": "1ea504abcbe22e696dddcdd6efd9b81a124a52a86b4583d67a882a4a41ab5584",
-        "bytes": 1678,
+        "file_sha256": "daec55f3b77b51895f9cb565faaa6cfbea830a74ee8f7534b76b910d6865386a",
+        "bytes": 1687,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "45fdda092ebdb1cd7835c151a002e8e03ede0860d383a1c9d6fafe1a38d6c2ac",
+      "rgba_pixel_sha256": "edffbe380b1a6d9be36d15889b7552973d4f2fae0b3edac26f0af3f0856432a6",
       "transparent_pixel_count": 2259,
       "visible_pixel_count": 877,
       "near_duplicates": [],
@@ -106,7 +106,7 @@
       "name": "idle_4",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/idle_4.png",
-        "file_sha256": "9975abf6796334eec04772fbd0142568e67921f28bc5f5d39795538187a6ccf1",
+        "file_sha256": "299faa1e7e99c2710e385c29e1b14685f100bac2794cbd2d7f5e788e72c9c43a",
         "bytes": 1524,
         "size": [
           56,
@@ -114,7 +114,7 @@
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "59d420e461e8504391deac17229b5d1792e94b3e09542539046e5da7bb1965f3",
+      "rgba_pixel_sha256": "27cc270dbd851b1470a3a4c80821ec010d13be96049c4c103ed2a57e63ec0892",
       "transparent_pixel_count": 2309,
       "visible_pixel_count": 827,
       "near_duplicates": [],
@@ -126,15 +126,15 @@
       "name": "idle_5",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/idle_5.png",
-        "file_sha256": "bc44c3ccaaba3934abbb939b8c50610e6a1ea149d9270ab0c7c68c2dc18a998c",
-        "bytes": 1456,
+        "file_sha256": "98025f3a867c28606d6334702bb37a79d98eb1aa0cd4052c4e131c6f715c77ae",
+        "bytes": 1492,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "9190fc1d468a5cd6d80e25e949d4154124ebdbbf6ae57fca70c4afc4d706578a",
+      "rgba_pixel_sha256": "2918b1395872c6ba6bb10a2053260c03fa7458f47c835e1d3ea2bc37715cdd9a",
       "transparent_pixel_count": 2306,
       "visible_pixel_count": 830,
       "near_duplicates": [],
@@ -146,15 +146,15 @@
       "name": "idle_6",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/idle_6.png",
-        "file_sha256": "32966f8dd2ae238426c854948f059821531d37842df4dcf76ad2f6793c3e52a5",
-        "bytes": 1677,
+        "file_sha256": "b3819dca0857b5e018fcc0707384d27d407b5be62eca25520cee979f588a1fb3",
+        "bytes": 1656,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "e425e6bbaf0a0d83dc29d496e1e3bf3d7f746d2d05da4ef904b299968576ba85",
+      "rgba_pixel_sha256": "0e11f516cac923cf3092890ba3f368e7756cb35d6a32b45a4563c5c3b8a7e579",
       "transparent_pixel_count": 2261,
       "visible_pixel_count": 875,
       "near_duplicates": [],
@@ -166,15 +166,15 @@
       "name": "idle_7",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/idle_7.png",
-        "file_sha256": "b0f22e4a245868045581daec12fa230e58d0c450cf208aa5b3eaa9c79791f94d",
-        "bytes": 1549,
+        "file_sha256": "f05d5f6e8638850eceebee7b66f583099b32438acb3b2b83bb2e159478a85abf",
+        "bytes": 1555,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "14c4a92ecf3fcd902746c6927e747cd6da8bb1e821a3a2689fd3614dae3a8499",
+      "rgba_pixel_sha256": "83987a3ebd1133d7e3661c61dcc7cd7dfee5a00b18384feca8ff448c5102bb7f",
       "transparent_pixel_count": 2249,
       "visible_pixel_count": 887,
       "near_duplicates": [],
@@ -206,15 +206,15 @@
       "name": "idle_9",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/idle_9.png",
-        "file_sha256": "40133fb36c773bebc8458dd36d454bac61815cd79593e9a2b71c5ed3edc7fc39",
-        "bytes": 1776,
+        "file_sha256": "e73ae298d13f790b919e801e424f45b99ebfcb47096ac910a25ab3029a422f57",
+        "bytes": 1777,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "24bd357364b568a662456bc049d440cac613a95b7ec2f754a6b817e7ee70ef79",
+      "rgba_pixel_sha256": "8eedcd6cd98db0b7e0f59a59c3b8acffbe143c6e8bdfe08b79b5d381e2dfa23b",
       "transparent_pixel_count": 1961,
       "visible_pixel_count": 1175,
       "near_duplicates": [],
@@ -226,15 +226,15 @@
       "name": "walk_0",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/walk_0.png",
-        "file_sha256": "e905571411bad469071122212bfa4aa2b748da91955335a90868d1f34b16e07f",
-        "bytes": 1701,
+        "file_sha256": "1596443c86afdd92eee226057f231d19bdd6285929e8bf0d8fa0543634cf6a9e",
+        "bytes": 1781,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "e3ea3ebc9a25c937e7ccb0790a409f80232f9fb0e517920707be3198aa0dd922",
+      "rgba_pixel_sha256": "e6a8dc7a62714847fbba254a1f24bab34759abbf7ba8d28f7ba6a4fcc94aed57",
       "transparent_pixel_count": 2126,
       "visible_pixel_count": 1010,
       "near_duplicates": [],
@@ -246,17 +246,17 @@
       "name": "walk_1",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/walk_1.png",
-        "file_sha256": "ee546ca3ee64e3ed84f31e50c6e940c7f1d41cfc16df1e3973e4aa27a11e16f3",
-        "bytes": 1670,
+        "file_sha256": "7d0f3de12adf489c7564c19f48e49999d02d6a5ee5b0185cf254fe28bbce3c82",
+        "bytes": 1729,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "bfb9f80d082153cf7de2def4c5badbca83cf4f3254309f9dd7eb1fdd6fe5a579",
-      "transparent_pixel_count": 2151,
-      "visible_pixel_count": 985,
+      "rgba_pixel_sha256": "af96165ee099af590fea1f679d72403a4bc81197a24ba5fdff121fffbb4cc58b",
+      "transparent_pixel_count": 2155,
+      "visible_pixel_count": 981,
       "near_duplicates": [],
       "holds": [],
       "file": "frames/frame-11.png"
@@ -266,17 +266,17 @@
       "name": "walk_2",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/walk_2.png",
-        "file_sha256": "df0850f70b9a4ee8ec94ef105271c5aa3664b752f5b12991df109d50fbeba719",
-        "bytes": 1686,
+        "file_sha256": "9bd1ec5cb112ea13adae0402eb66cbb57f14035522ef5a972a4f0d00f81438a7",
+        "bytes": 1738,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "bba597427965642d6666f12eac87b827ae61d07f8b55adedd46fec2a9c11370e",
-      "transparent_pixel_count": 2165,
-      "visible_pixel_count": 971,
+      "rgba_pixel_sha256": "cfadf7702c6bd3fcb962cef90434adbbb24668f71a8b8c3fa0f24b1abaa16421",
+      "transparent_pixel_count": 2152,
+      "visible_pixel_count": 984,
       "near_duplicates": [],
       "holds": [],
       "file": "frames/frame-12.png"
@@ -286,17 +286,17 @@
       "name": "walk_3",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/walk_3.png",
-        "file_sha256": "2b478f1ce1861d4eefabb532196bc7ecfc70fc1b27f75817b8399c5e803566cc",
-        "bytes": 1715,
+        "file_sha256": "7da616772c685f28f8296626d00ff682642716725203fd58f14ffc96f9d9f426",
+        "bytes": 1686,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "68be3bcb2208666e2f4500aaf57684c5097f8ba5643fe2405b86e134a9567ca0",
-      "transparent_pixel_count": 2135,
-      "visible_pixel_count": 1001,
+      "rgba_pixel_sha256": "6fd2139b4d13351dfa8e6c8e48fabae25390ecc0623c9b28867d1a1792db3b35",
+      "transparent_pixel_count": 2188,
+      "visible_pixel_count": 948,
       "near_duplicates": [],
       "holds": [],
       "file": "frames/frame-13.png"
@@ -306,17 +306,17 @@
       "name": "walk_4",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/walk_4.png",
-        "file_sha256": "7de29e972a2c87778f0322bfcfd64de229b5646c81fbf1b56de5425a5b9c15d9",
-        "bytes": 1730,
+        "file_sha256": "29c2ab97c0bd07ecb2f93ebb705bc3b5943549d5bd35d30fad8eafe74cae7278",
+        "bytes": 1710,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "5c0f2deee375c7d4e14fb602e0c597acf3f5cdee83e9a46cab3cd4932b4b1165",
-      "transparent_pixel_count": 2113,
-      "visible_pixel_count": 1023,
+      "rgba_pixel_sha256": "ce731be1fc9aedf234cf10ab9c12a801962a6bed30b5ff02541329dacacd29dc",
+      "transparent_pixel_count": 2165,
+      "visible_pixel_count": 971,
       "near_duplicates": [],
       "holds": [],
       "file": "frames/frame-14.png"
@@ -326,17 +326,17 @@
       "name": "walk_5",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/walk_5.png",
-        "file_sha256": "db4a1cc04955e83a0f8f4cc2a97015b7d9d1aa5e558ecfab3d74f4eccec4efcb",
-        "bytes": 1720,
+        "file_sha256": "5a4c8ea161f851c0298e065d267c6d8144bd91d9186585179b31e72a54ffcd04",
+        "bytes": 1653,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "20a83bd8f8945ed55bf630bc8fbc521e868013988c513b645f3419cbe6c5e751",
-      "transparent_pixel_count": 2143,
-      "visible_pixel_count": 993,
+      "rgba_pixel_sha256": "2866494640d1f5695cdab2079e9c522ac56f6cd9c06d2550b0e363c890fec5ff",
+      "transparent_pixel_count": 2184,
+      "visible_pixel_count": 952,
       "near_duplicates": [],
       "holds": [],
       "file": "frames/frame-15.png"
@@ -346,17 +346,17 @@
       "name": "walk_6",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/walk_6.png",
-        "file_sha256": "4d6e09e579991aeb43feb8c3ff913c19ad338f6fa4430771a9af2725b08f536e",
-        "bytes": 1651,
+        "file_sha256": "d7b2d598d22536ac75211e17aaaae5046f0d65c12fe1209e31535b514259edfb",
+        "bytes": 1717,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "32660254189274569858b38bf03ceb59ebfa6d18f532eaae5124f7758a0b640a",
-      "transparent_pixel_count": 2148,
-      "visible_pixel_count": 988,
+      "rgba_pixel_sha256": "3a2bd08b8bfd7ba35e22e774b6d6cff83d03f20ba143ef5f465a6a0dc62b3701",
+      "transparent_pixel_count": 2135,
+      "visible_pixel_count": 1001,
       "near_duplicates": [],
       "holds": [],
       "file": "frames/frame-16.png"
@@ -366,23 +366,183 @@
       "name": "walk_7",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/walk_7.png",
-        "file_sha256": "2d26326f996ab55edf6b87ca153e708820c75b764728367555eb3ebb1684d598",
-        "bytes": 1645,
+        "file_sha256": "b8fdbe968e1d3c153b7ebb4780ee42b7c94e4b1022611d9ae15bc7af0f0085e0",
+        "bytes": 1680,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "537476d67b280e6ac12c3160270bd64e73e587c5405009854884fd9b808e908c",
-      "transparent_pixel_count": 2113,
-      "visible_pixel_count": 1023,
+      "rgba_pixel_sha256": "92543a32e50bc124c476106abbe94724ca2e202e949305d0a8e759e95c113b3b",
+      "transparent_pixel_count": 2143,
+      "visible_pixel_count": 993,
       "near_duplicates": [],
       "holds": [],
       "file": "frames/frame-17.png"
     },
     {
       "index": 18,
+      "name": "walk_8",
+      "source": {
+        "path": "../../final_1x/kuro-neko-spirit/walk_8.png",
+        "file_sha256": "ebe5d12ab37e58e6c5efbbed52b776089badfbbb864d358e5d2ec3af77c1b315",
+        "bytes": 1752,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "12087dbf032de410d29348e22aab1ff87d05e24e033fb1fd2d3d675592506241",
+      "transparent_pixel_count": 2113,
+      "visible_pixel_count": 1023,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-18.png"
+    },
+    {
+      "index": 19,
+      "name": "walk_9",
+      "source": {
+        "path": "../../final_1x/kuro-neko-spirit/walk_9.png",
+        "file_sha256": "b9a36f70f2c160927366e8a0aed2ea21b46b4ecd422bcf1bcb111142d1b8f977",
+        "bytes": 1812,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "a0859263982cf0f7d55e297707c172ffc9e4a6257b52075b51afb6af64af79e0",
+      "transparent_pixel_count": 2143,
+      "visible_pixel_count": 993,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-19.png"
+    },
+    {
+      "index": 20,
+      "name": "walk_10",
+      "source": {
+        "path": "../../final_1x/kuro-neko-spirit/walk_10.png",
+        "file_sha256": "a65e3f9c0a72904da98fcf820cb8e21afbd25a496450b61c799cc9d86e771ed8",
+        "bytes": 1800,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "17b08b0088fa4a3f0ed0f02f9ba4698628701e35aba04a5bf89241da67b29bc6",
+      "transparent_pixel_count": 2144,
+      "visible_pixel_count": 992,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-20.png"
+    },
+    {
+      "index": 21,
+      "name": "walk_11",
+      "source": {
+        "path": "../../final_1x/kuro-neko-spirit/walk_11.png",
+        "file_sha256": "b111dd02e8cc67c7004e8d57842a7992cd0f32e88c6e1d3da9f589f7fc3399eb",
+        "bytes": 1784,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "482b967ed09e5e3b1b6b5349c988cafbc24951ecedd455a5105319129ac263cf",
+      "transparent_pixel_count": 2166,
+      "visible_pixel_count": 970,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-21.png"
+    },
+    {
+      "index": 22,
+      "name": "walk_12",
+      "source": {
+        "path": "../../final_1x/kuro-neko-spirit/walk_12.png",
+        "file_sha256": "208311d6598590f013a8d1de96e188ad2d2cae6e8b7e414ddf09d4c1d32c3418",
+        "bytes": 1730,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "5e3caba9ccaf00a9ad5beba0d41518209343c1bcf665b0b049a2233b1a1b2453",
+      "transparent_pixel_count": 2148,
+      "visible_pixel_count": 988,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-22.png"
+    },
+    {
+      "index": 23,
+      "name": "walk_13",
+      "source": {
+        "path": "../../final_1x/kuro-neko-spirit/walk_13.png",
+        "file_sha256": "6cb58aed9b04dfcaecc7a8b2a0705a175e0341bdc7770d214949d33c79b2976a",
+        "bytes": 1699,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "159aa7aa0447802f8a74094dbac752eb1b94c144acb226f2a18f806e5712d7f1",
+      "transparent_pixel_count": 2168,
+      "visible_pixel_count": 968,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-23.png"
+    },
+    {
+      "index": 24,
+      "name": "walk_14",
+      "source": {
+        "path": "../../final_1x/kuro-neko-spirit/walk_14.png",
+        "file_sha256": "5c8e5aff3efe2a007c6dac52f0c90a7da7fa1177ff8e9b1eb5b3357f055440c9",
+        "bytes": 1790,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "afe030b2d6d5e9a22eb66682a747dbeb5cddaf5f5ecd268c4d603c63ea0388c3",
+      "transparent_pixel_count": 2114,
+      "visible_pixel_count": 1022,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-24.png"
+    },
+    {
+      "index": 25,
+      "name": "walk_15",
+      "source": {
+        "path": "../../final_1x/kuro-neko-spirit/walk_15.png",
+        "file_sha256": "dc2fd35da4aba42f5f822c338eac6d88721ec09ddfe8b857e170723fd9496067",
+        "bytes": 1769,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "0566e40bfed08458fa018e56e29b3205d5e574c0435292fa3e00fc5e2da9452c",
+      "transparent_pixel_count": 2135,
+      "visible_pixel_count": 1001,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-25.png"
+    },
+    {
+      "index": 26,
       "name": "sleep_0",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/sleep_0.png",
@@ -399,10 +559,10 @@
       "visible_pixel_count": 880,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-18.png"
+      "file": "frames/frame-26.png"
     },
     {
-      "index": 19,
+      "index": 27,
       "name": "sleep_1",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/sleep_1.png",
@@ -419,10 +579,10 @@
       "visible_pixel_count": 910,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-19.png"
+      "file": "frames/frame-27.png"
     },
     {
-      "index": 20,
+      "index": 28,
       "name": "sleep_2",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/sleep_2.png",
@@ -439,10 +599,10 @@
       "visible_pixel_count": 914,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-20.png"
+      "file": "frames/frame-28.png"
     },
     {
-      "index": 21,
+      "index": 29,
       "name": "sleep_3",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/sleep_3.png",
@@ -459,10 +619,10 @@
       "visible_pixel_count": 883,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-21.png"
+      "file": "frames/frame-29.png"
     },
     {
-      "index": 22,
+      "index": 30,
       "name": "happy_0",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/happy_0.png",
@@ -481,10 +641,10 @@
         1
       ],
       "holds": [],
-      "file": "frames/frame-22.png"
+      "file": "frames/frame-30.png"
     },
     {
-      "index": 23,
+      "index": 31,
       "name": "happy_1",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/happy_1.png",
@@ -501,90 +661,50 @@
       "visible_pixel_count": 995,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-23.png"
+      "file": "frames/frame-31.png"
     },
     {
-      "index": 24,
+      "index": 32,
       "name": "happy_2",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/happy_2.png",
-        "file_sha256": "3c05b4074a733de50814b196ea46eac6b6590dec9c6dede55724a628432f0d35",
-        "bytes": 1831,
+        "file_sha256": "b740b3730d9297fb34255ab8617b7b70aab59ad0c31f9ff8252816aec016e3bd",
+        "bytes": 1873,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "4ac38231698199c1bb591972db89409e0877c34d0e9928fc9505e5dfa381aac3",
+      "rgba_pixel_sha256": "939a24fd9acdf147d7419facbfdbd73b4690b88df2ef7b71c79d950d8c666a63",
       "transparent_pixel_count": 2141,
       "visible_pixel_count": 995,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-24.png"
+      "file": "frames/frame-32.png"
     },
     {
-      "index": 25,
+      "index": 33,
       "name": "happy_3",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/happy_3.png",
-        "file_sha256": "e5f7bb6d92a581895dd252b1e19f0152a075b1d23edafc30df3189b438528fc1",
-        "bytes": 1868,
+        "file_sha256": "edd745a9ad04bef906bbdd8e0be2193c5e001e0af701b475e1ec26ba6a255c93",
+        "bytes": 1874,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "af4713f03f91efed85308fe28755f0a0538c353a42c7d83a8d524810e9b7c60c",
-      "transparent_pixel_count": 2141,
-      "visible_pixel_count": 995,
+      "rgba_pixel_sha256": "11e982140433ac3d849e214e9e14586fcca1ba463feb1382d73982b17e474d0f",
+      "transparent_pixel_count": 2149,
+      "visible_pixel_count": 987,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-25.png"
+      "file": "frames/frame-33.png"
     },
     {
-      "index": 26,
-      "name": "pet_0",
-      "source": {
-        "path": "../../final_1x/kuro-neko-spirit/pet_0.png",
-        "file_sha256": "e5d06a88119d70ccaf294c9851ae5d8ac84a085a1fc4bb01ed248d524a7488d2",
-        "bytes": 1781,
-        "size": [
-          56,
-          56
-        ],
-        "mode": "RGBA"
-      },
-      "rgba_pixel_sha256": "0cc9b4d9cf1e4a62ebc522949e8d1af71076188c7e08033e5feccf21c1fe4a14",
-      "transparent_pixel_count": 1885,
-      "visible_pixel_count": 1251,
-      "near_duplicates": [],
-      "holds": [],
-      "file": "frames/frame-26.png"
-    },
-    {
-      "index": 27,
-      "name": "pet_1",
-      "source": {
-        "path": "../../final_1x/kuro-neko-spirit/pet_1.png",
-        "file_sha256": "560773433f2fa81dc9e3bb22a79446424e6ec90f3943101dca8adbf110121d44",
-        "bytes": 1707,
-        "size": [
-          56,
-          56
-        ],
-        "mode": "RGBA"
-      },
-      "rgba_pixel_sha256": "b81d4a7543d90b03154d3cca5e0447c6b9f6b5a787f0c2351a2b29ca32418375",
-      "transparent_pixel_count": 1945,
-      "visible_pixel_count": 1191,
-      "near_duplicates": [],
-      "holds": [],
-      "file": "frames/frame-27.png"
-    },
-    {
-      "index": 28,
+      "index": 34,
       "name": "feed_0",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/feed_0.png",
@@ -601,10 +721,10 @@
       "visible_pixel_count": 1357,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-28.png"
+      "file": "frames/frame-34.png"
     },
     {
-      "index": 29,
+      "index": 35,
       "name": "feed_1",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/feed_1.png",
@@ -621,10 +741,10 @@
       "visible_pixel_count": 1353,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-29.png"
+      "file": "frames/frame-35.png"
     },
     {
-      "index": 30,
+      "index": 36,
       "name": "feed_2",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/feed_2.png",
@@ -641,10 +761,10 @@
       "visible_pixel_count": 1323,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-30.png"
+      "file": "frames/frame-36.png"
     },
     {
-      "index": 31,
+      "index": 37,
       "name": "feed_3",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/feed_3.png",
@@ -661,10 +781,50 @@
       "visible_pixel_count": 1316,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-31.png"
+      "file": "frames/frame-37.png"
     },
     {
-      "index": 32,
+      "index": 38,
+      "name": "pet_0",
+      "source": {
+        "path": "../../final_1x/kuro-neko-spirit/pet_0.png",
+        "file_sha256": "e5d06a88119d70ccaf294c9851ae5d8ac84a085a1fc4bb01ed248d524a7488d2",
+        "bytes": 1781,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "0cc9b4d9cf1e4a62ebc522949e8d1af71076188c7e08033e5feccf21c1fe4a14",
+      "transparent_pixel_count": 1885,
+      "visible_pixel_count": 1251,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-38.png"
+    },
+    {
+      "index": 39,
+      "name": "pet_1",
+      "source": {
+        "path": "../../final_1x/kuro-neko-spirit/pet_1.png",
+        "file_sha256": "560773433f2fa81dc9e3bb22a79446424e6ec90f3943101dca8adbf110121d44",
+        "bytes": 1707,
+        "size": [
+          56,
+          56
+        ],
+        "mode": "RGBA"
+      },
+      "rgba_pixel_sha256": "b81d4a7543d90b03154d3cca5e0447c6b9f6b5a787f0c2351a2b29ca32418375",
+      "transparent_pixel_count": 1945,
+      "visible_pixel_count": 1191,
+      "near_duplicates": [],
+      "holds": [],
+      "file": "frames/frame-39.png"
+    },
+    {
+      "index": 40,
       "name": "drag_0",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/drag_0.png",
@@ -681,10 +841,10 @@
       "visible_pixel_count": 741,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-32.png"
+      "file": "frames/frame-40.png"
     },
     {
-      "index": 33,
+      "index": 41,
       "name": "drag_1",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/drag_1.png",
@@ -701,10 +861,10 @@
       "visible_pixel_count": 726,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-33.png"
+      "file": "frames/frame-41.png"
     },
     {
-      "index": 34,
+      "index": 42,
       "name": "fall_0",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/fall_0.png",
@@ -721,10 +881,10 @@
       "visible_pixel_count": 869,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-34.png"
+      "file": "frames/frame-42.png"
     },
     {
-      "index": 35,
+      "index": 43,
       "name": "fall_1",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/fall_1.png",
@@ -741,10 +901,10 @@
       "visible_pixel_count": 839,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-35.png"
+      "file": "frames/frame-43.png"
     },
     {
-      "index": 36,
+      "index": 44,
       "name": "land_0",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/land_0.png",
@@ -761,27 +921,27 @@
       "visible_pixel_count": 716,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-36.png"
+      "file": "frames/frame-44.png"
     },
     {
-      "index": 37,
+      "index": 45,
       "name": "land_1",
       "source": {
         "path": "../../final_1x/kuro-neko-spirit/land_1.png",
-        "file_sha256": "0fc3c05846749c4baced6e728a5cad323dd9e4bf39fbd39b7ff0077daf394dbf",
-        "bytes": 1646,
+        "file_sha256": "816de18f075a187c96f2a80602e3f909967d0aa78bf9ad244a1feb78e4179491",
+        "bytes": 1738,
         "size": [
           56,
           56
         ],
         "mode": "RGBA"
       },
-      "rgba_pixel_sha256": "2c995679d6b04d4249eba8a619f1b59fcffbcc98bfe69e2cee0752b100155ed3",
-      "transparent_pixel_count": 2327,
-      "visible_pixel_count": 809,
+      "rgba_pixel_sha256": "bd34c676895608dad33f2cc36b8bb48cb2f32d8c4cd1295485adea05d2d32575",
+      "transparent_pixel_count": 2182,
+      "visible_pixel_count": 954,
       "near_duplicates": [],
       "holds": [],
-      "file": "frames/frame-37.png"
+      "file": "frames/frame-45.png"
     }
   ],
   "clips": {
@@ -854,15 +1014,15 @@
       "holds": [],
       "seam": {
         "frames": 10,
-        "seam": 5.663186,
-        "adjacent_median": 24.845265,
-        "adjacent_p95": 30.041327,
-        "adjacent_max": 30.755102,
-        "seam_over_median": 0.227938,
-        "seam_over_p95": 0.188513,
+        "seam": 5.576451,
+        "adjacent_median": 24.844388,
+        "adjacent_p95": 29.993511,
+        "adjacent_max": 30.748645,
+        "seam_over_median": 0.224455,
+        "seam_over_p95": 0.185922,
         "method": "premultiplied RGBA mean absolute difference (0-255); seam = last -> first",
-        "adjacent_mean": 23.400749,
-        "wrap_ratio": 0.242009
+        "adjacent_mean": 23.396728,
+        "wrap_ratio": 0.238343
       },
       "preview": {
         "file": "clips/clip-00.webp",
@@ -955,79 +1115,79 @@
         "alpha_and_visible_rgb_exact": true,
         "hidden_rgb_guaranteed": false,
         "lossless": true,
-        "file_sha256": "a88f7a64d7ee483c2f8a9f64e994b63c7c814908fbb84e6142219f3f4a9759b2",
+        "file_sha256": "071e4553280d7d51f13fca8cd929ea9ef81d26bc7657184906e33de206456d88",
         "scale": 2
       },
       "transitions": [
         {
           "from_position": 0,
           "to_position": 1,
-          "premultiplied_rgb_mae": 5.854805,
+          "premultiplied_rgb_mae": 5.859269,
           "alpha_mae": 13.904656,
           "changed_visible_pixels": 596
         },
         {
           "from_position": 1,
           "to_position": 2,
-          "premultiplied_rgb_mae": 14.856399,
+          "premultiplied_rgb_mae": 14.847045,
           "alpha_mae": 48.056441,
-          "changed_visible_pixels": 1251
+          "changed_visible_pixels": 1213
         },
         {
           "from_position": 2,
           "to_position": 3,
-          "premultiplied_rgb_mae": 17.778168,
+          "premultiplied_rgb_mae": 17.769558,
           "alpha_mae": 69.685906,
-          "changed_visible_pixels": 1135
+          "changed_visible_pixels": 1133
         },
         {
           "from_position": 3,
           "to_position": 4,
-          "premultiplied_rgb_mae": 15.725872,
+          "premultiplied_rgb_mae": 15.724703,
           "alpha_mae": 52.203444,
           "changed_visible_pixels": 1041
         },
         {
           "from_position": 4,
           "to_position": 5,
-          "premultiplied_rgb_mae": 17.688137,
+          "premultiplied_rgb_mae": 17.682823,
           "alpha_mae": 61.554528,
-          "changed_visible_pixels": 1098
+          "changed_visible_pixels": 1095
         },
         {
           "from_position": 5,
           "to_position": 6,
-          "premultiplied_rgb_mae": 10.722789,
+          "premultiplied_rgb_mae": 10.839817,
           "alpha_mae": 28.541135,
-          "changed_visible_pixels": 771
+          "changed_visible_pixels": 775
         },
         {
           "from_position": 6,
           "to_position": 7,
-          "premultiplied_rgb_mae": 16.455996,
+          "premultiplied_rgb_mae": 16.309525,
           "alpha_mae": 66.514668,
-          "changed_visible_pixels": 1146
+          "changed_visible_pixels": 1143
         },
         {
           "from_position": 7,
           "to_position": 8,
-          "premultiplied_rgb_mae": 13.107887,
+          "premultiplied_rgb_mae": 13.11065,
           "alpha_mae": 51.308992,
           "changed_visible_pixels": 987
         },
         {
           "from_position": 8,
           "to_position": 9,
-          "premultiplied_rgb_mae": 17.836098,
+          "premultiplied_rgb_mae": 17.834503,
           "alpha_mae": 60.578763,
-          "changed_visible_pixels": 1158
+          "changed_visible_pixels": 1157
         }
       ],
       "last_to_first": {
         "applies_to_playback": true,
-        "premultiplied_rgb_mae": 5.084396,
+        "premultiplied_rgb_mae": 4.96875,
         "alpha_mae": 7.399554,
-        "changed_visible_pixels": 1102
+        "changed_visible_pixels": 969
       }
     },
     "walk": {
@@ -1039,7 +1199,15 @@
         14,
         15,
         16,
-        17
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
       ],
       "duration_ms": [
         117,
@@ -1049,15 +1217,31 @@
         116,
         117,
         117,
-        116
+        116,
+        117,
+        117,
+        116,
+        117,
+        117,
+        116,
+        117,
+        117
       ],
       "loop": true,
-      "total_duration_ms": 933,
+      "total_duration_ms": 1867,
       "nominal_fps": 8.571428571428571,
-      "average_fps": 8.57449088960343,
+      "average_fps": 8.56989823245849,
       "loop_policy": "cycle",
       "timing_source": "ticks",
       "ticks": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
         7,
         7,
         7,
@@ -1081,26 +1265,34 @@
           7,
           7,
           7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
           7
         ],
         "zero_tick_positions": [],
         "even": true,
-        "cycle_ticks": 55.98,
+        "cycle_ticks": 112.02,
         "cycle_aligned": false,
         "method": "cumulative integer-ms frame boundaries rounded half-up to the nearest tick"
       },
       "holds": [],
       "seam": {
-        "frames": 8,
-        "seam": 7.745297,
-        "adjacent_median": 8.560029,
-        "adjacent_p95": 10.23416,
-        "adjacent_max": 10.776547,
-        "seam_over_median": 0.904821,
-        "seam_over_p95": 0.756808,
+        "frames": 16,
+        "seam": 3.525112,
+        "adjacent_median": 5.518654,
+        "adjacent_p95": 8.710714,
+        "adjacent_max": 8.824777,
+        "seam_over_median": 0.638763,
+        "seam_over_p95": 0.404687,
         "method": "premultiplied RGBA mean absolute difference (0-255); seam = last -> first",
-        "adjacent_mean": 8.482883,
-        "wrap_ratio": 0.91305
+        "adjacent_mean": 5.904533,
+        "wrap_ratio": 0.597018
       },
       "preview": {
         "file": "clips/clip-01.webp",
@@ -1168,82 +1360,202 @@
             "clip_positions": [
               7
             ]
+          },
+          {
+            "index": 8,
+            "start_ms": 933,
+            "duration_ms": 117,
+            "clip_positions": [
+              8
+            ]
+          },
+          {
+            "index": 9,
+            "start_ms": 1050,
+            "duration_ms": 117,
+            "clip_positions": [
+              9
+            ]
+          },
+          {
+            "index": 10,
+            "start_ms": 1167,
+            "duration_ms": 116,
+            "clip_positions": [
+              10
+            ]
+          },
+          {
+            "index": 11,
+            "start_ms": 1283,
+            "duration_ms": 117,
+            "clip_positions": [
+              11
+            ]
+          },
+          {
+            "index": 12,
+            "start_ms": 1400,
+            "duration_ms": 117,
+            "clip_positions": [
+              12
+            ]
+          },
+          {
+            "index": 13,
+            "start_ms": 1517,
+            "duration_ms": 116,
+            "clip_positions": [
+              13
+            ]
+          },
+          {
+            "index": 14,
+            "start_ms": 1633,
+            "duration_ms": 117,
+            "clip_positions": [
+              14
+            ]
+          },
+          {
+            "index": 15,
+            "start_ms": 1750,
+            "duration_ms": 117,
+            "clip_positions": [
+              15
+            ]
           }
         ],
-        "decoded_frame_count": 8,
-        "total_duration_ms": 933,
+        "decoded_frame_count": 16,
+        "total_duration_ms": 1867,
         "native_loop_count": 0,
         "timeline_verified": true,
         "alpha_and_visible_rgb_exact": true,
         "hidden_rgb_guaranteed": false,
         "lossless": true,
-        "file_sha256": "0fdca44cd42750cfd2c880e43230c21a633393e329d682cb85acb7b5d0788360",
+        "file_sha256": "f5cc89f3885a92cff49ae6acfc92ba25d8b8eef2274252027207145e2822bfab",
         "scale": 2
       },
       "transitions": [
         {
           "from_position": 0,
           "to_position": 1,
-          "premultiplied_rgb_mae": 6.076424,
-          "alpha_mae": 17.645089,
-          "changed_visible_pixels": 578
+          "premultiplied_rgb_mae": 2.972683,
+          "alpha_mae": 10.652105,
+          "changed_visible_pixels": 373
         },
         {
           "from_position": 1,
           "to_position": 2,
-          "premultiplied_rgb_mae": 5.50085,
-          "alpha_mae": 17.23852,
-          "changed_visible_pixels": 581
+          "premultiplied_rgb_mae": 4.005315,
+          "alpha_mae": 8.537946,
+          "changed_visible_pixels": 438
         },
         {
           "from_position": 2,
           "to_position": 3,
-          "premultiplied_rgb_mae": 5.450361,
-          "alpha_mae": 17.889031,
-          "changed_visible_pixels": 509
+          "premultiplied_rgb_mae": 2.513605,
+          "alpha_mae": 10.896046,
+          "changed_visible_pixels": 412
         },
         {
           "from_position": 3,
           "to_position": 4,
-          "premultiplied_rgb_mae": 3.256059,
-          "alpha_mae": 12.359694,
-          "changed_visible_pixels": 424
+          "premultiplied_rgb_mae": 5.72162,
+          "alpha_mae": 17.482462,
+          "changed_visible_pixels": 597
         },
         {
           "from_position": 4,
           "to_position": 5,
-          "premultiplied_rgb_mae": 7.213117,
-          "alpha_mae": 21.466837,
-          "changed_visible_pixels": 652
+          "premultiplied_rgb_mae": 5.048682,
+          "alpha_mae": 13.416773,
+          "changed_visible_pixels": 515
         },
         {
           "from_position": 5,
           "to_position": 6,
-          "premultiplied_rgb_mae": 6.017963,
+          "premultiplied_rgb_mae": 5.884673,
           "alpha_mae": 17.645089,
-          "changed_visible_pixels": 594
+          "changed_visible_pixels": 593
         },
         {
           "from_position": 6,
           "to_position": 7,
-          "premultiplied_rgb_mae": 5.354273,
-          "alpha_mae": 16.669324,
-          "changed_visible_pixels": 505
+          "premultiplied_rgb_mae": 4.404549,
+          "alpha_mae": 12.197066,
+          "changed_visible_pixels": 496
+        },
+        {
+          "from_position": 7,
+          "to_position": 8,
+          "premultiplied_rgb_mae": 4.656569,
+          "alpha_mae": 14.961735,
+          "changed_visible_pixels": 545
+        },
+        {
+          "from_position": 8,
+          "to_position": 9,
+          "premultiplied_rgb_mae": 3.756377,
+          "alpha_mae": 13.335459,
+          "changed_visible_pixels": 445
+        },
+        {
+          "from_position": 9,
+          "to_position": 10,
+          "premultiplied_rgb_mae": 4.429528,
+          "alpha_mae": 10.001594,
+          "changed_visible_pixels": 493
+        },
+        {
+          "from_position": 10,
+          "to_position": 11,
+          "premultiplied_rgb_mae": 3.484906,
+          "alpha_mae": 8.294005,
+          "changed_visible_pixels": 417
+        },
+        {
+          "from_position": 11,
+          "to_position": 12,
+          "premultiplied_rgb_mae": 2.938988,
+          "alpha_mae": 9.920281,
+          "changed_visible_pixels": 392
+        },
+        {
+          "from_position": 12,
+          "to_position": 13,
+          "premultiplied_rgb_mae": 3.334502,
+          "alpha_mae": 11.383929,
+          "changed_visible_pixels": 367
+        },
+        {
+          "from_position": 13,
+          "to_position": 14,
+          "premultiplied_rgb_mae": 3.563563,
+          "alpha_mae": 11.383929,
+          "changed_visible_pixels": 409
+        },
+        {
+          "from_position": 14,
+          "to_position": 15,
+          "premultiplied_rgb_mae": 2.205782,
+          "alpha_mae": 7.399554,
+          "changed_visible_pixels": 298
         }
       ],
       "last_to_first": {
         "applies_to_playback": true,
-        "premultiplied_rgb_mae": 5.095876,
-        "alpha_mae": 15.693559,
-        "changed_visible_pixels": 551
+        "premultiplied_rgb_mae": 2.179422,
+        "alpha_mae": 7.562181,
+        "changed_visible_pixels": 343
       }
     },
     "sleep": {
       "frames": [
-        18,
-        19,
-        20,
-        21
+        26,
+        27,
+        28,
+        29
       ],
       "duration_ms": [
         450,
@@ -1371,10 +1683,10 @@
     },
     "happy": {
       "frames": [
-        22,
-        23,
-        24,
-        25
+        30,
+        31,
+        32,
+        33
       ],
       "duration_ms": [
         117,
@@ -1455,7 +1767,7 @@
         "alpha_and_visible_rgb_exact": true,
         "hidden_rgb_guaranteed": false,
         "lossless": true,
-        "file_sha256": "7914bbc4886c2454e62b70f5a7d582326ad1eb2873454d56a75cdba2cf07bba8",
+        "file_sha256": "d131c6d18783e5a41ece65f3a7caca9248a39527e7136cd29bff4faa39da8036",
         "scale": 2
       },
       "transitions": [
@@ -1469,29 +1781,29 @@
         {
           "from_position": 1,
           "to_position": 2,
-          "premultiplied_rgb_mae": 5.695684,
-          "alpha_mae": 12.359694,
-          "changed_visible_pixels": 535
+          "premultiplied_rgb_mae": 6.164966,
+          "alpha_mae": 14.799107,
+          "changed_visible_pixels": 572
         },
         {
           "from_position": 2,
           "to_position": 3,
-          "premultiplied_rgb_mae": 8.965774,
-          "alpha_mae": 23.093112,
-          "changed_visible_pixels": 710
+          "premultiplied_rgb_mae": 9.363946,
+          "alpha_mae": 25.857781,
+          "changed_visible_pixels": 741
         }
       ],
       "last_to_first": {
         "applies_to_playback": false,
-        "premultiplied_rgb_mae": 11.701637,
-        "alpha_mae": 36.591199,
-        "changed_visible_pixels": 1089
+        "premultiplied_rgb_mae": 11.260841,
+        "alpha_mae": 34.639668,
+        "changed_visible_pixels": 1070
       }
     },
     "pet": {
       "frames": [
-        26,
-        27
+        38,
+        39
       ],
       "duration_ms": [
         267,
@@ -1584,10 +1896,10 @@
     },
     "feed": {
       "frames": [
-        28,
-        29,
-        30,
-        31
+        34,
+        35,
+        36,
+        37
       ],
       "duration_ms": [
         450,
@@ -1703,8 +2015,8 @@
     },
     "drag": {
       "frames": [
-        32,
-        33
+        40,
+        41
       ],
       "duration_ms": [
         183,
@@ -1797,8 +2109,8 @@
     },
     "fall": {
       "frames": [
-        34,
-        35
+        42,
+        43
       ],
       "duration_ms": [
         200,
@@ -1891,8 +2203,8 @@
     },
     "land": {
       "frames": [
-        36,
-        37
+        44,
+        45
       ],
       "duration_ms": [
         117,
@@ -1951,23 +2263,23 @@
         "alpha_and_visible_rgb_exact": true,
         "hidden_rgb_guaranteed": false,
         "lossless": true,
-        "file_sha256": "6a35c02646bbc2957ac518ad4ae4d5e16427fa30648803acdae491fb212bbefb",
+        "file_sha256": "f3e1b2c4ee8a767bea22ef633383e1b1d9ed3d3e830fc27a43deddb115b74fef",
         "scale": 2
       },
       "transitions": [
         {
           "from_position": 0,
           "to_position": 1,
-          "premultiplied_rgb_mae": 10.95642,
-          "alpha_mae": 30.330038,
-          "changed_visible_pixels": 687
+          "premultiplied_rgb_mae": 12.577594,
+          "alpha_mae": 39.518495,
+          "changed_visible_pixels": 804
         }
       ],
       "last_to_first": {
         "applies_to_playback": false,
-        "premultiplied_rgb_mae": 10.95642,
-        "alpha_mae": 30.330038,
-        "changed_visible_pixels": 687
+        "premultiplied_rgb_mae": 12.577594,
+        "alpha_mae": 39.518495,
+        "changed_visible_pixels": 804
       }
     }
   },
@@ -1983,8 +2295,8 @@
     "near_duplicate_pairs": [
       [
         1,
-        22,
-        0.3669
+        30,
+        0.5217
       ]
     ],
     "tick_hz": 60,
@@ -1997,7 +2309,7 @@
     "requested_scale": 2,
     "annotated_with_shared_root": true,
     "not_a_runtime_atlas": true,
-    "file_sha256": "1ee1d1f1ed381648dcc8694609e958d116707518c1836ddceae84014bfe72741"
+    "file_sha256": "95717ac85cdeee1e813903400d04c287c370e300cfeb20a49a9fad82e7fe70c6"
   },
   "review": {
     "scale": 2,
@@ -2025,7 +2337,7 @@
           "dark",
           "checker"
         ],
-        "positions_shown": 8,
+        "positions_shown": 16,
         "truncated": false
       },
       "sleep": {
@@ -2109,7 +2421,7 @@
       "walk": {
         "file": "review/onion-01.png",
         "background": "checker",
-        "positions_shown": 8,
+        "positions_shown": 16,
         "truncated": false
       },
       "sleep": {
@@ -2201,7 +2513,7 @@
         },
         {
           "clip": "sleep",
-          "frame": 18,
+          "frame": 26,
           "anchor_screen_x": 320,
           "rows": [
             [
@@ -2218,7 +2530,7 @@
         },
         {
           "clip": "happy",
-          "frame": 22,
+          "frame": 30,
           "anchor_screen_x": 448,
           "rows": [
             [
@@ -2235,7 +2547,7 @@
         },
         {
           "clip": "pet",
-          "frame": 26,
+          "frame": 38,
           "anchor_screen_x": 576,
           "rows": [
             [
@@ -2252,7 +2564,7 @@
         },
         {
           "clip": "feed",
-          "frame": 28,
+          "frame": 34,
           "anchor_screen_x": 704,
           "rows": [
             [
@@ -2269,7 +2581,7 @@
         },
         {
           "clip": "drag",
-          "frame": 32,
+          "frame": 40,
           "anchor_screen_x": 64,
           "rows": [
             [
@@ -2286,7 +2598,7 @@
         },
         {
           "clip": "fall",
-          "frame": 34,
+          "frame": 42,
           "anchor_screen_x": 192,
           "rows": [
             [
@@ -2303,7 +2615,7 @@
         },
         {
           "clip": "land",
-          "frame": 36,
+          "frame": 44,
           "anchor_screen_x": 320,
           "rows": [
             [
@@ -2344,7 +2656,7 @@
       {
         "id": "png_byte_copy",
         "status": "pass",
-        "value": 38,
+        "value": 46,
         "threshold": null
       },
       {
@@ -2387,48 +2699,48 @@
     "inputs": [
       {
         "path": "../../kuro-neko-spirit-clips-manifest.json",
-        "sha256": "07792ca215f4a2eab0aa6ba0fcca540b09b1de0c1cd40978a0a84ceff5d47d04",
-        "bytes": 5865
+        "sha256": "b477756ad7b0ff629cdde3467cca3611fa7210e1a677ff5562a3ba4db5099ed8",
+        "bytes": 6787
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/idle_0.png",
-        "sha256": "9e353150d9801d1a32c40a43a1409caa12a099167902995b0479009067d13cbe",
-        "bytes": 2009
+        "sha256": "41f7804453210e38f5c1cc18f84ad4dfe7cf0fe3e6c59c2c18baf6a440f9cead",
+        "bytes": 2053
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/idle_1.png",
-        "sha256": "ada1b6cd2e2c9b88db2da052b1ebe3c4d6cb699fa2ceae422177960ca942602d",
-        "bytes": 2113
+        "sha256": "2e3206108c9905d94e95bcd8637a52645e9de1c20bb36c08db1f9669c2a4ace3",
+        "bytes": 2168
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/idle_2.png",
-        "sha256": "5962568294035b0e4948d486ca6f70df04aba004519dea9b9d244cfb0a8ac916",
-        "bytes": 1518
+        "sha256": "59ba5d9484f38c59e8a6f29b3a47b70c12f5724d72d138b760ef9802e8ac1568",
+        "bytes": 1538
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/idle_3.png",
-        "sha256": "1ea504abcbe22e696dddcdd6efd9b81a124a52a86b4583d67a882a4a41ab5584",
-        "bytes": 1678
+        "sha256": "daec55f3b77b51895f9cb565faaa6cfbea830a74ee8f7534b76b910d6865386a",
+        "bytes": 1687
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/idle_4.png",
-        "sha256": "9975abf6796334eec04772fbd0142568e67921f28bc5f5d39795538187a6ccf1",
+        "sha256": "299faa1e7e99c2710e385c29e1b14685f100bac2794cbd2d7f5e788e72c9c43a",
         "bytes": 1524
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/idle_5.png",
-        "sha256": "bc44c3ccaaba3934abbb939b8c50610e6a1ea149d9270ab0c7c68c2dc18a998c",
-        "bytes": 1456
+        "sha256": "98025f3a867c28606d6334702bb37a79d98eb1aa0cd4052c4e131c6f715c77ae",
+        "bytes": 1492
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/idle_6.png",
-        "sha256": "32966f8dd2ae238426c854948f059821531d37842df4dcf76ad2f6793c3e52a5",
-        "bytes": 1677
+        "sha256": "b3819dca0857b5e018fcc0707384d27d407b5be62eca25520cee979f588a1fb3",
+        "bytes": 1656
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/idle_7.png",
-        "sha256": "b0f22e4a245868045581daec12fa230e58d0c450cf208aa5b3eaa9c79791f94d",
-        "bytes": 1549
+        "sha256": "f05d5f6e8638850eceebee7b66f583099b32438acb3b2b83bb2e159478a85abf",
+        "bytes": 1555
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/idle_8.png",
@@ -2437,48 +2749,88 @@
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/idle_9.png",
-        "sha256": "40133fb36c773bebc8458dd36d454bac61815cd79593e9a2b71c5ed3edc7fc39",
-        "bytes": 1776
+        "sha256": "e73ae298d13f790b919e801e424f45b99ebfcb47096ac910a25ab3029a422f57",
+        "bytes": 1777
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/walk_0.png",
-        "sha256": "e905571411bad469071122212bfa4aa2b748da91955335a90868d1f34b16e07f",
-        "bytes": 1701
+        "sha256": "1596443c86afdd92eee226057f231d19bdd6285929e8bf0d8fa0543634cf6a9e",
+        "bytes": 1781
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/walk_1.png",
-        "sha256": "ee546ca3ee64e3ed84f31e50c6e940c7f1d41cfc16df1e3973e4aa27a11e16f3",
-        "bytes": 1670
+        "sha256": "7d0f3de12adf489c7564c19f48e49999d02d6a5ee5b0185cf254fe28bbce3c82",
+        "bytes": 1729
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/walk_2.png",
-        "sha256": "df0850f70b9a4ee8ec94ef105271c5aa3664b752f5b12991df109d50fbeba719",
-        "bytes": 1686
+        "sha256": "9bd1ec5cb112ea13adae0402eb66cbb57f14035522ef5a972a4f0d00f81438a7",
+        "bytes": 1738
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/walk_3.png",
-        "sha256": "2b478f1ce1861d4eefabb532196bc7ecfc70fc1b27f75817b8399c5e803566cc",
-        "bytes": 1715
+        "sha256": "7da616772c685f28f8296626d00ff682642716725203fd58f14ffc96f9d9f426",
+        "bytes": 1686
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/walk_4.png",
-        "sha256": "7de29e972a2c87778f0322bfcfd64de229b5646c81fbf1b56de5425a5b9c15d9",
-        "bytes": 1730
+        "sha256": "29c2ab97c0bd07ecb2f93ebb705bc3b5943549d5bd35d30fad8eafe74cae7278",
+        "bytes": 1710
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/walk_5.png",
-        "sha256": "db4a1cc04955e83a0f8f4cc2a97015b7d9d1aa5e558ecfab3d74f4eccec4efcb",
-        "bytes": 1720
+        "sha256": "5a4c8ea161f851c0298e065d267c6d8144bd91d9186585179b31e72a54ffcd04",
+        "bytes": 1653
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/walk_6.png",
-        "sha256": "4d6e09e579991aeb43feb8c3ff913c19ad338f6fa4430771a9af2725b08f536e",
-        "bytes": 1651
+        "sha256": "d7b2d598d22536ac75211e17aaaae5046f0d65c12fe1209e31535b514259edfb",
+        "bytes": 1717
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/walk_7.png",
-        "sha256": "2d26326f996ab55edf6b87ca153e708820c75b764728367555eb3ebb1684d598",
-        "bytes": 1645
+        "sha256": "b8fdbe968e1d3c153b7ebb4780ee42b7c94e4b1022611d9ae15bc7af0f0085e0",
+        "bytes": 1680
+      },
+      {
+        "path": "../../final_1x/kuro-neko-spirit/walk_8.png",
+        "sha256": "ebe5d12ab37e58e6c5efbbed52b776089badfbbb864d358e5d2ec3af77c1b315",
+        "bytes": 1752
+      },
+      {
+        "path": "../../final_1x/kuro-neko-spirit/walk_9.png",
+        "sha256": "b9a36f70f2c160927366e8a0aed2ea21b46b4ecd422bcf1bcb111142d1b8f977",
+        "bytes": 1812
+      },
+      {
+        "path": "../../final_1x/kuro-neko-spirit/walk_10.png",
+        "sha256": "a65e3f9c0a72904da98fcf820cb8e21afbd25a496450b61c799cc9d86e771ed8",
+        "bytes": 1800
+      },
+      {
+        "path": "../../final_1x/kuro-neko-spirit/walk_11.png",
+        "sha256": "b111dd02e8cc67c7004e8d57842a7992cd0f32e88c6e1d3da9f589f7fc3399eb",
+        "bytes": 1784
+      },
+      {
+        "path": "../../final_1x/kuro-neko-spirit/walk_12.png",
+        "sha256": "208311d6598590f013a8d1de96e188ad2d2cae6e8b7e414ddf09d4c1d32c3418",
+        "bytes": 1730
+      },
+      {
+        "path": "../../final_1x/kuro-neko-spirit/walk_13.png",
+        "sha256": "6cb58aed9b04dfcaecc7a8b2a0705a175e0341bdc7770d214949d33c79b2976a",
+        "bytes": 1699
+      },
+      {
+        "path": "../../final_1x/kuro-neko-spirit/walk_14.png",
+        "sha256": "5c8e5aff3efe2a007c6dac52f0c90a7da7fa1177ff8e9b1eb5b3357f055440c9",
+        "bytes": 1790
+      },
+      {
+        "path": "../../final_1x/kuro-neko-spirit/walk_15.png",
+        "sha256": "dc2fd35da4aba42f5f822c338eac6d88721ec09ddfe8b857e170723fd9496067",
+        "bytes": 1769
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/sleep_0.png",
@@ -2512,23 +2864,13 @@
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/happy_2.png",
-        "sha256": "3c05b4074a733de50814b196ea46eac6b6590dec9c6dede55724a628432f0d35",
-        "bytes": 1831
+        "sha256": "b740b3730d9297fb34255ab8617b7b70aab59ad0c31f9ff8252816aec016e3bd",
+        "bytes": 1873
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/happy_3.png",
-        "sha256": "e5f7bb6d92a581895dd252b1e19f0152a075b1d23edafc30df3189b438528fc1",
-        "bytes": 1868
-      },
-      {
-        "path": "../../final_1x/kuro-neko-spirit/pet_0.png",
-        "sha256": "e5d06a88119d70ccaf294c9851ae5d8ac84a085a1fc4bb01ed248d524a7488d2",
-        "bytes": 1781
-      },
-      {
-        "path": "../../final_1x/kuro-neko-spirit/pet_1.png",
-        "sha256": "560773433f2fa81dc9e3bb22a79446424e6ec90f3943101dca8adbf110121d44",
-        "bytes": 1707
+        "sha256": "edd745a9ad04bef906bbdd8e0be2193c5e001e0af701b475e1ec26ba6a255c93",
+        "bytes": 1874
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/feed_0.png",
@@ -2549,6 +2891,16 @@
         "path": "../../final_1x/kuro-neko-spirit/feed_3.png",
         "sha256": "cd2da5e433448f57987dc3d854134e3411c5c9597568c7233bf86f021e4a5277",
         "bytes": 2240
+      },
+      {
+        "path": "../../final_1x/kuro-neko-spirit/pet_0.png",
+        "sha256": "e5d06a88119d70ccaf294c9851ae5d8ac84a085a1fc4bb01ed248d524a7488d2",
+        "bytes": 1781
+      },
+      {
+        "path": "../../final_1x/kuro-neko-spirit/pet_1.png",
+        "sha256": "560773433f2fa81dc9e3bb22a79446424e6ec90f3943101dca8adbf110121d44",
+        "bytes": 1707
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/drag_0.png",
@@ -2577,50 +2929,50 @@
       },
       {
         "path": "../../final_1x/kuro-neko-spirit/land_1.png",
-        "sha256": "0fc3c05846749c4baced6e728a5cad323dd9e4bf39fbd39b7ff0077daf394dbf",
-        "bytes": 1646
+        "sha256": "816de18f075a187c96f2a80602e3f909967d0aa78bf9ad244a1feb78e4179491",
+        "bytes": 1738
       }
     ],
     "outputs": [
       {
         "path": "frames/frame-00.png",
-        "sha256": "9e353150d9801d1a32c40a43a1409caa12a099167902995b0479009067d13cbe",
-        "bytes": 2009
+        "sha256": "41f7804453210e38f5c1cc18f84ad4dfe7cf0fe3e6c59c2c18baf6a440f9cead",
+        "bytes": 2053
       },
       {
         "path": "frames/frame-01.png",
-        "sha256": "ada1b6cd2e2c9b88db2da052b1ebe3c4d6cb699fa2ceae422177960ca942602d",
-        "bytes": 2113
+        "sha256": "2e3206108c9905d94e95bcd8637a52645e9de1c20bb36c08db1f9669c2a4ace3",
+        "bytes": 2168
       },
       {
         "path": "frames/frame-02.png",
-        "sha256": "5962568294035b0e4948d486ca6f70df04aba004519dea9b9d244cfb0a8ac916",
-        "bytes": 1518
+        "sha256": "59ba5d9484f38c59e8a6f29b3a47b70c12f5724d72d138b760ef9802e8ac1568",
+        "bytes": 1538
       },
       {
         "path": "frames/frame-03.png",
-        "sha256": "1ea504abcbe22e696dddcdd6efd9b81a124a52a86b4583d67a882a4a41ab5584",
-        "bytes": 1678
+        "sha256": "daec55f3b77b51895f9cb565faaa6cfbea830a74ee8f7534b76b910d6865386a",
+        "bytes": 1687
       },
       {
         "path": "frames/frame-04.png",
-        "sha256": "9975abf6796334eec04772fbd0142568e67921f28bc5f5d39795538187a6ccf1",
+        "sha256": "299faa1e7e99c2710e385c29e1b14685f100bac2794cbd2d7f5e788e72c9c43a",
         "bytes": 1524
       },
       {
         "path": "frames/frame-05.png",
-        "sha256": "bc44c3ccaaba3934abbb939b8c50610e6a1ea149d9270ab0c7c68c2dc18a998c",
-        "bytes": 1456
+        "sha256": "98025f3a867c28606d6334702bb37a79d98eb1aa0cd4052c4e131c6f715c77ae",
+        "bytes": 1492
       },
       {
         "path": "frames/frame-06.png",
-        "sha256": "32966f8dd2ae238426c854948f059821531d37842df4dcf76ad2f6793c3e52a5",
-        "bytes": 1677
+        "sha256": "b3819dca0857b5e018fcc0707384d27d407b5be62eca25520cee979f588a1fb3",
+        "bytes": 1656
       },
       {
         "path": "frames/frame-07.png",
-        "sha256": "b0f22e4a245868045581daec12fa230e58d0c450cf208aa5b3eaa9c79791f94d",
-        "bytes": 1549
+        "sha256": "f05d5f6e8638850eceebee7b66f583099b32438acb3b2b83bb2e159478a85abf",
+        "bytes": 1555
       },
       {
         "path": "frames/frame-08.png",
@@ -2629,158 +2981,198 @@
       },
       {
         "path": "frames/frame-09.png",
-        "sha256": "40133fb36c773bebc8458dd36d454bac61815cd79593e9a2b71c5ed3edc7fc39",
-        "bytes": 1776
+        "sha256": "e73ae298d13f790b919e801e424f45b99ebfcb47096ac910a25ab3029a422f57",
+        "bytes": 1777
       },
       {
         "path": "frames/frame-10.png",
-        "sha256": "e905571411bad469071122212bfa4aa2b748da91955335a90868d1f34b16e07f",
-        "bytes": 1701
+        "sha256": "1596443c86afdd92eee226057f231d19bdd6285929e8bf0d8fa0543634cf6a9e",
+        "bytes": 1781
       },
       {
         "path": "frames/frame-11.png",
-        "sha256": "ee546ca3ee64e3ed84f31e50c6e940c7f1d41cfc16df1e3973e4aa27a11e16f3",
-        "bytes": 1670
+        "sha256": "7d0f3de12adf489c7564c19f48e49999d02d6a5ee5b0185cf254fe28bbce3c82",
+        "bytes": 1729
       },
       {
         "path": "frames/frame-12.png",
-        "sha256": "df0850f70b9a4ee8ec94ef105271c5aa3664b752f5b12991df109d50fbeba719",
-        "bytes": 1686
+        "sha256": "9bd1ec5cb112ea13adae0402eb66cbb57f14035522ef5a972a4f0d00f81438a7",
+        "bytes": 1738
       },
       {
         "path": "frames/frame-13.png",
-        "sha256": "2b478f1ce1861d4eefabb532196bc7ecfc70fc1b27f75817b8399c5e803566cc",
-        "bytes": 1715
+        "sha256": "7da616772c685f28f8296626d00ff682642716725203fd58f14ffc96f9d9f426",
+        "bytes": 1686
       },
       {
         "path": "frames/frame-14.png",
-        "sha256": "7de29e972a2c87778f0322bfcfd64de229b5646c81fbf1b56de5425a5b9c15d9",
-        "bytes": 1730
+        "sha256": "29c2ab97c0bd07ecb2f93ebb705bc3b5943549d5bd35d30fad8eafe74cae7278",
+        "bytes": 1710
       },
       {
         "path": "frames/frame-15.png",
-        "sha256": "db4a1cc04955e83a0f8f4cc2a97015b7d9d1aa5e558ecfab3d74f4eccec4efcb",
-        "bytes": 1720
+        "sha256": "5a4c8ea161f851c0298e065d267c6d8144bd91d9186585179b31e72a54ffcd04",
+        "bytes": 1653
       },
       {
         "path": "frames/frame-16.png",
-        "sha256": "4d6e09e579991aeb43feb8c3ff913c19ad338f6fa4430771a9af2725b08f536e",
-        "bytes": 1651
+        "sha256": "d7b2d598d22536ac75211e17aaaae5046f0d65c12fe1209e31535b514259edfb",
+        "bytes": 1717
       },
       {
         "path": "frames/frame-17.png",
-        "sha256": "2d26326f996ab55edf6b87ca153e708820c75b764728367555eb3ebb1684d598",
-        "bytes": 1645
+        "sha256": "b8fdbe968e1d3c153b7ebb4780ee42b7c94e4b1022611d9ae15bc7af0f0085e0",
+        "bytes": 1680
       },
       {
         "path": "frames/frame-18.png",
+        "sha256": "ebe5d12ab37e58e6c5efbbed52b776089badfbbb864d358e5d2ec3af77c1b315",
+        "bytes": 1752
+      },
+      {
+        "path": "frames/frame-19.png",
+        "sha256": "b9a36f70f2c160927366e8a0aed2ea21b46b4ecd422bcf1bcb111142d1b8f977",
+        "bytes": 1812
+      },
+      {
+        "path": "frames/frame-20.png",
+        "sha256": "a65e3f9c0a72904da98fcf820cb8e21afbd25a496450b61c799cc9d86e771ed8",
+        "bytes": 1800
+      },
+      {
+        "path": "frames/frame-21.png",
+        "sha256": "b111dd02e8cc67c7004e8d57842a7992cd0f32e88c6e1d3da9f589f7fc3399eb",
+        "bytes": 1784
+      },
+      {
+        "path": "frames/frame-22.png",
+        "sha256": "208311d6598590f013a8d1de96e188ad2d2cae6e8b7e414ddf09d4c1d32c3418",
+        "bytes": 1730
+      },
+      {
+        "path": "frames/frame-23.png",
+        "sha256": "6cb58aed9b04dfcaecc7a8b2a0705a175e0341bdc7770d214949d33c79b2976a",
+        "bytes": 1699
+      },
+      {
+        "path": "frames/frame-24.png",
+        "sha256": "5c8e5aff3efe2a007c6dac52f0c90a7da7fa1177ff8e9b1eb5b3357f055440c9",
+        "bytes": 1790
+      },
+      {
+        "path": "frames/frame-25.png",
+        "sha256": "dc2fd35da4aba42f5f822c338eac6d88721ec09ddfe8b857e170723fd9496067",
+        "bytes": 1769
+      },
+      {
+        "path": "frames/frame-26.png",
         "sha256": "b3902f875de0ffa463d25b85a9ed509e262c8fb51201425f0e3ee6dd46a70f2c",
         "bytes": 1312
       },
       {
-        "path": "frames/frame-19.png",
+        "path": "frames/frame-27.png",
         "sha256": "c0b44ab3879d8592d2aa6e5871c56b3cc7ae1a206ea0ee79b70ac76c5b7001e2",
         "bytes": 1376
       },
       {
-        "path": "frames/frame-20.png",
+        "path": "frames/frame-28.png",
         "sha256": "f539fe402fb2b2074300e52cd71303a72ef9fdc6fc36ef5caa3d085df37a9791",
         "bytes": 1384
       },
       {
-        "path": "frames/frame-21.png",
+        "path": "frames/frame-29.png",
         "sha256": "20f8e77d7c1fd62a4c8f829772403f357deef2445081cec51f04f86430a2747a",
         "bytes": 1332
       },
       {
-        "path": "frames/frame-22.png",
+        "path": "frames/frame-30.png",
         "sha256": "8644b77e71c74becb8bb52e673b11261eef2d7d8d2a04d91507003f53e73767c",
         "bytes": 1853
       },
       {
-        "path": "frames/frame-23.png",
+        "path": "frames/frame-31.png",
         "sha256": "9036220a9580955469d863bbca48228d96818e6d397f7f96961c791541c4ad97",
         "bytes": 1912
       },
       {
-        "path": "frames/frame-24.png",
-        "sha256": "3c05b4074a733de50814b196ea46eac6b6590dec9c6dede55724a628432f0d35",
-        "bytes": 1831
+        "path": "frames/frame-32.png",
+        "sha256": "b740b3730d9297fb34255ab8617b7b70aab59ad0c31f9ff8252816aec016e3bd",
+        "bytes": 1873
       },
       {
-        "path": "frames/frame-25.png",
-        "sha256": "e5f7bb6d92a581895dd252b1e19f0152a075b1d23edafc30df3189b438528fc1",
-        "bytes": 1868
+        "path": "frames/frame-33.png",
+        "sha256": "edd745a9ad04bef906bbdd8e0be2193c5e001e0af701b475e1ec26ba6a255c93",
+        "bytes": 1874
       },
       {
-        "path": "frames/frame-26.png",
-        "sha256": "e5d06a88119d70ccaf294c9851ae5d8ac84a085a1fc4bb01ed248d524a7488d2",
-        "bytes": 1781
-      },
-      {
-        "path": "frames/frame-27.png",
-        "sha256": "560773433f2fa81dc9e3bb22a79446424e6ec90f3943101dca8adbf110121d44",
-        "bytes": 1707
-      },
-      {
-        "path": "frames/frame-28.png",
+        "path": "frames/frame-34.png",
         "sha256": "d3035c276df0866f4db0713a9354e493f7463a71373af7ca2422c19283501429",
         "bytes": 1905
       },
       {
-        "path": "frames/frame-29.png",
+        "path": "frames/frame-35.png",
         "sha256": "d2d26925c61ae76ae719701b314b97350ff55704ed733750f397dc7b4dab7dc1",
         "bytes": 2049
       },
       {
-        "path": "frames/frame-30.png",
+        "path": "frames/frame-36.png",
         "sha256": "578f15646836d908ebfd01f4182266093238dfb9960160078cdd9b8538e32fb8",
         "bytes": 2024
       },
       {
-        "path": "frames/frame-31.png",
+        "path": "frames/frame-37.png",
         "sha256": "cd2da5e433448f57987dc3d854134e3411c5c9597568c7233bf86f021e4a5277",
         "bytes": 2240
       },
       {
-        "path": "frames/frame-32.png",
+        "path": "frames/frame-38.png",
+        "sha256": "e5d06a88119d70ccaf294c9851ae5d8ac84a085a1fc4bb01ed248d524a7488d2",
+        "bytes": 1781
+      },
+      {
+        "path": "frames/frame-39.png",
+        "sha256": "560773433f2fa81dc9e3bb22a79446424e6ec90f3943101dca8adbf110121d44",
+        "bytes": 1707
+      },
+      {
+        "path": "frames/frame-40.png",
         "sha256": "126de8940be44c27487383167dd8d068298f6e16152314fa068d39f70499c616",
         "bytes": 1339
       },
       {
-        "path": "frames/frame-33.png",
+        "path": "frames/frame-41.png",
         "sha256": "29cfe7eb44774b8f9d9333c8b267dff8ed59f8588b2513a04f4134bac5335df6",
         "bytes": 1404
       },
       {
-        "path": "frames/frame-34.png",
+        "path": "frames/frame-42.png",
         "sha256": "de8b6e03706a5cccccefbc03446b52f4bb28f71186bde9fd1b27cff6797d3e8f",
         "bytes": 1537
       },
       {
-        "path": "frames/frame-35.png",
+        "path": "frames/frame-43.png",
         "sha256": "667136a93c2a5c14c6866cd5153d7d79998ef82c830baed12fcfda83fe5aa5f6",
         "bytes": 1767
       },
       {
-        "path": "frames/frame-36.png",
+        "path": "frames/frame-44.png",
         "sha256": "92d845dd5b65d0e5f2a681b319b81868c3ca9d7fd844284b427b4ebe2b5f8e21",
         "bytes": 1262
       },
       {
-        "path": "frames/frame-37.png",
-        "sha256": "0fc3c05846749c4baced6e728a5cad323dd9e4bf39fbd39b7ff0077daf394dbf",
-        "bytes": 1646
+        "path": "frames/frame-45.png",
+        "sha256": "816de18f075a187c96f2a80602e3f909967d0aa78bf9ad244a1feb78e4179491",
+        "bytes": 1738
       },
       {
         "path": "clips/clip-00.webp",
-        "sha256": "a88f7a64d7ee483c2f8a9f64e994b63c7c814908fbb84e6142219f3f4a9759b2",
-        "bytes": 8448
+        "sha256": "071e4553280d7d51f13fca8cd929ea9ef81d26bc7657184906e33de206456d88",
+        "bytes": 8500
       },
       {
         "path": "clips/clip-01.webp",
-        "sha256": "0fdca44cd42750cfd2c880e43230c21a633393e329d682cb85acb7b5d0788360",
-        "bytes": 7022
+        "sha256": "f5cc89f3885a92cff49ae6acfc92ba25d8b8eef2274252027207145e2822bfab",
+        "bytes": 14432
       },
       {
         "path": "clips/clip-02.webp",
@@ -2789,8 +3181,8 @@
       },
       {
         "path": "clips/clip-03.webp",
-        "sha256": "7914bbc4886c2454e62b70f5a7d582326ad1eb2873454d56a75cdba2cf07bba8",
-        "bytes": 3850
+        "sha256": "d131c6d18783e5a41ece65f3a7caca9248a39527e7136cd29bff4faa39da8036",
+        "bytes": 3854
       },
       {
         "path": "clips/clip-04.webp",
@@ -2814,108 +3206,108 @@
       },
       {
         "path": "clips/clip-08.webp",
-        "sha256": "6a35c02646bbc2957ac518ad4ae4d5e16427fa30648803acdae491fb212bbefb",
-        "bytes": 1522
+        "sha256": "f3e1b2c4ee8a767bea22ef633383e1b1d9ed3d3e830fc27a43deddb115b74fef",
+        "bytes": 1570
       },
       {
         "path": "contact-sheet.png",
-        "sha256": "1ee1d1f1ed381648dcc8694609e958d116707518c1836ddceae84014bfe72741",
-        "bytes": 96996
+        "sha256": "95717ac85cdeee1e813903400d04c287c370e300cfeb20a49a9fad82e7fe70c6",
+        "bytes": 115197
       },
       {
         "path": "review/filmstrip-00.png",
-        "sha256": "daa16d3a16fe5887044d9fad5d39a6ecb1535a4142698533232554aae272ed11",
-        "bytes": 86569
+        "sha256": "f56440e98800b0ef1ad63ddfac164f489cc81ef9492683206ddb5951038d0f6a",
+        "bytes": 86829
       },
       {
         "path": "review/onion-00.png",
-        "sha256": "ebd5a3160f5c7cab49b019cd0ed2dbf04b2e036d9f7afe52bb27f3f18f510be1",
-        "bytes": 33532
+        "sha256": "5149cc6e4208cba1956c77bdc332812e04767fe54dd2f7c401a3a684c1b347fb",
+        "bytes": 33612
       },
       {
         "path": "review/filmstrip-01.png",
-        "sha256": "d32dbfa4e747b73bef90e6eda4a3490ef3873bf0362ed2b1057ae1526af94165",
-        "bytes": 55425
+        "sha256": "ceafdad8cc9eb4be2bd012fce8bc70d1839db295cf2c1b302e8170d4b5b2a388",
+        "bytes": 97699
       },
       {
         "path": "review/onion-01.png",
-        "sha256": "9671b6f6bea47331595824f8664be0ad67b069661eee98e6d435664d181b2d6f",
-        "bytes": 21973
+        "sha256": "2fcc56b1dc2014834ad327303a4cac8865e9984cfc09ab3a329d37907a8513fc",
+        "bytes": 38910
       },
       {
         "path": "review/filmstrip-02.png",
-        "sha256": "33cac08cf1f03705eeced722b56baf9806acb42c0d20770aafe214f8ecdb553a",
-        "bytes": 24091
+        "sha256": "11127852554f8d60361eab5ee8ef99938cd6c3f5ad4ac880bc44fd474874d54f",
+        "bytes": 24117
       },
       {
         "path": "review/onion-02.png",
-        "sha256": "2c2e73c2fc5da7432b0bc5bcb3f5298a058d183fbf5247a3c9ddb1891798738f",
-        "bytes": 8242
+        "sha256": "b6bd499a1279a145ebf35594284feba0a5aa57c5bd0d460e8bfd4c033239528f",
+        "bytes": 8548
       },
       {
         "path": "review/filmstrip-03.png",
-        "sha256": "b46bf43084a5ee65f0d39beb23479e7359d0d2fb2627338d47b0127ed1461288",
-        "bytes": 36082
+        "sha256": "0e939405f534f9adce8499af49a1c5766a53fbad3f3d60d8597f32c65e09d155",
+        "bytes": 36374
       },
       {
         "path": "review/onion-03.png",
-        "sha256": "af05755c60e61b761919d89d777f7b9f74685f40a8d5aae629bad93112393c10",
-        "bytes": 14062
+        "sha256": "4777455ae127483cb17d2834c39168cffa91cc23155896ed9d1cce005387c6ce",
+        "bytes": 13933
       },
       {
         "path": "review/filmstrip-04.png",
-        "sha256": "c352d52f7dbf3a2670c7fe56139ee53448c20fdfa0491cb1423182280c1dfec7",
-        "bytes": 24176
+        "sha256": "1c55c6c7bc600b04dd8ecf77f249eaf424d9d46b5a3e435b3a19b9d2d9f19540",
+        "bytes": 25658
       },
       {
         "path": "review/onion-04.png",
-        "sha256": "dae2c4c3d31d41bac115ac559d2d727b904155922065b9ac4880ababf26a3dcb",
-        "bytes": 8641
+        "sha256": "be15409bc391e608a79042a3f5548d35ce1b234579df1743af40f8d213281dd6",
+        "bytes": 8757
       },
       {
         "path": "review/filmstrip-05.png",
-        "sha256": "9e1e80131efc7a418a1b44b1490758cafeec3b1c7e967270f6c726d5d9414aa2",
-        "bytes": 39614
+        "sha256": "62fee499765b4d42b030d3d8dd10b623fbaf1291ff5429ab7abd6ff89656b41d",
+        "bytes": 39047
       },
       {
         "path": "review/onion-05.png",
-        "sha256": "99e865e8558915d1ce85e9219f8f1338efa6b0d12727cb334e817dc19ae2798c",
-        "bytes": 13682
+        "sha256": "2d0d83bd89b09a8e48b932b756ae10281b6c5003ebdbcd7ed2741341c0152813",
+        "bytes": 13807
       },
       {
         "path": "review/filmstrip-06.png",
-        "sha256": "4f79c9e14fa0317ac045520fb0ebed0cc011e9d9fbbdf8cd1bab28fa0f5c25c2",
-        "bytes": 22037
+        "sha256": "bf72b5af76ab7e89013d21edc4401124e2b26ab87a7f9cdc1fec74e417479265",
+        "bytes": 21630
       },
       {
         "path": "review/onion-06.png",
-        "sha256": "6b96fd73dc1d30bbc3c15ea98fe28628d550591e3c3cf2f29650220eb9081fb9",
-        "bytes": 7846
+        "sha256": "2365e2dabd5855f6797f38abf6eeab13a22d6e872c97293067d70bfc81f7069e",
+        "bytes": 7644
       },
       {
         "path": "review/filmstrip-07.png",
-        "sha256": "9d75a7c2add50da2f8a1352d177329cfc10c94ee71001222e7c092f16c0799c0",
-        "bytes": 23583
+        "sha256": "0b49dd60596ce3adce9268421f33ed52fe1d0d7cc11726582c5072457ef08433",
+        "bytes": 23204
       },
       {
         "path": "review/onion-07.png",
-        "sha256": "9d8097635d37ebcaa318cfdc5d90213c1f53183aac4fc26265414e7d05a56d25",
-        "bytes": 8766
+        "sha256": "1d2d1a07150f2bdc3afdc9a7f225a7fe9e53b93c309f969a546d05cc3e27ddb9",
+        "bytes": 8761
       },
       {
         "path": "review/filmstrip-08.png",
-        "sha256": "73b698cf88f0e37b80119a5b34e19ecd98bbe9aaf43986dfb3c5f982d1183f3b",
-        "bytes": 22997
+        "sha256": "0abbde8b74f9da9398c73d7a732c5a8973cce10a06f8636c30c07fd41ce04056",
+        "bytes": 23251
       },
       {
         "path": "review/onion-08.png",
-        "sha256": "eaea21c04899edad8f8c63aa6164deaec7fb568de841e82c1b3fc13d44b0a084",
-        "bytes": 8322
+        "sha256": "28f4d9fc28ea57de41fbb97b21ccf3000ecfc5c6dc47c110ee0bbc47f95c4d91",
+        "bytes": 8203
       },
       {
         "path": "review/turn-test.png",
-        "sha256": "de87cf3dd116819389d399585fae3b215d5156aa9652128084ff15a5eb4c36af",
-        "bytes": 51095
+        "sha256": "f06742823c44e7d23455a316adf86d2970731401fd2b4bf28ca715ac2e75b4c1",
+        "bytes": 51391
       }
     ],
     "tool": {

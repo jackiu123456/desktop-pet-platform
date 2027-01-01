@@ -79,8 +79,17 @@ def _pill_bubble_points(
 class DesktopPetApp:
     """Interactive desktop pet window supporting 2D roaming, anchored idle, and themed chat."""
 
-    MOTION_TICK_MS = 16  # ~60 FPS smooth position updates
+    MOTION_TICK_MS = 8  # ~120 FPS smooth position & trajectory updates
+    FX_TICK_MS = 8  # ~120 FPS floating particle glide
     SLEEP_PERIOD_CHOICES_MIN = (5, 10, 15)
+    RARE_IDLE_DELAYS: dict[str, dict[int, int]] = {
+        # Kuro: 8-frame parabolic backflip (crouch -> aerial flip -> land squash & sit)
+        "kuro-neko-spirit": {2: 125, 3: 95, 4: 90, 5: 115, 6: 90, 7: 85, 8: 135, 9: 210},
+        # Mochi: 8-frame belly-up rollover (bow -> side -> belly wiggle -> spring wag & sit)
+        "mochi-shiba": {2: 135, 3: 115, 4: 145, 5: 220, 6: 125, 7: 130, 8: 160, 9: 220},
+        # Yuzu: 8-frame citrus toss & nose boop (tilt -> pop -> nose balance -> catch on head)
+        "yuzu-capybara": {2: 140, 3: 115, 4: 120, 5: 150, 6: 140, 7: 240, 8: 150, 9: 220},
+    }
 
     def __init__(
         self,
@@ -151,6 +160,10 @@ class DesktopPetApp:
             self.current_pet = self.pet_map[saved_pet_id]
         else:
             self.current_pet = self.pets[0]
+        if master_app is None:
+            self._last_picked_pet_id: str | None = (
+                self.current_pet.id if (self._remember_pet_enabled or isinstance(saved_pet_id, str)) else None
+            )
 
         self.root.overrideredirect(True)
         self.root.attributes("-topmost", True)
@@ -192,7 +205,7 @@ class DesktopPetApp:
         self.fullness = 80
         now = time.monotonic()
         self.last_interaction = now
-        self._behavior_until = now + 2.2
+        self._behavior_until = now + 4.5
         self._last_idle_chat = now
         self._last_rare_idle = now
         self._rare_idle_count = 0
@@ -212,7 +225,7 @@ class DesktopPetApp:
         self._last_motion_ts = now
         self._cached_work_area: tuple[int, int, int, int] | None = None
         self._work_area_ts = 0.0
-        self._desktop_shortcut_created = False
+        self._last_geom_pos: tuple[int, int] | None = None
 
         self.bubble_menu = BubbleMenu(self.root, lambda: get_work_area(self.root))
 
@@ -282,7 +295,7 @@ class DesktopPetApp:
                 "auto_sleep_min": hub.auto_sleep_min,
             }
             if hub._remember_pet_enabled:
-                payload["last_pet"] = hub.current_pet.id
+                payload["last_pet"] = hub._last_picked_pet_id or hub.current_pet.id
             elif isinstance(existing.get("last_pet"), str):
                 payload["last_pet"] = existing["last_pet"]
             if hub._desktop_shortcut_created or bool(existing.get("desktop_shortcut_created", False)):
@@ -344,6 +357,9 @@ class DesktopPetApp:
         raw_x = int(round(self._pet_cx - win_w / 2.0))
         raw_y = int(round(self._pet_bottom_y - win_h))
         cx, cy = clamp_position(raw_x, raw_y, win_w, win_h, work_area)
+        if self._last_geom_pos != (cx, cy):
+            self._last_geom_pos = (cx, cy)
+            self._last_geom_pos = (cx, cy)
         self.root.geometry(f"+{cx}+{cy}")
 
     def _stop_motion(self, new_state: str = "idle") -> None:
@@ -526,6 +542,7 @@ class DesktopPetApp:
         self._pet_cx, self._pet_bottom_y = self._clamp_anchor(
             cx + win_w / 2.0, float(cy + win_h)
         )
+        self._last_geom_pos = (cx, cy)
         self.root.geometry(f"+{cx}+{cy}")
         if self.state == "sleep":
             self.wake_up()
@@ -641,6 +658,8 @@ class DesktopPetApp:
                     win._apply_pet(old_pet, announce=False)
                     break
             self._apply_pet(self.pet_map[pet_id], announce=True)
+            hub = self._hub()
+            hub._last_picked_pet_id = pet_id
             self._behavior_until = time.monotonic() + 2.2
             self._reschedule_animation(self._current_anim_delay())
             self._save_settings()
@@ -690,6 +709,7 @@ class DesktopPetApp:
             clicked_pet = self.current_pet
             if hub.current_pet.id != clicked_pet.id:
                 hub._apply_pet(clicked_pet, announce=False)
+            hub._last_picked_pet_id = clicked_pet.id
         for comp in list(hub.companions):
             comp._destroy_window_only()
         hub.companions.clear()
@@ -905,13 +925,14 @@ class DesktopPetApp:
     def _animate_fx(self, item: int, step: int) -> None:
         if item not in self._fx_items:
             return
-        if step >= 14:
+        if step >= 96:
             self._remove_fx(item)
             return
         try:
             if step > 0:
-                self.canvas.move(item, 0, -1.1 * self.scale)
-            self.root.after(55, lambda i=item, s=step + 1: self._animate_fx(i, s))
+                ease = max(0.05, 0.24 * (1.0 - step / 110.0))
+                self.canvas.move(item, 0, -ease * self.scale)
+            self.root.after(self.FX_TICK_MS, lambda i=item, s=step + 1: self._animate_fx(i, s))
         except tk.TclError:
             self._remove_fx(item)
 
@@ -951,12 +972,10 @@ class DesktopPetApp:
             if self.frame_index == 1:
                 return 1100  # Gentle blink/smile
             if len(idle_frames) >= 6:
-                if self.current_pet.id == "kuro-neko-spirit":
-                    # Smooth 8-frame backflip: crouch (idle_2) -> aerial flip (idle_3..7) -> land/sit (idle_8..9)
-                    return {2: 125, 3: 95, 4: 90, 5: 115, 6: 90, 7: 85, 8: 135, 9: 210}.get(
-                        self.frame_index, 120
-                    )
-                # Smooth 4-frame screen interaction: ready -> leap -> hold press -> land
+                custom_delays = self.RARE_IDLE_DELAYS.get(self.current_pet.id)
+                if custom_delays is not None:
+                    return custom_delays.get(self.frame_index, 140)
+                # Smooth 4-frame screen interaction fallback: ready -> leap -> hold press -> land
                 if self.frame_index == 4:
                     return 750
                 return 140
@@ -981,6 +1000,8 @@ class DesktopPetApp:
             return max(80, behavior.frame_interval_ms)
         if self.state == "pet":
             return 260
+        if self.state == "walk":
+            return max(80, behavior.frame_interval_ms)
         if self.state == "feed":
             feed_frames = self.current_pet.sprites.get("feed") or []
             if len(feed_frames) >= 4:
@@ -1088,11 +1109,11 @@ class DesktopPetApp:
         self._schedule_next_animation(self._current_anim_delay())
 
     def _tick_motion(self) -> None:
-        """Smooth ~60 FPS dt-normalized walking & gravity fall/land; stays still when stopped."""
+        """Smooth ~120 FPS dt-normalized walking, backflip & gravity fall/land; stays still when stopped."""
         now = time.monotonic()
         elapsed = now - self._last_motion_ts
         self._last_motion_ts = now
-        dt = (self.MOTION_TICK_MS / 1000.0) if elapsed < 0.004 else min(0.045, elapsed)
+        dt = (self.MOTION_TICK_MS / 1000.0) if elapsed < 0.002 else min(0.045, elapsed)
         scale30 = dt / 0.033
 
         w_left, _, w_right, w_bottom = self._get_work_area()
@@ -1139,7 +1160,11 @@ class DesktopPetApp:
                     self._reschedule_animation(self._current_anim_delay())
 
             if self.state == "walk" and self.vx != 0.0:
-                next_cx = self._pet_cx + self.vx * scale30
+                speed_scale = 1.0
+                if self._walk_target is not None:
+                    tx, _ = self._walk_target
+                    speed_scale = max(0.45, min(1.0, abs(tx - self._pet_cx) / 22.0))
+                next_cx = self._pet_cx + self.vx * scale30 * speed_scale
                 if next_cx <= min_cx:
                     next_cx = min_cx
                     self.vx = abs(self.vx)
@@ -1155,7 +1180,7 @@ class DesktopPetApp:
                     tx, _ = self._walk_target
                     if abs(tx - self._pet_cx) <= max(8.0, abs(self.vx) + 2.0):
                         self._stop_motion("idle")
-                        self._behavior_until = time.monotonic() + random.uniform(4.5, 9.0)
+                        self._behavior_until = time.monotonic() + random.uniform(9.0, 16.0)
                         self._redraw()
                         self._reschedule_animation(self._current_anim_delay())
 
@@ -1208,14 +1233,14 @@ class DesktopPetApp:
                 self._start_walk()
             elif self.state in ("happy", "pet", "feed", "walk"):
                 self._stop_motion("idle")
-                self._behavior_until = now + random.uniform(4.5, 9.0)
+                self._behavior_until = now + random.uniform(9.0, 16.0)
                 self._redraw()
                 self._reschedule_animation(self._current_anim_delay())
             else:
                 if random.random() < self.current_pet.behavior.move_chance:
                     self._start_walk()
                 else:
-                    self._behavior_until = now + random.uniform(4.5, 8.5)
+                    self._behavior_until = now + random.uniform(7.5, 13.0)
                     if now - self._last_idle_chat >= 30.0:
                         self._last_idle_chat = now
                         self.show_bubble(random.choice(self._pet_quotes("idle")))
@@ -1304,6 +1329,8 @@ class DesktopPetApp:
             self._destroy_window_only()
             return
 
+        if self._remember_pet_enabled:
+            self._save_settings()
         for comp in list(self.companions):
             comp._destroy_window_only()
         self.companions.clear()

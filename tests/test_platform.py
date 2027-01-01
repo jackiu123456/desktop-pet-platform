@@ -162,12 +162,33 @@ class PetPlatformTests(unittest.TestCase):
                 self.assertNotEqual(app.frame_index, 2)
 
             app.switch_pet("mochi-shiba")
-            app.frame_index = 4
-            self.assertEqual(app._current_anim_delay(), 750)
+            app.frame_index = 2
+            mochi_seq = [app.frame_index]
+            mochi_delays = [app._current_anim_delay()]
+            for _ in range(8):
+                app._advance_idle_frame()
+                mochi_seq.append(app.frame_index)
+                mochi_delays.append(app._current_anim_delay())
+            self.assertEqual(mochi_seq, [2, 3, 4, 5, 6, 7, 8, 9, 0])
+            self.assertEqual(mochi_delays[:8], [135, 115, 145, 220, 125, 130, 160, 220])
+            self.assertIsNone(app._backflip_start_ts)
+
+            app.switch_pet("yuzu-capybara")
+            app.frame_index = 2
+            yuzu_seq = [app.frame_index]
+            yuzu_delays = [app._current_anim_delay()]
+            for _ in range(8):
+                app._advance_idle_frame()
+                yuzu_seq.append(app.frame_index)
+                yuzu_delays.append(app._current_anim_delay())
+            self.assertEqual(yuzu_seq, [2, 3, 4, 5, 6, 7, 8, 9, 0])
+            self.assertEqual(yuzu_delays[:8], [140, 115, 120, 150, 140, 240, 150, 220])
         finally:
             app.quit()
 
-    def test_8_frame_walk_and_115ms_delay(self) -> None:
+    def test_16_frame_walk_and_115ms_delay(self) -> None:
+        from PIL import Image
+        import numpy as np
         from pet_platform.models import _sprite_sort_key
         from pet_platform.window import DesktopPetApp
 
@@ -176,15 +197,26 @@ class PetPlatformTests(unittest.TestCase):
         pets, errors = discover_pets(pets_dir)
         self.assertEqual(errors, [])
         for p in pets:
-            expected_idle = 10 if p.id == "kuro-neko-spirit" else 6
-            self.assertEqual(len(p.sprites["idle"]), expected_idle)
-            self.assertEqual(len(p.sprites["walk"]), 8)
+            self.assertEqual(len(p.sprites["idle"]), 10)
+            self.assertEqual(len(p.sprites["walk"]), 16)
             self.assertEqual(len(p.sprites["sleep"]), 4)
             self.assertEqual(len(p.sprites["fall"]), 2)
             self.assertEqual(len(p.sprites["land"]), 2)
             self.assertEqual(len(p.sprites["pet"]), 2)
             self.assertEqual(len(p.sprites["feed"]), 4)
-            self.assertEqual([f.name for f in p.sprites["walk"]], [f"walk_{i}.png" for i in range(8)])
+            self.assertEqual([f.name for f in p.sprites["walk"]], [f"walk_{i}.png" for i in range(16)])
+            # Guard against blank horizontal cut seams across every sprite frame
+            for st_files in p.sprites.values():
+                for sp_path in st_files:
+                    with Image.open(sp_path) as im:
+                        arr = np.array(im.convert("RGBA"))
+                    ys, _ = np.where(arr[:, :, 3] > 0)
+                    counts = [int((arr[y, :, 3] > 0).sum()) for y in range(int(ys.min()), int(ys.max()) + 1)]
+                    for i in range(1, len(counts) - 1):
+                        self.assertFalse(
+                            counts[i] == 0 and counts[i - 1] >= 40 and counts[i + 1] >= 40,
+                            f"Blank horizontal seam detected in {sp_path}",
+                        )
 
         app = DesktopPetApp(pets_dir, initial_pet_id="kuro-neko-spirit")
         try:
@@ -211,9 +243,10 @@ class PetPlatformTests(unittest.TestCase):
             app.root.update()
             self.assertEqual((app._pet_cx, app._pet_bottom_y), (cx0, by0))
 
-            # Walking moves across the desktop; stopping zeroes velocity and holds spot.
+            # ~120 FPS motion cadence (8ms ticks): 10 ticks ~= 80ms walk distance
+            self.assertEqual(app.MOTION_TICK_MS, 8)
             app._start_walk()
-            for _ in range(5):
+            for _ in range(10):
                 app._tick_motion()
             self.assertGreater(abs(app._pet_cx - cx0), 3.0)
             self.assertEqual(app._pet_bottom_y, by0)
@@ -221,7 +254,7 @@ class PetPlatformTests(unittest.TestCase):
             app._stop_motion("idle")
             sx, sy = app._pet_cx, app._pet_bottom_y
             self.assertEqual((app.vx, app.vy), (0.0, 0.0))
-            for _ in range(5):
+            for _ in range(10):
                 app._tick_motion()
             self.assertEqual((app._pet_cx, app._pet_bottom_y), (sx, sy))
         finally:
@@ -240,7 +273,7 @@ class PetPlatformTests(unittest.TestCase):
 
             wa = get_work_area(app.root)
             app._pet_bottom_y = wa[3] - 20.0
-            for _ in range(5):
+            for _ in range(10):
                 app._tick_motion()
             self.assertEqual(app._pet_bottom_y, float(wa[3]))
         finally:
@@ -333,7 +366,7 @@ class PetPlatformTests(unittest.TestCase):
             # Subsequent walk must actually move instead of walking in place
             cx_drop, by_drop = app._pet_cx, app._pet_bottom_y
             app._start_walk()
-            for _ in range(5):
+            for _ in range(10):
                 app._tick_motion()
             self.assertGreater(abs(app._pet_cx - cx_drop), 3.0)
 
@@ -367,7 +400,7 @@ class PetPlatformTests(unittest.TestCase):
             self.assertEqual(app.state, "fall")
 
             # Fall smoothly until touchdown on the black taskbar
-            for _ in range(220):
+            for _ in range(350):
                 app._tick_motion()
                 if app._pet_bottom_y >= float(wa[3]):
                     break
@@ -523,6 +556,28 @@ class PetPlatformTests(unittest.TestCase):
                 self.assertEqual(len(app2.all_pet_windows()), 1)
             finally:
                 app2.quit()
+
+            # Simulate picking a pet on a companion window while multiple pets are active
+            app3 = DesktopPetApp(pets_dir, remember_pet=True, settings_path=settings_file)
+            try:
+                app3.summon_all_pets(announce=False)
+                comp = app3.companions[0]
+                comp.switch_pet("mochi-shiba")
+                saved3 = json.loads(settings_file.read_text(encoding="utf-8"))
+                self.assertEqual(saved3["last_pet"], "mochi-shiba")
+            finally:
+                app3.quit()
+
+            app4 = DesktopPetApp(pets_dir, remember_pet=True, settings_path=settings_file)
+            try:
+                self.assertEqual(app4.current_pet.id, "mochi-shiba")
+                self.assertEqual(len(app4.all_pet_windows()), 1)
+            finally:
+                app4.quit()
+
+            # start_pet.bat must not override saved last_pet with --pet
+            bat_text = (Path(__file__).resolve().parent.parent / "start_pet.bat").read_text(encoding="utf-8")
+            self.assertNotIn("--pet kuro-neko-spirit", bat_text)
 
     def test_create_desktop_shortcut_in_temp_desktop(self) -> None:
         import sys
