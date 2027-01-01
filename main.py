@@ -1,4 +1,4 @@
-"""CLI and GUI entry point for the Python Desktop Pet Platform."""
+"""CLI and GUI entry point for Pet me."""
 
 from __future__ import annotations
 
@@ -48,7 +48,7 @@ def cmd_validate(pets_dir: Path) -> int:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Python Desktop Pet Platform")
+    parser = argparse.ArgumentParser(description="Pet me")
     parser.add_argument("--pets-dir", type=Path, default=default_pets_dir())
     parser.add_argument("--pet", type=str, default=None, help="Pet ID to launch")
     parser.add_argument("--scale", type=float, default=1.0, help="Display scale (0.6 - 2.5)")
@@ -68,7 +68,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--shortcut",
         action="store_true",
-        help="Create a Desktop Pet shortcut icon on the Windows Desktop and exit",
+        help="Create a Pet me shortcut icon on the Windows Desktop and exit",
     )
     args = parser.parse_args(argv)
 

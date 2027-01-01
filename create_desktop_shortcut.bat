@@ -11,5 +11,5 @@ if errorlevel 1 (
     exit /b 1
 )
 echo.
-echo Desktop shortcut created! Look for "Desktop Pet" on your Windows Desktop.
+echo Desktop shortcut created! Look for "Pet me" on your Windows Desktop.
 timeout /t 3 >nul

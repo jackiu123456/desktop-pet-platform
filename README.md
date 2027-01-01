@@ -1,4 +1,4 @@
-# Desktop Pet Platform
+# Pet me
 
 A lightweight Windows desktop pet overlay (`tkinter` + `Pillow`) featuring three pixel-art companions who stroll along your taskbar, interact with each other, chat in character-themed cloud-pill bubbles, and remember the last pet you picked.
 
@@ -6,21 +6,21 @@ A lightweight Windows desktop pet overlay (`tkinter` + `Pillow`) featuring three
 
 ## 1. How to Download / 下載與使用方式
 
-[![Download DesktopPet.exe](https://img.shields.io/badge/Download-DesktopPet.exe%20(Windows)-2ea44f?style=for-the-badge&logo=windows)](https://github.com/jackiu123456/desktop-pet-platform/releases/latest/download/DesktopPet.exe)
+[![Download DesktopPet.exe](https://img.shields.io/badge/Download-DesktopPet.exe%20(Windows)-2ea44f?style=for-the-badge&logo=windows)](https://github.com/jackiu123456/Pet-me/releases/latest/download/DesktopPet.exe)
 
-👉 **[One-Click Download DesktopPet.exe — 下載後雙擊即可使用 (include three pets)](https://github.com/jackiu123456/desktop-pet-platform/releases/latest/download/DesktopPet.exe)**
+👉 **[One-Click Download DesktopPet.exe — 下載後雙擊即可使用 (include three pets)](https://github.com/jackiu123456/Pet-me/releases/latest/download/DesktopPet.exe)**
 
 ### Quick Start (Windows)
 1. Click the **Download** link above to save `DesktopPet.exe` (no Python installation required).
 2. Double-click `DesktopPet.exe` to launch your pet right on top of the Windows taskbar *(if SmartScreen warns, click **More info → Run anyway**)*.
-3. On first launch, a **Desktop Pet** shortcut icon is automatically created on your Windows Desktop *(you can also recreate it anytime via right-click → **Pets → Desktop Icon**)*.
+3. On first launch, a **Pet me** shortcut icon is automatically created on your Windows Desktop *(you can also recreate it anytime via right-click → **Pets → Desktop Icon**)*.
 4. **Right-click** the pet to open the 3×2 bubble menu: **Pet (`♥`)** · **Treat (`★`)** · **Nap / Wake (`☾`/`☀`)** · **Pets (`🐾`)** · **繁中/EN (`🌐`)** · **Quit (`✕`)**.
    - Click **Pets → Summon All (3)** to bring all three pets out together!
 
 <details>
 <summary><b>Developers / Run from Source Code (原始碼執行)</b></summary>
 
-Download **[Source ZIP](https://github.com/jackiu123456/desktop-pet-platform/archive/refs/heads/main.zip)** or clone this repo (requires Python 3.10+):
+Download **[Source ZIP](https://github.com/jackiu123456/Pet-me/archive/refs/heads/main.zip)** or clone this repo (requires Python 3.10+):
 
 ```powershell
 pip install -r requirements.txt

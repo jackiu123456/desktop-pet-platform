@@ -15,7 +15,7 @@ except ImportError:  # pragma: no cover - optional fallback
     Image = None  # type: ignore[assignment]
     HAS_PIL = False
 
-DEFAULT_SHORTCUT_NAME = "Desktop Pet.lnk"
+DEFAULT_SHORTCUT_NAME = "Pet me.lnk"
 
 
 def ensure_pet_icon(pets_dir: Path) -> Path | None:
@@ -85,7 +85,7 @@ def create_desktop_shortcut(
         "if ($env:DP_ARGS) { $sc.Arguments = $env:DP_ARGS }; "
         "$sc.WorkingDirectory = $env:DP_WORKDIR; "
         "$sc.IconLocation = $env:DP_ICON; "
-        "$sc.Description = 'Desktop Pet Platform - Kuro & Friends'; "
+        "$sc.Description = 'Pet me - Kuro & Friends'; "
         "$sc.Save(); "
         "Write-Output $lnkPath"
     )

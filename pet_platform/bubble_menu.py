@@ -156,7 +156,7 @@ class BubbleMenu:
         self._win_h = win_h
 
         win = tk.Toplevel(self.parent)
-        win.title("Desktop Pet Menu")
+        win.title("Pet me Menu")
         win.overrideredirect(True)
         win.attributes("-topmost", True)
         try:
@@ -222,7 +222,7 @@ class BubbleMenu:
         y = max(w_top + 8, min(w_bottom - win_h - 8, y))
 
         sub = tk.Toplevel(self.parent)
-        sub.title("Desktop Pet Switcher")
+        sub.title("Pet me Switcher")
         sub.overrideredirect(True)
         sub.attributes("-topmost", True)
         try:

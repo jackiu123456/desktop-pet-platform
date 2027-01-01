@@ -1,4 +1,4 @@
-"""Desktop Pet Platform package."""
+"""Pet me desktop pet package."""
 
 from .models import PetDefinition, PetValidationError, discover_pets, load_pet_file
 

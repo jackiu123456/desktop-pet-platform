@@ -1,4 +1,4 @@
-"""Bilingual localization (English & Traditional Chinese) for Desktop Pet Platform."""
+"""Bilingual localization (English & Traditional Chinese) for Pet me."""
 
 from __future__ import annotations
 
@@ -6,7 +6,7 @@ SUPPORTED_LANGUAGES = ("zh-TW", "en")
 
 TRANSLATIONS: dict[str, dict[str, str]] = {
     "en": {
-        "app_title": "Desktop Pet - {name}",
+        "app_title": "Pet me - {name}",
         "cat_normal": "Normal",
         "cat_anime": "Anime",
         "greet": "{name} ({category}) is here!",
@@ -29,7 +29,7 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
         "shortcut_failed_msg": "Couldn't create shortcut.",
         "loaded_pets": "Loaded {count} pets!",
         "lang_switched": "Switched to English!",
-        "gallery_title": "Desktop Pet Gallery",
+        "gallery_title": "Pet me Gallery",
         "gallery_header": "Installed Pets ({count}) — Happiness {happiness}% | Fullness {fullness}%",
         "gallery_origin": "Origin",
         "gallery_added": "Added",
@@ -49,7 +49,7 @@ TRANSLATIONS: dict[str, dict[str, str]] = {
         "warnings_title": "Pet Load Warnings",
     },
     "zh-TW": {
-        "app_title": "桌面寵物 - {name}",
+        "app_title": "Pet me - {name}",
         "cat_normal": "日常萌寵",
         "cat_anime": "動漫角色",
         "greet": "{name}（{category}）登場！",

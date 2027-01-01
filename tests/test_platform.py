@@ -329,10 +329,10 @@ class PetPlatformTests(unittest.TestCase):
             # 5) 6-bubble right-click 3x2 menu stays non-overlapping (Timer & Gallery removed)
             app._show_bubble_menu(None)  # type: ignore[arg-type]
             app.root.update()
-            self.assertEqual(app.bubble_menu.window.title(), "Desktop Pet Menu")  # type: ignore[union-attr]
+            self.assertEqual(app.bubble_menu.window.title(), "Pet me Menu")  # type: ignore[union-attr]
             app._open_pet_switcher_bubbles()
             app.root.update()
-            self.assertEqual(app.bubble_menu.sub_window.title(), "Desktop Pet Switcher")  # type: ignore[union-attr]
+            self.assertEqual(app.bubble_menu.sub_window.title(), "Pet me Switcher")  # type: ignore[union-attr]
             centers = list(app.bubble_menu._circle_centers.values())
             self.assertEqual(len(centers), 6)
             min_d = min(
@@ -591,7 +591,7 @@ class PetPlatformTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             lnk_path = create_desktop_shortcut(pets_dir, desktop_dir=Path(tmp))
             self.assertTrue(lnk_path.is_file())
-            self.assertEqual(lnk_path.name, "Desktop Pet.lnk")
+            self.assertEqual(lnk_path.name, "Pet me.lnk")
             self.assertGreater(lnk_path.stat().st_size, 100)
 
 
